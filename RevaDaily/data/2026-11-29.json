@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-29",
+  "date_label": "Sun 29 Nov 2026",
+  "top_line": "Taiwan's ruling party doubled its local-election wins as China vowed 'reunification' regardless, and Netanyahu stunned Israeli politics by offering his rival the first turn as prime minister in a unity bid.",
+  "ai_roundup": [
+    {
+      "title": "OpenAI countersues Apple over trade secrets as AI device race heats up",
+      "summary": "OpenAI filed countersuit against Apple on November 27, alleging Apple obtained confidential details of OpenAI's hardware roadmap by rehiring a former OpenAI employee, blocked its access to hardware suppliers, and keeps monitoring departing staff's personal accounts. The case follows Apple's July suit accusing OpenAI of poaching staff and stealing trade secrets. About 400 Apple employees have left for OpenAI, which is reportedly building its own consumer device.",
+      "date": "2026-11-27",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up" }
+      ]
+    },
+    {
+      "title": "Anthropic's Amodei denies wanting humanity to surrender free will to AI",
+      "summary": "Dario Amodei posted on X on November 25 denying a report that Anthropic executives see it as irrational, even unethical, not to hand AI growing authority over tasks it does better than humans. He called \"turning over governance to AI\" a terrible idea, distinguishing task automation from AI \"running the world.\" A pause advocate countered that losing control doesn't require a conscious decision, and urged Anthropic to pause if Amodei truly believes that.",
+      "date": "2026-11-25",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai" }
+      ]
+    },
+    {
+      "title": "Police turn water cannons on anti-Meta protesters in India as Congress sues over censorship",
+      "summary": "Police in Haryana used water cannons on Congress party youth-wing protesters outside Meta's offices on November 28, Reuters reported, the latest escalation in a monthslong dispute. Congress accuses Meta of bowing to BJP pressure and restricting thousands of its accounts; some were reinstated after protesters breached Meta's Delhi office last week. Congress has now sued Meta and the government, calling India's content-removal rules a tool to suppress lawful political speech.",
+      "date": "2026-11-28",
+      "sources": [
+        { "name": "The Verge (via Reuters)", "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices" }
+      ]
+    },
+    {
+      "title": "Samsung tests AI tool that lets you change a photo's camera angle after the fact",
+      "summary": "Code found in a One UI 9.5 beta points to a Samsung feature called Recompose that converts a photo into a 3D depth map, lets users drag to shift perspective or tilt the background, then sends it to the cloud where generative AI fills in whatever the new angle reveals. Android Authority first spotted the feature, which builds on Samsung's existing Photo Editor \"Move\" tool and hasn't been officially announced.",
+      "date": "2026-11-28",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera" }
+      ]
+    },
+    {
+      "title": "Isomorphic Labs raises $5bn as AI drug-discovery money keeps flowing",
+      "summary": "Alphabet-backed Isomorphic Labs closed an oversubscribed $5 billion Series C on November 17, co-led by Greenoaks and Sequoia, with Alphabet itself also investing more. The DeepMind spinout, run by Demis Hassabis, uses its IsoDDE system to design drug candidates and is pushing its first oncology and immunology programs toward human trials. The round follows a $2.1 billion raise in May, taking total external funding to roughly $7.7 billion in under two years.",
+      "date": "2026-11-17",
+      "sources": [
+        { "name": "Pulse2", "url": "https://pulse2.com/isomorphic-labs-raises-5-billion-series-c-for-ai-drug-discovery-platform/" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Why Some AI Evangelists Aren't Bothered by the Potential for Human Extinction",
+      "outlet": "The New York Times Magazine",
+      "author": "David Wallace-Wells",
+      "date": "2026-11-27",
+      "minutes": 18,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+      "why": "Wallace-Wells walks through the ideas some AI builders use to stay calm about extinction risk they themselves assign real odds to -- \"successionism,\" the \"TESCREAL\" bundle Timnit Gebru and Emile Torres criticize, and Ruxandra Teslo's \"handoverism.\" Read alongside today's news that Amodei is publicly disavowing those exact ideas, it's the clearest map yet of a fight actually happening inside the industry, not just outside it."
+    },
+    "mind": {
+      "title": "The Energy of Thought",
+      "outlet": "Aeon",
+      "author": "David Colaço and Philipp Haueis",
+      "date": "2026-11-27",
+      "minutes": 12,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+      "why": "Two philosophers of science argue that almost every model of the mind -- computational, symbolic, neural -- ignores something basic: thinking costs metabolic energy, and that constraint should rule out models that are otherwise mathematically elegant but biologically impossible. A genuine break from the news cycle, and their closing point -- that the same energy constraints are testable in AI systems in ways brains never allow -- quietly connects to half of today's AI stories."
+    },
+    "paper": {
+      "title": "The Jagged Edge of the AI Boom",
+      "outlet": "Stanford HAI (AI Index)",
+      "author": "Sha Sajadieh",
+      "date": "2026-11-15",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
+      "why": "A clean, chart-free walk through new AI Index data showing a split picture: corporate AI investment has passed $1 trillion for 2026, up 46% on all of 2025, while in every country surveyed more people expect AI to destroy jobs than create them, and youth employment keeps falling in AI-exposed roles. Worth skimming for the single fact that investment confidence and public and labor-market sentiment are now moving in opposite directions."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "AI researchers debate what we should do next",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel with Daniel Kokotajlo (AI Futures Project) and Ege Erdil (Google DeepMind)",
+      "date": "2026-11-27",
+      "minutes": 118,
+      "paywalled": false,
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "why": "Two credentialed forecasters who agree civilization has no real plan for superintelligence disagree on almost everything else: Erdil puts under 20% odds on AI beating any human expert before 2029 and thinks pausing now is premature; Kokotajlo puts it above 50% and wants to slow down today. Unusually substantive for a genre that often just asserts timelines instead of arguing for them."
+    }
+  },
+  "concept_ai": {
+    "term": "What is test-time compute (inference-time scaling)?",
+    "paragraphs": [
+      "Training compute is spent once, before a model ever answers a question -- it's what makes the model smart in general. Test-time compute, also called inference-time scaling, is different: it's the extra computation a model spends while actually answering a specific question, after training is done. Instead of blurting out the first plausible response, a model using test-time compute can reason step by step for longer, generate several candidate answers and check them against each other, or search through different lines of reasoning before committing to one.",
+      "This is the mechanism behind \"reasoning\" models that visibly think before they answer, and it's a big part of why a model can suddenly do well on a hard math or coding problem it would have failed a year earlier with no change to its underlying training -- just more time and compute spent per question. The tradeoff is cost and speed: deliberating like this is wasteful for a simple factual lookup, and useful mainly on problems, like the Riemann Hypothesis work in this week's news, that genuinely reward sustained step-by-step effort."
+    ],
+    "why": "Why it matters: test-time compute is now a separate lever from simply building bigger models, and it's central to the disagreement in today's reading pick -- whether near-term jumps in capability come from scaling training runs further, or from giving existing models more time to think, which changes how fast and how predictably progress actually arrives.",
+    "learn_more": [
+      { "name": "TrueFoundry: What Is Test-Time Compute and Why Does It Matter?", "url": "https://www.truefoundry.com/glossary/test-time-compute" },
+      { "name": "TDWI: What Is Test-Time Compute?", "url": "https://tdwi.org/blogs/ai-101/2026/05/what-is-test-time-compute.aspx" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Isomorphic Labs raises $5 billion Series C, one of the largest private AI rounds ever",
+      "who": "Greenoaks and Sequoia Capital (co-leads), with Andreessen Horowitz, Alphabet, Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund -> Isomorphic Labs, the DeepMind-spinout AI drug-discovery company run by Demis Hassabis (Nov 17)",
+      "why": "A sovereign-wealth and state-AI-fund-studded cap table shows governments, not just venture firms, now treating AI-driven drug discovery as strategic infrastructure worth billions before a single AI-designed drug has reached a human trial.",
+      "date": "2026-11-17",
+      "sources": [{ "name": "Pulse2", "url": "https://pulse2.com/isomorphic-labs-raises-5-billion-series-c-for-ai-drug-discovery-platform/" }]
+    },
+    {
+      "headline": "Corma hits $1 billion valuation three months after launch with $125M Series A",
+      "who": "NEA (lead), with continued backing from Sequoia Capital, Khosla Ventures and Coatue -> Corma, an Israeli-founded defensive-cybersecurity AI startup (Nov 16)",
+      "why": "Corma trains its own foundation models for cyber defense rather than wrapping general-purpose models from OpenAI or Anthropic, and investors valuing that bet at $1 billion within three months of leaving stealth signals how urgently the market wants AI-native defenders to match AI-assisted attackers.",
+      "date": "2026-11-16",
+      "sources": [{ "name": "TheNextWeb", "url": "https://thenextweb.com/news/corma-series-a-125m-1bn-valuation-nea" }]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Taiwan's DPP doubles its local wins as China vows 'reunification' regardless",
+      "summary": "Taiwan's ruling DPP won 10 of 22 mayoral and county races on November 28, double its 2022 tally, retaking Taichung after eight years -- though KMT incumbent Chiang Wan-an held Taipei against DPP's Puma Shen, whom Beijing has investigated for separatism. China's Taiwan Affairs Office said Sunday the results wouldn't stop \"reunification\"; Taiwan's Mainland Affairs Council urged Beijing toward dialogue instead. Taiwan logged 33 Chinese aircraft and 8 naval vessels nearby over the vote.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html" }
+      ]
+    },
+    {
+      "title": "Netanyahu offers Eisenkot first turn as PM in stunning unity reversal",
+      "summary": "Weeks after insisting Likud must lead any government, Netanyahu proposed on November 28 that rival Gadi Eisenkot serve first as prime minister in a unity rotation, with Netanyahu as alternate. Eisenkot, given the mandate after the October 27 election left Netanyahu's bloc at 53 seats and Eisenkot's at 48, said he'd use 24 hours to test whether the offer was genuine rather than a stalling trick. He has pledged a government by December 6.",
+      "date": "2026-11-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html" }
+      ]
+    },
+    {
+      "title": "Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate",
+      "summary": "Pakistan's military said November 29 it is sending troops to Saudi Arabia to strengthen \"the Kingdom's defensive capabilities\" under existing defense arrangements, after a Saturday send-off ceremony with Pakistan's defense minister and Saudi Arabia's ambassador. No troop numbers were disclosed. The move follows Thursday talks in Islamabad where Pakistan, Saudi Arabia and Turkiye reaffirmed their Mecca Joint Declaration; Pakistan says its role is defensive only, not strikes inside Yemen.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis" }
+      ]
+    },
+    {
+      "title": "Eight European countries press Palestinian Authority to hold elections in 2027",
+      "summary": "France, the UK, Australia, Belgium, Canada, Luxembourg, Norway and Poland said in a joint November 28 statement that Palestinian Authority elections, due in the first three months of 2027, are \"inseparable\" from preserving a two-state solution. Mahmoud Abbas, 90 and in power since 2005, postponed a planned October vote, citing conditions in Gaza and the West Bank; Palestinians haven't voted nationally in two decades. The ministers tied continued support to reform.",
+      "date": "2026-11-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Israel's Post-Election Deadlock, and Netanyahu's Fight to Survive",
+    "paragraphs": [
+      "Since the October 7, 2023 Hamas attack and the wars that followed in Gaza, Lebanon and Iran, polls consistently showed Benjamin Netanyahu's coalition short of a majority, even as he insisted the fighting justified staying in power. His long-running corruption trial over the Case 4000 media-regulation bribery allegations, now in its sixth year, kept grinding alongside the wars, with judges this month again urging prosecutors to consider dropping the charge. In May 2026, an ultra-Orthodox faction that had long propped up his government announced it no longer saw him as a partner, forcing Likud to move first and submit its own dissolution bill rather than be pushed. The Knesset fully dissolved in July, setting an October 27 election widely framed as a referendum on Netanyahu's wars and his fitness to keep governing.",
+      "That vote produced no winner. Netanyahu's bloc of far-right and ultra-Orthodox parties won 53 of 120 Knesset seats; Gadi Eisenkot's centrist, anti-Netanyahu bloc won 48; Arab-led parties took the remaining 19 and became kingmakers. On November 7, President Isaac Herzog gave Eisenkot, a former military chief whose son and nephew were killed in the Gaza war, the mandate to try forming a government after he secured the backing of 67 MKs. Eisenkot had already vowed never to serve under Netanyahu, even in a rotation, accusing him of knowing he'd lost and trying to buy time toward a new election instead.",
+      "This week brought the sharpest reversal yet: on November 28, Netanyahu -- who two weeks earlier had insisted Likud must lead as the largest party -- offered to let Eisenkot serve first as prime minister, with Netanyahu himself only as alternate. Eisenkot didn't accept outright; he said he'd use the next 24 hours to test whether the offer was real or another delay tactic, while holding to his self-imposed December 6 deadline to announce a government. Whichever way it breaks, the fact that Netanyahu made the offer at all marks a genuine shift in Israel's balance of power, not just another round of coalition theater."
+    ],
+    "learn_more": [
+      { "name": "Al Jazeera: Israel's elections 2026 explained in maps and charts", "url": "https://www.aljazeera.com/news/2026/10/20/israels-elections-2026-explained-in-maps-and-charts" },
+      { "name": "Wikipedia: 2026 Israeli legislative election", "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Victoria's Liberal-National coalition ends 12 years of Labor rule in a landslide",
+      "summary": "Australia's Liberal-National coalition won at least 49 of 88 Victorian lower-house seats in the November 28 state election, per ABC projections, ending 12 years of Labor government. Outgoing Premier Ben Carroll lost his own seat and conceded; Liberal leader Jess Wilson, 36, is set to become the state's youngest premier and first woman in the role. Labor's slide followed a corruption-linked royal commission and nationally low approval for PM Albanese amid rate hikes.",
+      "date": "2026-11-28",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election" }]
+    },
+    {
+      "title": "Duterte's ICC trial opens Monday over Philippines' deadly drug war",
+      "summary": "Former Philippine President Rodrigo Duterte, 81, faces trial opening Monday at the ICC in The Hague for crimes against humanity tied to his 2016-2019 anti-drug crackdown, which police say killed about 6,200 people and rights groups estimate killed 20,000 to 30,000. Families described intimidation, falsified death certificates and years without justice; Duterte denies wrongdoing and remains popular at home, where many argue a Filipino should be tried domestically, not abroad.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open" }]
+    },
+    {
+      "title": "Swiss voters decide Sunday on easing arms-export rules, testing neutrality",
+      "summary": "Switzerland votes November 29 on amendments letting it export weapons to 36 partner countries, including the US, UK and EU states, and loosening re-export permission requirements -- changes left-wing parties and humanitarian groups forced to a referendum. Supporters cite Russia's war in Ukraine reshaping Europe's security needs and lost contracts as Swiss firms face exclusion abroad; opponents warn of weapons reaching rights-abusing states. Direct exports to Ukraine stay banned either way.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality" }]
+    },
+    {
+      "title": "Somali American Uber driver dies after Minneapolis attack authorities call possible hate crime",
+      "summary": "Mohamed Yusuf, 51, a Somali American Uber driver, died November 28 after being strangled and run over by his own car on November 14, allegedly by passenger Samit Apurva Patel, who reportedly objected to Yusuf's name. Prosecutors are upgrading charges to second-degree intentional murder. Minnesota Governor Peggy Flanagan called for an end to \"dehumanising rhetoric,\" as advocates link the attack to rising rhetoric against Somali Americans amid a federal immigration crackdown in the state.",
+      "date": "2026-11-28",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries" }]
+    },
+    {
+      "title": "Israeli settler industrial zones are squeezing the West Bank's Palestinian economy",
+      "summary": "Israel runs 28 settler industrial zones across 884 hectares of the West Bank and East Jerusalem, offering corporate tax as low as 6% and rent far below comparable Israeli sites, while Palestinian factories face land, permit and transport restrictions, an Al Jazeera investigation found. One village near Ramallah has lost 4,700 of 4,800 dunums to a new zone; researchers also flagged hazardous waste risks. Settlement goods still reach Germany, France, Belgium and the Netherlands.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy" }]
+    },
+    {
+      "title": "Myanmar nationalists protest ICJ's Rohingya genocide ruling",
+      "summary": "Hundreds of Buddhist monks, nuns and nationalists protested in Myanmar on November 29 against the International Court of Justice's November 19 ruling that the military committed genocide against the Rohingya in 2016-2017, the court's first-ever genocide finding against a state. The ruling, final and unappealable, ordered safe passage for refugees and compensation; Myanmar's military-backed government has given no formal response, and enforcement remains uncertain.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide" }]
+    }
+  ],
+  "india": [
+    {
+      "title": "INDIA bloc splits as DMK stays firm behind delimitation bill ahead of special session",
+      "summary": "Tamil Nadu's DMK rejected Congress leaders' last-minute appeal in Chennai and held its support for the government's delimitation and Lok Sabha-expansion bills, breaking from the INDIA bloc's opposition line, as Parliament's special session opens November 30. Government sources claim 371 of 540 effective MPs back the bills, expected to take two years to implement. Rahul Gandhi calls the plan a move toward \"dictatorship\"; Shiv Sena (UBT) and J&K's Sakina Itoo also object.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/" }
+      ]
+    },
+    {
+      "title": "Punjab Police bust ISI-backed Khalistan Commando Force module",
+      "summary": "Punjab Police arrested two men in SBS Nagar on November 29 and seized four hand grenades, two pistols and 20 cartridges, saying the pair ran a Khalistan Commando Force module directed by Pakistan's ISI through foreign-based handlers. Director General Gaurav Yadav said the arms were procured near Behram on handlers' instructions; the State Special Operations Cell and Counter Intelligence Jalandhar are tracing the wider network under anti-terror and explosives laws.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The Indian Express", "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/" }]
+    },
+    {
+      "title": "Sheikh Hasina explores Bangladesh return via India's land border",
+      "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina is weighing a return via a land border crossing, with Awami League leaders reportedly scouting entry points in West Bengal and Tripura after her diplomatic passport was revoked. The move would test India's handling of its most sensitive neighborhood relationship since Hasina fled to India in 2024, and comes as Dhaka's interim government continues pursuing cases against her and her party.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The Indian Express", "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/" }]
+    },
+    {
+      "title": "Thirteen members of one Jharkhand family killed in road accident after prayer trip",
+      "summary": "Thirteen members of a family travelling in a Scorpio were killed in a crash near Ramgarh, Jharkhand, early November 29, after setting out on a prayer trip to give thanks when a female relative landed a government job. The Indian Express reported the deaths among the day's news; Prime Minister Modi's office has announced ex-gratia payments, and the accident has renewed scrutiny of road safety on the route.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The Indian Express", "url": "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/" }]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Pakistan's donkeys are being sold off to feed China's ejiao trade",
+      "body": "China's demand for ejiao, a traditional medicine made from boiled donkey hides, needs an estimated 4-5 million hides a year that China's own herd can't supply. Pakistan opened hide and meat exports from approved Gwadar slaughterhouses in 2025-26, and traders are now buying up working donkeys from poor Balochistan families, pushing prices past what owners can afford to replace an animal they depend on for daily income.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk" }]
+    }
+  ],
+  "writing": {
+    "connection_question": "Dario Amodei says it would be a 'terrible idea' to hand AI governance authority over humanity, insisting task automation is fine but AI 'running the world' is not. The same week, Daniel Kokotajlo and Ege Erdil -- who agree there's no real plan for superintelligence but disagree sharply on timelines -- debate whether to slow down now or wait for tangible harms first. If Kokotajlo is right that full automation of AI research could arrive as soon as 2027, does Amodei's line between 'automating tasks' and 'running the world' still hold, or does it quietly dissolve once AI is doing most of the research that decides what AI becomes next? What evidence would tell you which side is winning that argument in practice, not just in public statements?",
+    "connection_basis": [
+      { "title": "Anthropic's Amodei denies wanting humanity to surrender free will to AI", "url": "https://www.aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai" },
+      { "title": "AI researchers debate what we should do next", "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil" }
+    ],
+    "tags": ["ai-safety", "ai-governance", "forecasting", "artificial-intelligence"]
+  }
+}
