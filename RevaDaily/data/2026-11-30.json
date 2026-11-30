@@ -1,0 +1,229 @@
+{
+  "date": "2026-11-30",
+  "date_label": "Mon 30 Nov 2026",
+  "top_line": "Spain's conservatives won Sunday's election with far-right Vox surging into kingmaker position, ending Sanchez's government, as Iran reported mines damaging oil tankers near the Strait of Hormuz.",
+  "ai_roundup": [
+    {
+      "title": "Jensen Huang set to testify before Congress over Nvidia espionage scandal",
+      "summary": "Former Nvidia CEO Jensen Huang, who resigned November 12 amid reports of a relationship with Megaspeed executive Alice Huang, whom officials suspect of Chinese intelligence ties, is set to testify before Congress this week. Senate Banking chair Tim Scott scheduled a December 3 hearing, after House committees sought a closed-door briefing on Huang's contacts and Nvidia's safeguards against espionage.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" }
+      ]
+    },
+    {
+      "title": "Google quietly bundles AI into search by default, deepening its standoff with schools",
+      "summary": "Google now disables Gemini and AI search features by default for K-12 student accounts unless administrators opt in, reversing an August policy, after New York City, Los Angeles and Chicago banned or restricted generative AI for students. The Times' The Daily examined the standoff November 30: schools that disable Gemini also lose plain Google Search, since AI features are now bundled into it.",
+      "date": "2026-11-30",
+      "sources": [
+        { "name": "The New York Times (The Daily)", "url": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html" }
+      ]
+    },
+    {
+      "title": "AI chatbots are becoming daters' \"wingman\"",
+      "summary": "The New York Times reported November 29 on daters using AI chatbots like ChatGPT and Claude as a \"wingman\" -- drafting opening messages and helping decode what a match's texts really mean. The fast-spreading practice is reshaping modern dating, raising questions about how much of the person on the other end of a promising conversation is actually there.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "30 Months on the Exponential (in Charts)",
+      "outlet": "One Useful Thing",
+      "author": "Ethan Mollick",
+      "date": "2026-10-20",
+      "minutes": 5,
+      "paywalled": false,
+      "substack": true,
+      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "why": "Mollick marks 30 months since his first AI book with a chart-driven progress check: which model leads keep flipping, why a popular long-horizon-task benchmark has already outrun its own measuring stick, falling costs, and the 'jaggedness' of what AI can and can't do yet. A useful corrective to both hype and dismissal, from one of the few trusted voices tracking this territory month to month."
+    },
+    "mind": {
+      "title": "The horse made the state",
+      "outlet": "Aeon",
+      "author": "Lhamsuren Munkh-Erdene",
+      "date": "2026-11-16",
+      "minutes": 32,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
+      "why": "A historian of Mongolia argues that the standard story of civilization -- grain surpluses birthing settled states -- erases the pastoralist and steppe empires that conquered farming regions by horse. A genuine break from the news cycle, and a useful long lens on the Eurasian power struggles still echoing through this week's Taiwan and Russia-Ukraine coverage."
+    },
+    "paper": {
+      "title": "The latest chapter in a 100-year study says AI's promises and perils are getting real",
+      "outlet": "Stanford HAI (AI100)",
+      "author": "Stanford AI100 Study Panel",
+      "date": "2026-11-10",
+      "minutes": 8,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://hai.stanford.edu/news/latest-chapter-100-year-study-says-ais-promises-and-perils-are-getting-real",
+      "why": "The third installment of Stanford's century-long AI100 study, issued every five years since 2016, finds AI's gains and harms both turning concrete: creative work, programming and science are being reshaped, while trust, cybersecurity, military use and power concentration in a handful of firms become urgent questions that fragmented, under-resourced governance hasn't caught up to."
+    },
+    "media": {
+      "kind": "Video",
+      "title": "The benchmark where AIs have to lie to win",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel",
+      "date": "2026-11-05",
+      "minutes": 20,
+      "paywalled": false,
+      "url": "https://www.dwarkesh.com/p/clocktower",
+      "why": "Patel ran 386 games of the social-deduction game Blood on the Clocktower between AI models to benchmark strategic bluffing and coordination, finding GPT-6 Astra strongest and OpenAI's models better than Anthropic's at weighing evidence holistically on the 'good' team. A genuinely novel way to evaluate capabilities that doesn't just repeat a leaderboard score."
+    }
+  },
+  "concept_ai": {
+    "term": "What is Mixture-of-Experts (MoE)?",
+    "paragraphs": [
+      "Most AI models process every input the same way: the entire network activates for every word, every time, which gets expensive fast as models grow larger. Mixture-of-Experts breaks a model into many specialized sub-networks -- the 'experts' -- and uses a small router to decide which few experts should handle each piece of input. Instead of running the whole model on every token, only a fraction of it switches on.",
+      "The payoff is scale without a proportional cost increase: a MoE model can hold far more total parameters than a traditional 'dense' model while using roughly the same compute per token, since most of the network sits idle at any given moment. The catch is memory -- every expert still has to be loaded and ready, even the ones not firing -- which is exactly the tradeoff that new AI-chip startups are racing to design around."
+    ],
+    "why": "Why it matters: nearly every frontier model released in the past two years uses some version of MoE, and the memory-versus-compute tradeoff it creates is the problem AI-chip challengers like Fractile are racing to solve -- which is part of why a $720 million chip bet made today's funding news.",
+    "learn_more": [
+      { "name": "Stanford HAI: What is a Mixture of Experts?", "url": "https://hai.stanford.edu/ai-definitions/what-is-a-mixture-of-experts" },
+      { "name": "IBM: What is Mixture of Experts?", "url": "https://www.ibm.com/think/topics/mixture-of-experts" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Fractile raises $720M Series C, backed by UK's Sovereign AI Fund, to challenge Nvidia on AI chips",
+      "who": "Thrive Capital, Founders Fund, Lightspeed Venture Partners and Redpoint Ventures (co-leads), with Britain's Sovereign AI Fund, CapitalG, DST Global and BlackRock -> Fractile, a London AI inference-chip startup that hasn't shipped a product yet (Nov 11)",
+      "why": "A government sovereign-wealth fund co-investing alongside top VCs in a pre-revenue chip startup shows the UK treating domestic AI-chip capacity as a strategic bet against Nvidia's dominance, not just a venture wager.",
+      "date": "2026-11-11",
+      "sources": [{ "name": "TechCrunch", "url": "https://techcrunch.com/?p=3187339" }]
+    },
+    {
+      "headline": "Dallas's 4Minds hits $500M valuation on a $15M Series A",
+      "who": "Undisclosed Series A investors (lead unconfirmed) -> 4Minds, a Dallas enterprise \"contextual AI\" platform founded in 2024 (Nov 13)",
+      "why": "A $500 million valuation on a $15 million raise, seven months after leaving stealth, is a sign of how frothy enterprise-AI valuations have become even for small, early-stage rounds far from Silicon Valley.",
+      "date": "2026-11-13",
+      "sources": [{ "name": "D Magazine", "url": "https://www.dmagazine.com/business-economy/2026/11/this-dallas-ai-startup-just-closed-its-series-a-with-a-500-million-valuation/" }]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Spain's conservatives win election, Vox surges into kingmaker role",
+      "summary": "Spain's conservative Popular Party won Sunday's election with a projected 134 seats to the Socialists' 116, while far-right Vox surged to 52 -- enough combined with PP to control the 350-seat Congress. Turnout hit 79.5%, the highest since 1982. King Felipe VI will nominate a PM candidate next; PP's Feijoo favors a Vox-backed government but hasn't ruled out a coalition.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html" }
+      ]
+    },
+    {
+      "title": "Netanyahu-Eisenkot unity talks end with no deal",
+      "summary": "Talks between Prime Minister Netanyahu and rival Gadi Eisenkot ended November 29 with no unity-government deal, days after Netanyahu's surprise offer to let Eisenkot serve first as premier in a rotation. Eisenkot holds the mandate to form a government after October's election left neither bloc a majority, and is racing toward his self-imposed December 6 deadline to announce a coalition.",
+      "date": "2026-11-29",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html" }
+      ]
+    },
+    {
+      "title": "Iran's Hormuz reopening offer stays on table as tankers hit mines",
+      "summary": "Iran's foreign minister Araghchi said November 30 that Tehran's offer to reopen the Strait of Hormuz within two days still stands if Washington meets its \"reasonable and balanced\" terms, even as Iran's navy reported three oil tankers damaged by mines in the strait on Sunday. Iran blamed the blasts on ships using \"unauthorised\" routes after relying on misleading US assurances.",
+      "date": "2026-11-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says" }
+      ]
+    },
+    {
+      "title": "Is Israel trying to spoil a post-UNIFIL peacekeeping force in Lebanon?",
+      "summary": "With UNIFIL due to expire December 31, Lebanese PM Nawaf Salam wants it extended while Israel, backed by Washington, wants it ended and opposes a French plan for European troops instead. Analysts say Israel wants to keep freedom of movement in the roughly 700 sq km of south Lebanon it occupies -- risking a security vacuum after a war that has killed nearly 9,000 people.",
+      "date": "2026-11-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: The Houthis, the Red Sea, and Yemen's Widening War",
+    "paragraphs": [
+      "The Houthis emerged from a Zaidi Shia revivalist movement in Yemen's north in the 1990s, named for founder Hussein al-Houthi. Backed increasingly by Iran, they seized Yemen's capital Sanaa in 2014, triggering a Saudi-led military intervention in 2015 that became one of the world's bloodiest, most overlooked civil wars, killing well over 150,000 people directly and indirectly in the decade since.",
+      "The war's center of gravity shifted on October 19, 2023, when the Houthis began firing missiles and drones at Israel in solidarity with Gaza, then expanded into hijacking and attacking commercial shipping in the Red Sea and Bab-el-Mandeb strait -- seizing the Galaxy Leader cargo ship that November. By early 2024 they had struck more than sixty vessels, rerouting a meaningful share of global trade around South Africa and prompting a US-UK naval and airstrike campaign.",
+      "Three years on, the campaign has outlived predictions of quick suppression. Houthi-linked attacks have spread toward the Strait of Hormuz itself, with Iran's navy now reporting mines damaging oil tankers there -- a geography far from the Red Sea's original chokepoint. Yemen's internationally recognized government is vowing to keep fighting the Houthis, while Pakistan's decision to send troops to help defend Saudi Arabia shows Gulf states still don't trust the Houthis to stop at Yemen's borders. What began as a Gaza-solidarity gesture has become a semi-permanent maritime and regional security crisis with no resolution in sight."
+    ],
+    "learn_more": [
+      { "name": "CFR: Iran's Support for the Houthis -- What to Know", "url": "https://www.cfr.org/in-brief/irans-support-houthis-what-know" },
+      { "name": "Wikipedia: Red Sea crisis", "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Myanmar bus crash kills 24 students and school staff",
+      "summary": "A bus returning from a Buddhist ceremony plunged into a ravine near Pyin Oo Lwin in Myanmar's Mandalay region Sunday evening, killing 24 people -- including 10 students, three teachers, a deputy headmaster, the driver and nine kitchen staff -- and injuring 14. Local media say it is the fifth deadly crash on that mountain route in three months.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24" }]
+    },
+    {
+      "title": "Duterte pleads not guilty as ICC trial opens",
+      "summary": "Former Philippine president Rodrigo Duterte, 81, pleaded not guilty Monday to three counts of murder and attempted murder as crimes against humanity at his ICC trial in The Hague, tied to his 2016-2019 anti-drug crackdown. Prosecutors plan to detail more than 80 alleged killings from 2013-2022; the trial is expected to run into 2027, with a verdict unlikely before 2028.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial" }]
+    },
+    {
+      "title": "Record gold prices are fueling deadly disease outbreaks",
+      "summary": "Record gold prices have fueled an illegal mining boom that is incubating malaria, tuberculosis and other diseases in mining regions, the New York Times reported November 29. Desperate miners dig and process ore in unsanitary, mosquito-friendly conditions with little healthcare access, turning a financial windfall into a public-health cost falling hardest on the world's poorest gold-producing communities.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html" }]
+    },
+    {
+      "title": "Indonesia's Prabowo accuses ex-police chief of plotting to kill him",
+      "summary": "Indonesian President Prabowo Subianto said in a televised speech that former national police chief Listyo Sigit Prabowo, recently arrested on treason and wiretapping charges, \"wanted to kill\" him and had protected illegal mining, gambling and smuggling networks. The claim lands amid sliding approval ratings, a record-low rupiah and an ongoing wildfire crisis testing Prabowo's government.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him" }]
+    },
+    {
+      "title": "PNG closed Taiwan's office to win China's UN backing",
+      "summary": "Papua New Guinea's Prime Minister James Marape said he closed Taiwan's trade office after meeting Chinese leader Xi Jinping, seeking Beijing's support at the UN Security Council as a Bougainville independence-ratification vote looms in parliament this week. Taiwan responded by cutting gas purchases from PNG, the latest small-state tilt toward Beijing in the Pacific.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing" }]
+    },
+    {
+      "title": "French MEP Rima Hassan convicted of glorifying terrorism",
+      "summary": "A Paris court convicted French-Palestinian MEP Rima Hassan of glorifying terrorism on November 30, over a March post on X quoting a 1972 airport attacker. Prosecutors had sought a 10-month suspended sentence and a two-year ban from public office; Hassan calls the case political retaliation for her pro-Palestinian activism, testing how far France's terrorism laws reach into online speech.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html" }]
+    }
+  ],
+  "india": [
+    {
+      "title": "Delimitation Bill returns to Parliament as special session opens",
+      "summary": "India's government reintroduced its stalled Delimitation and Lok Sabha-expansion bills -- which would raise the Lower House from 543 to 850 seats -- in a special Parliament session that opened November 30, months after a two-thirds vote fell 54 short in April. Tamil Nadu's DMK broke from the INDIA bloc to back the bills this time, and the government is counting on defections to clear today's threshold.",
+      "date": "2026-11-30",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/delimitation-bill-2026-850-lok-sabha-seats-women-reservation-10984807/" }
+      ]
+    },
+    {
+      "title": "Rajasthan rail-blast probe leads to Punjab border villages",
+      "summary": "Investigators arrested two suspects, 21 and 23, from neighboring villages in Gurdaspur, Punjab, over a blast on the Anupgarh-Suratgarh rail line in Rajasthan's Sri Ganganagar district. Police say both claim they didn't intend to hurt anyone, timing the blast after the last train passed, but the probe into a wider network continues in a border district with a history of militant links.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The Indian Express", "url": "https://indianexpress.com/article/india/rajasthan-railway-blast-punjab-pakistan-links-10983990/" }]
+    },
+    {
+      "title": "Farmers' MSP panel: four years, 48 meetings, zero report",
+      "summary": "The government committee set up after the 2020-21 farm-law protests has held 48 meetings since 2022 without issuing a public report, especially on farmers' core demand of a legal minimum-support-price guarantee. The main farmers' coalition never joined, calling the panel's mandate inadequate, and pressure is building again ahead of Punjab's assembly elections.",
+      "date": "2026-11-30",
+      "sources": [{ "name": "The Indian Express", "url": "https://indianexpress.com/article/india/farmers-protest-msp-committee-report-delay-bjp-punjab-election-10983982/" }]
+    }
+  ],
+  "know": [
+    {
+      "headline": "A Jharkhand student's canceled government job shows the cost of India's broken exam system",
+      "body": "Shivani Tirkey is one of roughly 3,000 people in Jharkhand whose government job offers were thrown into limbo after protests over test irregularities. The New York Times profiled her years-long wait, canceled at the finish line, as a window into how fragile India's competitive-exam pipeline is for the young people who depend on it most.",
+      "date": "2026-11-29",
+      "sources": [{ "name": "The New York Times", "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html" }]
+    }
+  ],
+  "writing": {
+    "connection_question": "Ethan Mollick's 30-month AI check-in finds capability advancing unevenly -- brilliant at some tasks, hopeless at others -- while a popular benchmark for long-horizon tasks has already been outrun by the progress it's trying to measure. The same week, Stanford's AI100 report concludes AI's promises and perils are both 'getting real,' while admitting in its own twelfth takeaway that the report will be out of date by the time anyone reads it. If our best tools for tracking AI's trajectory keep falling behind the trajectory itself, how should you personally decide when to trust a claim about what AI can or can't yet do -- and which claim in today's roundup would you now treat more skeptically?",
+    "connection_basis": [
+      { "title": "30 Months on the Exponential (in Charts)", "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts" },
+      { "title": "The latest chapter in a 100-year study says AI's promises and perils are getting real", "url": "https://hai.stanford.edu/news/latest-chapter-100-year-study-says-ais-promises-and-perils-are-getting-real" }
+    ],
+    "tags": ["ai", "benchmarks", "epistemics", "ai-policy"]
+  }
+}
