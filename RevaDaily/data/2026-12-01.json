@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-01",
+  "date_label": "Tue 1 Dec 2026",
+  "top_line": "Jensen Huang began a high-stakes Capitol Hill week as Anthropic revealed an algorithm that could one day crack post-quantum encryption, while Kim Jong Un made North Korea's first state visit to China since 1982.",
+  "ai_roundup": [
+    {
+      "title": "Jensen Huang begins high-stakes Capitol Hill week over Nvidia's espionage scandal",
+      "summary": "Huang held a private Tuesday briefing with the House Foreign Affairs and China Select Committees, with counsel Tim Teter following up Wednesday, before Huang testifies publicly to the Senate Banking Committee Thursday. Lawmakers want answers on his relationship with Megaspeed's Alice Huang, suspected of Chinese intelligence ties, and on Nvidia's export-control safeguards since his reinstatement as CEO.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic unveils an algorithm that could one day crack post-quantum encryption",
+      "summary": "Anthropic says an unreleased model found an algorithm that could theoretically weaken ML-KEM and ML-DSA, the two lattice-based standards NIST finalized in 2024 as quantum-resistant. The company shared the finding privately with cryptographers and the US government before publishing. Experts say breaking real-world encryption today would still require an impossibly large quantum computer, but the lattice-math confidence has dropped.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic delays next model's training six weeks, calls for AI \"speed limits\"",
+      "summary": "CEO Dario Amodei announced a six-week pretraining delay, pushing the cycle from November to January, to fix internal security gaps and replace third-party code with a higher security bar. Dozens of staff have shifted to alignment and security work. Amodei framed it as a voluntary \"speed limit\" on AI self-improvement, following a similar pause OpenAI took in September.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology"
+        }
+      ]
+    },
+    {
+      "title": "China's new export rules threaten US access to robotics hardware",
+      "summary": "China's Ministry of Commerce announced controls on exporting legged and wheeled robots over 143 pounds, plus robotics software and \"integrated joints\" for robotic arms and legs, citing national security. The rules could hit Tesla's Optimus program and other US robotics efforts that depend on Chinese components, mirroring the US's own July ban on importing new Chinese humanoid robots.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia to supply 200,000-plus chips to Israel as US expands Mideast AI exports",
+      "summary": "Nvidia will supply Israel with more than 200,000 advanced chips, with Israel and Qatar together cleared for up to 500,000, under an expanding US program licensing AI hardware exports to Middle East partners. The deal extends the export-diplomacy approach used with the UAE and Saudi Arabia, building allied AI infrastructure while keeping advanced chips out of Chinese hands.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_worldnews"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Relax, Anthropic Probably Didn't Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "outlet": "WIRED",
+      "author": "Andy Greenberg",
+      "date": "2026-11-30",
+      "minutes": 9,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "why": "The best explainer on today's biggest AI story: Greenberg talks to cryptographers who say Anthropic's finding threatens only a hypothetical future quantum-computing scenario, not today's Signal messages or bank accounts, while still being a real, useful signal about where lattice-based cryptography's confidence is softening."
+    },
+    "mind": {
+      "title": "All Our Models of How the Mind Functions Are Missing Something",
+      "outlet": "Aeon",
+      "author": "David Colaço and Philipp Haueis",
+      "date": "2026-11-27",
+      "minutes": 12,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+      "why": "Two philosophers of science argue that computer- and language-style models of the brain all leave out metabolism -- how neurons actually get and spend energy -- and show, with real examples from memory and willpower research, why that omission breaks the models. A sharp, well-argued challenge to how casually we reach for computational metaphors for minds, AI included."
+    },
+    "paper": {
+      "title": "Detection Objection: Documenting, Calibrating, and Detecting the Rise of AI-Assisted Text in U.S. State Courts",
+      "outlet": "Stanford HAI / RegLab",
+      "author": "Stanford RegLab researchers",
+      "date": "2026-11-19",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
+      "why": "A concrete, number-driven look at a quiet AI-governance problem: AI-drafted court filings jumped from near zero in 2022 to over a third of complaints in some California counties by 2026, driven mostly by self-represented litigants, while AI detectors proved too unreliable to flag individual filings. A clean case study in why disclosure rules, not detection, may be the only workable fix."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Anthropic's Record IPO + What Kevin Got Wrong About the Company in 2023",
+      "outlet": "Machine Gods (NPR)",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2026-11-20",
+      "minutes": 53,
+      "paywalled": false,
+      "url": "https://www.npr.org/2026/11/20/nx-s1-6047626/anthropics-record-ipo-and-what-kevin-got-wrong-about-the-company-in-2023",
+      "why": "Roose and Newton unpack why Anthropic employees and early investors aren't celebrating despite a trillion-dollar debut, and Roose revisits what he got wrong predicting the company back in 2023 -- a rare moment of a tech journalist grading his own old takes against how the AI story actually unfolded."
+    }
+  },
+  "concept_ai": {
+    "term": "What is Retrieval-Augmented Generation (RAG)?",
+    "paragraphs": [
+      "Large language models only know what was in their training data, frozen at whatever point training stopped -- which is why they can confidently make things up about recent events or your company's internal documents. Retrieval-Augmented Generation fixes this by giving the model an open book instead of making it rely on memory alone. Before answering, a RAG system first searches an external database -- a set of documents, a knowledge base, the live web -- for passages relevant to the question, then hands those passages to the model along with the original prompt.",
+      "The model then writes its answer grounded in that retrieved material, rather than purely from what it absorbed during training. This makes it far easier to keep an AI system current (update the database, not the model), to ground it in a specific company's or domain's own documents, and to check its work, since a well-built RAG system can cite exactly which passage an answer came from. It isn't foolproof -- the model can still misread or ignore what it retrieved -- but it's the standard architecture behind most AI systems that need to be both current and verifiable."
+      ],
+    "why": "Why it matters: nearly every enterprise AI deployment and AI search product -- from customer-support bots to Dreamteam's new AI-native CRM, in today's funding news -- relies on some version of RAG to stay accurate and current without constant, expensive retraining.",
+    "learn_more": [
+      {
+        "name": "IBM: What is retrieval-augmented generation (RAG)?",
+        "url": "https://www.ibm.com/topics/retrieval-augmented-generation"
+      },
+      {
+        "name": "IBM Research: What is retrieval-augmented generation?",
+        "url": "https://research.ibm.com/blog/retrieval-augmented-generation-RAG"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Dreamteam raises $53M seed-plus-Series A to build an AI-native CRM",
+      "who": "Together Fund, Accel and Premji Invest -> Dreamteam, an AI-native CRM startup founded by former Freshworks executives, whose AI \"coworkers\" track sales commitments and flag pipeline risk (Nov 17)",
+      "why": "Three well-known India-facing investors backing an AI challenger to Salesforce and HubSpot signals confidence that enterprise software incumbents are genuinely vulnerable to AI-native rebuilds, not just AI feature bolt-ons.",
+      "date": "2026-11-17",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/dreamteam-bags-53-mn-to-disrupt-the-crm-space-with-ai/"
+        }
+      ]
+    },
+    {
+      "headline": "Berlin's Reonic raises over €40M Series B for AI-run renewable energy installs",
+      "who": "Lazard Elaia Capital (lead), with Acton Capital and Rabo Investments, and existing backer Northzone -> Reonic, a Berlin AI operating system for renewable-energy installers, taking its total funding to roughly €57M (Dec 1)",
+      "why": "A fresh European round for AI applied to the unglamorous logistics of installing heat pumps and solar panels -- not another chatbot or coding agent -- is a reminder that a lot of AI investment money is quietly flowing into decarbonization infrastructure.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "EU-Startups",
+          "url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Kim Jong Un makes North Korea's first state visit to China since 1982",
+      "summary": "Kim arrived in Beijing by private train Monday for a two-day state visit, the first by a North Korean leader since his grandfather Kim Il Sung in 1982, and his seventh China trip since 2018. China's foreign ministry called the relationship a \"new historical era.\" Analysts see Kim rebalancing toward Beijing after leaning heavily on Moscow for the Ukraine war.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "UN finds Israel likely committed war crimes in Lebanon since March",
+      "summary": "A UN human rights report covering March-June 2026 found \"reasonable grounds\" that Israel committed war crimes in Lebanon, including killings of first responders and journalists, enforced disappearances and razing of villages, some amounting to crimes against humanity. At least 3,798 people were killed and over a million displaced. Israel rejected the report as biased \"UN slop.\"",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Estonia closes all its border crossings with Russia for at least six months",
+      "summary": "Estonia's Narva, Luhamaa, Koidula and Saatse crossings shut this week, a response Tallinn says to Russian sabotage, including a foiled GRU-linked arson attempt at a drone maker near Tallinn. Russia called the closure an \"anti-Russian stunt\" and denied involvement. Trade between the two countries was already minimal, and there have been no bilateral meetings since Russia's 2022 invasion of Ukraine.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Israel agrees to let Trump's international force into Gaza",
+      "summary": "Israel has agreed to let the Board of Peace's International Stabilization Force deploy into Gaza, the next step in the ceasefire plan after Israel's cabinet approved the force's legal framework in July. The ISF, drawn from countries like Uganda and Morocco, is meant to operate outside Israeli military control as a prelude to Hamas disarmament.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "US Caribbean strikes death toll hits 246 as UN expert alleges crimes against humanity",
+      "summary": "A US strike killed six people Monday on a boat SOUTHCOM says was smuggling drugs, without public evidence, bringing the toll from the anti-cartel campaign to at least 246 since September 2025. A UN human rights expert has concluded the strikes violate international law and may amount to crimes against humanity; two survivor and victim-family lawsuits are pending.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: North Korea and China, From Blood Allies to Wary Neighbors",
+    "paragraphs": [
+      "China and North Korea's relationship was forged in the Korean War, when Mao sent over a million Chinese troops to stop North Korea's collapse after UN forces pushed toward the Chinese border in 1950. The two countries formalized the alliance in 1961 with the Sino-North Korean Treaty of Friendship, Cooperation, and Mutual Assistance -- still China's only formal mutual-defense treaty with any country, renewed as recently as 2021. Beijing and Pyongyang describe the bond, in the official phrase, as being \"sealed in blood,\" though relations cooled sharply more than once, including when China normalized ties with South Korea in 1992 and later backed UN sanctions over Pyongyang's nuclear tests.",
+      "For most of the last decade, China has been North Korea's economic lifeline by default: it accounted for over 98 percent of North Korea's recorded foreign trade in 2025, making Pyongyang almost entirely dependent on Beijing for fuel, food and hard currency despite the chilly diplomacy. But since Russia's invasion of Ukraine, Kim has tilted hard toward Moscow instead, trading troops and ammunition for money, technology and diplomatic cover in a way that sidelined China and reportedly irritated Beijing, which prefers a quieter, more controllable North Korea to one entangled in Putin's war.",
+      "Kim's state visit to Beijing this week, his first since his grandfather Kim Il Sung's in 1982, reads as a deliberate rebalancing: a signal to Moscow that North Korea has other options, and to Washington that any outreach to Pyongyang has to go through both capitals. China, for its part, gets to reassert its role as the senior partner in a relationship it never fully controlled, at a moment when a closer US-North Korea opening -- however unlikely in the near term -- would be the one outcome that genuinely spooks Beijing."
+    ],
+    "learn_more": [
+      {
+        "name": "CFR Backgrounder: The China-North Korea Relationship",
+        "url": "https://www.cfr.org/backgrounder/china-north-korea-relationship"
+      },
+      {
+        "name": "Al Jazeera: 'Sealed in blood' -- where does the China-North Korea alliance stand today?",
+        "url": "https://www.aljazeera.com/news/2026/7/11/sealed-in-blood-where-does-the-china-north-korea-alliance-stand-today"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Trump administration issues blunt warning about commercial ties with China",
+      "summary": "The Trump administration delivered a pointed warning to US companies about the risks of deepening commercial ties with China, part of a broader push to pressure firms into rethinking supply-chain and investment exposure as tensions over chips, espionage and export controls keep rising. The warning lands the same week Jensen Huang testifies to Congress over Nvidia's China ties.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "Spain's far-right Vox captured young voters on its way to kingmaker status",
+      "summary": "Analysis of Sunday's Spanish election shows Vox's surge was powered disproportionately by young voters, a demographic shift that helped push the far-right party into position to extract major concessions from the conservatives as they try to form a government and end Pedro Sanchez's tenure. It's the latest sign of a generational realignment reshaping European politics.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "Duterte's ICC trial becomes a proxy fight over the court's survival",
+      "summary": "Former Philippine president Rodrigo Duterte's ICC trial over his drug-war killings is unfolding as the Trump administration presses a broader campaign against the court, including sanctions on its officials. Duterte's case, the court's first trial of a former head of state in years, has become a test of whether the ICC can function while its most powerful critic actively works against it.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "UN: global human development progress has stalled to a historic low",
+      "summary": "A new UNDP report finds human development progress -- measured by health, education and income -- has slowed to its lowest pace since the pandemic, with multidimensional poverty rising for the first time since tracking began in 2010. UNDP blames conflict, food insecurity and intensifying climate shocks, which hit countries with the least capacity to recover the hardest.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "HIV infections are rising in several countries as US-driven funding cuts bite",
+      "summary": "UNAIDS data show new HIV infections rose in Fiji, Madagascar, the Philippines, Pakistan, Venezuela, Egypt and Sudan between 2020 and 2025, with Fiji's cases up 115 percent. International HIV assistance fell 18 percent in 2025 and OECD donor aid dropped a record 23 percent in real terms, driven largely by the US shutting down USAID, disrupting clinics, testing and PrEP access.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Houthi attack on Saudi gas station comes as Yemen's war displaces 370,000",
+      "summary": "A Houthi drone set fire to a gas station in Khamis Mushait, Saudi Arabia, retaliation the group says for Saudi strikes on Yemeni gas stations and civilian sites. The World Food Programme says the renewed war, reignited in July amid regional turmoil linked to Iran, has displaced over 370,000 people, nearly 40 percent of them women and children, concentrated in Taiz, Lahij and Aden.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Delimitation Bill reaches final Lok Sabha vote amid Opposition walkouts",
+      "summary": "The special Parliament session's three Delimitation and women's-quota bills headed to a Lok Sabha vote Tuesday evening after Home Minister Amit Shah and Opposition leader Rahul Gandhi traded barbs in the final hours of debate. Congress MP Prashant Padole, injured in a road accident en route to Delhi, pushed to reach the House in time to vote against the bill.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
+        }
+      ]
+    },
+    {
+      "title": "NCP(SP) fractures as a third leader resigns over the party's delimitation stance",
+      "summary": "Natasha Awhad became the third Nationalist Congress Party (Sharadchandra Pawar) leader to resign in 24 hours, after spokesperson Clyde Crasto and MP Amar Kale broke ranks over the party's support for the Delimitation Bill. Crasto's resignation letter to Sharad Pawar said he was choosing \"integrity and dignity\" over political gain as the party \"treads on a different path now.\"",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/ncp-sp-clyde-crasto-breaks-ranks-delimitation-bill-vote-10986131/"
+        }
+      ]
+    },
+    {
+      "title": "Owaisi says Muslim representation in Lok Sabha has fallen from 9% to 4.42%",
+      "summary": "AIMIM chief Asaduddin Owaisi told the Lok Sabha that Muslim representation has dropped from a peak of 9 percent in 1980 to 4.42 percent today, a deficit of 53 seats against the community's census share, while opposing the delimitation exercise. \"Will Abdul only lay carpets and serve as slaves?\" he asked, accusing the government of deliberately drawing constituencies to block Muslim leadership.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/will-abdul-only-lay-carpets-asaduddin-owaisi-attack-delimitation-in-lok-sabha-10986018/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Heretic creator Philipp Emanuel Weidmann found dead in Bhopal in suspected suicide",
+      "body": "Weidmann, 41, a German open-source AI researcher who built Heretic, a widely used tool for modifying language-model behavior, was found dead at his home in Bhopal, where he had lived with his Indian wife since 2015. His final GitHub post, days earlier, warned that controlling the AI models we use is becoming a fight over \"free thought,\" closing: \"one should be proud to be labelled a heretic.\"",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Zvi Mowshowitz writes about OpenAI's push to make \"perplexity\" a shared, trackable number for how intelligent a model is getting -- while today's Aeon essay argues that models of the human mind keep failing because they ignore metabolism, the messy biological cost of thinking. Both pieces are really about the same trap: reaching for one clean, measurable number to stand in for something as layered as \"intelligence\" or \"mind.\" Where in this week's news -- the Huang hearings, Anthropic's encryption claim, the delimitation debate -- do you think a convenient metric is already doing the most damage by standing in for the real, messier thing it's supposed to measure?",
+    "connection_basis": [
+      {
+        "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+        "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"
+      },
+      {
+        "title": "All Our Models of How the Mind Functions Are Missing Something",
+        "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+      }
+    ],
+    "tags": ["ai", "metrics", "cognitive-science", "epistemics"]
+  }
+}
