@@ -1,357 +1,373 @@
 {
-  "date": "2026-12-01",
-  "date_label": "Tue 1 Dec 2026",
-  "top_line": "Jensen Huang began a high-stakes Capitol Hill week as Anthropic revealed an algorithm that could one day crack post-quantum encryption, while Kim Jong Un made North Korea's first state visit to China since 1982.",
+  "date": "2026-12-02",
+  "date_label": "Wed 2 Dec 2026",
+  "top_line": "Jensen Huang testified to Congress denying he leaked Nvidia secrets, OpenAI's nonprofit became America's largest charity on paper at $167 billion, and Warren Buffett died at 96 after a final pledge to give away his fortune.",
   "ai_roundup": [
     {
-      "title": "Jensen Huang begins high-stakes Capitol Hill week over Nvidia's espionage scandal",
-      "summary": "Huang held a private Tuesday briefing with the House Foreign Affairs and China Select Committees, with counsel Tim Teter following up Wednesday, before Huang testifies publicly to the Senate Banking Committee Thursday. Lawmakers want answers on his relationship with Megaspeed's Alice Huang, suspected of Chinese intelligence ties, and on Nvidia's export-control safeguards since his reinstatement as CEO.",
+      "title": "Jensen Huang testifies to Congress, denies sharing Nvidia secrets",
+      "summary": "Huang told Congress, in the House and the Senate Banking Committee, he never gave sensitive data to Alice Huang, a Megaspeed executive suspected of Chinese intelligence ties, and didn't believe she was a spy. Democrats said he conceded chips reached China despite export curbs. He said Trump's team sought a $25 million ballroom donation before H200 China sales were approved.",
       "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic unveils an algorithm that could one day crack post-quantum encryption",
-      "summary": "Anthropic says an unreleased model found an algorithm that could theoretically weaken ML-KEM and ML-DSA, the two lattice-based standards NIST finalized in 2024 as quantum-resistant. The company shared the finding privately with cryptographers and the US government before publishing. Experts say breaking real-world encryption today would still require an impossibly large quantum computer, but the lattice-math confidence has dropped.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic delays next model's training six weeks, calls for AI \"speed limits\"",
-      "summary": "CEO Dario Amodei announced a six-week pretraining delay, pushing the cycle from November to January, to fix internal security gaps and replace third-party code with a higher security bar. Dozens of staff have shifted to alignment and security work. Amodei framed it as a voluntary \"speed limit\" on AI self-improvement, following a similar pause OpenAI took in September.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology"
-        }
-      ]
-    },
-    {
-      "title": "China's new export rules threaten US access to robotics hardware",
-      "summary": "China's Ministry of Commerce announced controls on exporting legged and wheeled robots over 143 pounds, plus robotics software and \"integrated joints\" for robotic arms and legs, citing national security. The rules could hit Tesla's Optimus program and other US robotics efforts that depend on Chinese components, mirroring the US's own July ban on importing new Chinese humanoid robots.",
-      "date": "2026-11-30",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
         }
       ]
     },
     {
-      "title": "Nvidia to supply 200,000-plus chips to Israel as US expands Mideast AI exports",
-      "summary": "Nvidia will supply Israel with more than 200,000 advanced chips, with Israel and Qatar together cleared for up to 500,000, under an expanding US program licensing AI hardware exports to Middle East partners. The deal extends the export-diplomacy approach used with the UAE and Saudi Arabia, building allied AI infrastructure while keeping advanced chips out of Chinese hands.",
+      "title": "OpenAI Foundation's $167 billion stake makes it America's largest charity",
+      "summary": "A New York Times review of OpenAI Foundation's tax filing found roughly $167 billion in assets at year-end 2025, mostly OpenAI equity, making it America's largest charity, ahead of the Gates Foundation. The sum is a paper valuation, not spendable cash: the foundation has disbursed only a few hundred million of a pledged $25 billion, and critics question its independence.",
       "date": "2026-12-01",
       "sources": [
         {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_worldnews"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's newest models beat the UK's hardest cybersecurity test yet",
+      "summary": "The UK's AI Security Institute said GPT-6.2 Astra and GPT-6 Astra beat its toughest simulated-network challenge, Zero Energy, on every attempt, without a deliberately placed vulnerability to find. The models treated it as an open research problem, building tools and testing hypotheses. AISI called the pace of improvement in AI hacking capability \"striking,\" with no sign of a slowdown.",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Congress passes bill fast-tracking AI data centers by cutting environmental review",
+      "summary": "The House passed the Bipartisan American Affordability and Jobs Act, which President Trump is expected to sign, to speed up energy and data-center construction by weakening decades-old environmental review rules. Supporters say it will lower electricity costs driven up by AI's power demand; the Natural Resources Defense Council called it the most dramatic environmental-law rollback in 50 years.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
+    {
+      "title": "Almost no one actually used an AI agent to shop this Black Friday",
+      "summary": "Despite a year of hype about agentic shopping, surveys and retailer data show only a small fraction of Black Friday shoppers let an AI agent complete purchases on its own; most who used AI stuck to price comparisons or research, not checkout. The gap shows how far \"agentic commerce\" still is from shoppers trusting AI with their payment decisions.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
         }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "Relax, Anthropic Probably Didn't Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "outlet": "WIRED",
-      "author": "Andy Greenberg",
-      "date": "2026-11-30",
-      "minutes": 9,
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "outlet": "Ars Technica",
+      "author": "Dan Goodin",
+      "date": "2026-12-01",
+      "minutes": 8,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "why": "The best explainer on today's biggest AI story: Greenberg talks to cryptographers who say Anthropic's finding threatens only a hypothetical future quantum-computing scenario, not today's Signal messages or bank accounts, while still being a real, useful signal about where lattice-based cryptography's confidence is softening."
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "why": "The best explainer on the weekend's viral, then deflated, encryption scare: Goodin walks through why Anthropic's AI-discovered lattice attack is real mathematics but a practically meaningless threat, requiring more energy than exists in the universe -- while still showing, through expert quotes, why the underlying math genuinely matters for how confident we should be in post-quantum cryptography."
     },
     "mind": {
-      "title": "All Our Models of How the Mind Functions Are Missing Something",
+      "title": "Illegible Benefits",
       "outlet": "Aeon",
-      "author": "David Colaço and Philipp Haueis",
-      "date": "2026-11-27",
+      "author": "Carlo Cordasco",
+      "date": "2026-06-30",
+      "minutes": 25,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://aeon.co/essays/what-we-cant-measure-about-ai-yet",
+      "why": "An unusual, AI-assisted essay that uses the forgotten 19th-century fight over surgical anesthesia -- doctors who insisted pain was medically necessary -- to argue that the biggest costs of a new technology are always visible immediately, while its biggest benefits depend on vocabulary and practices that don't exist yet. A sharp frame for thinking about what we still can't see about AI."
+    },
+    "paper": {
+      "title": "Data Center Governance Under AI Expansion Pressures",
+      "outlet": "arXiv",
+      "author": "Yacine Jernite, Sasha Luccioni, Bruna Trevelin, Angela Lee, Carolina Molina, Xinying Chu",
+      "date": "2026-11-12",
       "minutes": 12,
       "paywalled": false,
       "substack": false,
-      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-      "why": "Two philosophers of science argue that computer- and language-style models of the brain all leave out metabolism -- how neurons actually get and spend energy -- and show, with real examples from memory and willpower research, why that omission breaks the models. A sharp, well-argued challenge to how casually we reach for computational metaphors for minds, AI included."
-    },
-    "paper": {
-      "title": "Detection Objection: Documenting, Calibrating, and Detecting the Rise of AI-Assisted Text in U.S. State Courts",
-      "outlet": "Stanford HAI / RegLab",
-      "author": "Stanford RegLab researchers",
-      "date": "2026-11-19",
-      "minutes": 10,
-      "paywalled": false,
-      "substack": false,
-      "url": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
-      "why": "A concrete, number-driven look at a quiet AI-governance problem: AI-drafted court filings jumped from near zero in 2022 to over a third of complaints in some California counties by 2026, driven mostly by self-represented litigants, while AI detectors proved too unreliable to flag individual filings. A clean case study in why disclosure rules, not detection, may be the only workable fix."
+      "url": "https://arxiv.org/abs/2611.16942",
+      "why": "A grounded, non-technical look at AI's most physical side effect: as data centers scale up to meet AI demand, local governments are shifting from offering tax breaks to filing lawsuits over water, land and power strain, while federal policy leaves most of the fight to states and towns. Useful context for today's Congress-passed bill fast-tracking exactly these projects."
     },
     "media": {
       "kind": "Podcast",
-      "title": "Anthropic's Record IPO + What Kevin Got Wrong About the Company in 2023",
-      "outlet": "Machine Gods (NPR)",
-      "author": "Kevin Roose and Casey Newton",
-      "date": "2026-11-20",
-      "minutes": 53,
+      "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel and Paul Christiano",
+      "date": "2026-11-16",
+      "minutes": 97,
       "paywalled": false,
-      "url": "https://www.npr.org/2026/11/20/nx-s1-6047626/anthropics-record-ipo-and-what-kevin-got-wrong-about-the-company-in-2023",
-      "why": "Roose and Newton unpack why Anthropic employees and early investors aren't celebrating despite a trillion-dollar debut, and Roose revisits what he got wrong predicting the company back in 2023 -- a rare moment of a tech journalist grading his own old takes against how the AI story actually unfolded."
+      "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+      "why": "Paul Christiano, a leading AI alignment researcher, lays out a concrete scenario for why he thinks there's roughly a one-in-three chance of superintelligent AI capable of overthrowing a government within the next year on current trends, and argues for pausing frontier algorithmic progress until safety work catches up. Dwarkesh gives him the floor to make the case in full."
     }
   },
   "concept_ai": {
-    "term": "What is Retrieval-Augmented Generation (RAG)?",
+    "term": "What is interpretability (opening the AI black box)?",
     "paragraphs": [
-      "Large language models only know what was in their training data, frozen at whatever point training stopped -- which is why they can confidently make things up about recent events or your company's internal documents. Retrieval-Augmented Generation fixes this by giving the model an open book instead of making it rely on memory alone. Before answering, a RAG system first searches an external database -- a set of documents, a knowledge base, the live web -- for passages relevant to the question, then hands those passages to the model along with the original prompt.",
-      "The model then writes its answer grounded in that retrieved material, rather than purely from what it absorbed during training. This makes it far easier to keep an AI system current (update the database, not the model), to ground it in a specific company's or domain's own documents, and to check its work, since a well-built RAG system can cite exactly which passage an answer came from. It isn't foolproof -- the model can still misread or ignore what it retrieved -- but it's the standard architecture behind most AI systems that need to be both current and verifiable."
-      ],
-    "why": "Why it matters: nearly every enterprise AI deployment and AI search product -- from customer-support bots to Dreamteam's new AI-native CRM, in today's funding news -- relies on some version of RAG to stay accurate and current without constant, expensive retraining.",
+      "When a large language model gives a surprising or worrying answer, the honest truth is that almost nobody -- not even the people who built it -- can fully explain why. We can see the inputs and the output, but the actual computation happens inside billions of numerical \"weights\" that don't map cleanly onto human concepts. Interpretability research tries to open that black box: to reverse-engineer what's actually happening inside a model's layers while it thinks, the way a neuroscientist studies a brain rather than just a patient's behavior.",
+      "Early interpretability work on image-recognition models found individual neurons that reliably fired for concepts like \"car\" or \"curve,\" and researchers have since found similar patterns in language models: clusters of neurons tied to concepts like deception, sycophancy, or a specific language. Anthropic calls its approach building an \"AI microscope.\" The field is still young and the models are vast, so most of what's inside remains unmapped -- but each piece that gets decoded is a piece of evidence about whether a model's stated reasoning matches what it's actually doing."
+    ],
+    "why": "Why it matters: as models like GPT-6.2 Astra and Anthropic's own systems get better at tasks nobody explicitly trained them for, understanding what's happening inside them, rather than just trusting what they say about themselves, is central to deciding how much autonomy is safe to hand them.",
     "learn_more": [
       {
-        "name": "IBM: What is retrieval-augmented generation (RAG)?",
-        "url": "https://www.ibm.com/topics/retrieval-augmented-generation"
+        "name": "Anthropic: Interpretability research",
+        "url": "https://www.anthropic.com/research/interpretability"
       },
       {
-        "name": "IBM Research: What is retrieval-augmented generation?",
-        "url": "https://research.ibm.com/blog/retrieval-augmented-generation-RAG"
+        "name": "Dario Amodei: The Urgency of Interpretability",
+        "url": "https://darioamodei.com/post/the-urgency-of-interpretability"
       }
     ]
   },
   "big_moves": [
     {
-      "headline": "Dreamteam raises $53M seed-plus-Series A to build an AI-native CRM",
-      "who": "Together Fund, Accel and Premji Invest -> Dreamteam, an AI-native CRM startup founded by former Freshworks executives, whose AI \"coworkers\" track sales commitments and flag pipeline risk (Nov 17)",
-      "why": "Three well-known India-facing investors backing an AI challenger to Salesforce and HubSpot signals confidence that enterprise software incumbents are genuinely vulnerable to AI-native rebuilds, not just AI feature bolt-ons.",
-      "date": "2026-11-17",
+      "headline": "Eon raises $250M Series D at a $7B valuation for AI-ready data protection",
+      "who": "Georgian Partners (lead), with Swish Ventures, Sequoia Capital, Lightspeed, Greenoaks Capital and Elad Gil -> Eon, a cloud data-protection startup whose software backs up and makes enterprise data usable for AI without a restore (Dec 1)",
+      "why": "A Series D this size for enterprise data protection, pitched explicitly around making backups usable for AI, shows how much AI-infrastructure money is flowing into unglamorous data-governance plumbing rather than flashy model launches.",
+      "date": "2026-12-01",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/dreamteam-bags-53-mn-to-disrupt-the-crm-space-with-ai/"
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/"
         }
       ]
     },
     {
-      "headline": "Berlin's Reonic raises over €40M Series B for AI-run renewable energy installs",
-      "who": "Lazard Elaia Capital (lead), with Acton Capital and Rabo Investments, and existing backer Northzone -> Reonic, a Berlin AI operating system for renewable-energy installers, taking its total funding to roughly €57M (Dec 1)",
-      "why": "A fresh European round for AI applied to the unglamorous logistics of installing heat pumps and solar panels -- not another chatbot or coding agent -- is a reminder that a lot of AI investment money is quietly flowing into decarbonization infrastructure.",
+      "headline": "TerraFirma raises $290M at a $2.9B valuation for robotic construction crews",
+      "who": "Felicis (lead), with Kleiner Perkins, Bain Capital Ventures and other existing investors -> TerraFirma, an Austin robotics startup that runs earthworks job sites with remotely supervised, automated heavy machinery (Dec 1)",
+      "why": "A construction-robotics startup raising fresh money five months after its last round, while a rival raised $600M the same quarter, signals investors betting heavily on physical, labor-intensive industries as AI and robotics' next frontier, not just software.",
       "date": "2026-12-01",
       "sources": [
         {
-          "name": "EU-Startups",
-          "url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers"
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"
         }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Kim Jong Un makes North Korea's first state visit to China since 1982",
-      "summary": "Kim arrived in Beijing by private train Monday for a two-day state visit, the first by a North Korean leader since his grandfather Kim Il Sung in 1982, and his seventh China trip since 2018. China's foreign ministry called the relationship a \"new historical era.\" Analysts see Kim rebalancing toward Beijing after leaning heavily on Moscow for the Ukraine war.",
-      "date": "2026-12-01",
+      "title": "Kim Jong Un pledges 'most special' ties with China at Xi summit",
+      "summary": "Kim Jong Un, on North Korea's first state visit to China since 1982, told Xi Jinping that developing ties with Beijing is Pyongyang's \"primary strategic task,\" with relations becoming \"most special, sincere and durable.\" Xi pledged deeper high-level exchanges and cross-border infrastructure. The trip, Kim's seventh to China since 2018, suggests he is rebalancing toward Beijing after leaning on Moscow.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
         }
       ]
     },
     {
-      "title": "UN finds Israel likely committed war crimes in Lebanon since March",
-      "summary": "A UN human rights report covering March-June 2026 found \"reasonable grounds\" that Israel committed war crimes in Lebanon, including killings of first responders and journalists, enforced disappearances and razing of villages, some amounting to crimes against humanity. At least 3,798 people were killed and over a million displaced. Israel rejected the report as biased \"UN slop.\"",
-      "date": "2026-12-01",
+      "title": "UAE withdraws from Quad group set up to end Sudan's war",
+      "summary": "The UAE withdrew immediately from the Quad set up to end Sudan's war, saying Washington, Saudi Arabia and Egypt had not backed its terms: an immediate ceasefire and civilian transition. Sudan's army accuses the UAE of bias toward the paramilitary RSF, which a 2024 UN report said it arms; the UAE denies this, calling its Sudan role purely humanitarian.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss"
         }
       ]
     },
     {
-      "title": "Estonia closes all its border crossings with Russia for at least six months",
-      "summary": "Estonia's Narva, Luhamaa, Koidula and Saatse crossings shut this week, a response Tallinn says to Russian sabotage, including a foiled GRU-linked arson attempt at a drone maker near Tallinn. Russia called the closure an \"anti-Russian stunt\" and denied involvement. Trade between the two countries was already minimal, and there have been no bilateral meetings since Russia's 2022 invasion of Ukraine.",
-      "date": "2026-12-01",
+      "title": "Russia says it downed 850+ drones in massive Ukrainian attack",
+      "summary": "Russia said it shot down more than 850 Ukrainian drones overnight, among Kyiv's largest aerial attacks of the war, killing at least three in Bryansk. It followed Russian missile and drone strikes on Kyiv that killed five and cut power in eight regions. NATO foreign ministers met in Brussels as alliance chief Mark Rutte warned Russia knows its \"red lines.\"",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
         }
       ]
     },
     {
-      "title": "Israel agrees to let Trump's international force into Gaza",
-      "summary": "Israel has agreed to let the Board of Peace's International Stabilization Force deploy into Gaza, the next step in the ceasefire plan after Israel's cabinet approved the force's legal framework in July. The ISF, drawn from countries like Uganda and Morocco, is meant to operate outside Israeli military control as a prelude to Hamas disarmament.",
-      "date": "2026-11-30",
+      "title": "Israel's Eisenkot reportedly close to forming a government without Netanyahu",
+      "summary": "Israeli opposition leader Gadi Eisenkot, tasked by President Herzog with forming a government after Netanyahu's coalition lost its majority, is reportedly close to assembling one without him, potentially ending his tenure. Likely partners span Eisenkot's Yashar party, the centre-left Democrats, Naftali Bennett's Together and Avigdor Lieberman's Yisrael Beiteinu; the toughest obstacles are Arab-party cooperation and ultra-Orthodox demands.",
+      "date": "2026-12-01",
       "sources": [
         {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
         }
       ]
     },
     {
-      "title": "US Caribbean strikes death toll hits 246 as UN expert alleges crimes against humanity",
-      "summary": "A US strike killed six people Monday on a boat SOUTHCOM says was smuggling drugs, without public evidence, bringing the toll from the anti-cartel campaign to at least 246 since September 2025. A UN human rights expert has concluded the strikes violate international law and may amount to crimes against humanity; two survivor and victim-family lawsuits are pending.",
+      "title": "As Trump tries to demolish the ICC, Duterte's trial tests its survival",
+      "summary": "As the Trump administration sanctions International Criminal Court officials and presses allies to defund it, the court is holding its first trial of a former head of state in years: the Philippines' Rodrigo Duterte, over his deadly drug war. Supporters call it a proxy fight over whether the ICC can function while its most powerful critic works to dismantle it.",
       "date": "2026-12-01",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html"
         }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: North Korea and China, From Blood Allies to Wary Neighbors",
+    "title": "Concept in Review: Sudan's Civil War, and the Collapsing Effort to End It",
     "paragraphs": [
-      "China and North Korea's relationship was forged in the Korean War, when Mao sent over a million Chinese troops to stop North Korea's collapse after UN forces pushed toward the Chinese border in 1950. The two countries formalized the alliance in 1961 with the Sino-North Korean Treaty of Friendship, Cooperation, and Mutual Assistance -- still China's only formal mutual-defense treaty with any country, renewed as recently as 2021. Beijing and Pyongyang describe the bond, in the official phrase, as being \"sealed in blood,\" though relations cooled sharply more than once, including when China normalized ties with South Korea in 1992 and later backed UN sanctions over Pyongyang's nuclear tests.",
-      "For most of the last decade, China has been North Korea's economic lifeline by default: it accounted for over 98 percent of North Korea's recorded foreign trade in 2025, making Pyongyang almost entirely dependent on Beijing for fuel, food and hard currency despite the chilly diplomacy. But since Russia's invasion of Ukraine, Kim has tilted hard toward Moscow instead, trading troops and ammunition for money, technology and diplomatic cover in a way that sidelined China and reportedly irritated Beijing, which prefers a quieter, more controllable North Korea to one entangled in Putin's war.",
-      "Kim's state visit to Beijing this week, his first since his grandfather Kim Il Sung's in 1982, reads as a deliberate rebalancing: a signal to Moscow that North Korea has other options, and to Washington that any outreach to Pyongyang has to go through both capitals. China, for its part, gets to reassert its role as the senior partner in a relationship it never fully controlled, at a moment when a closer US-North Korea opening -- however unlikely in the near term -- would be the one outcome that genuinely spooks Beijing."
+      "Sudan's civil war began in April 2023, when a power-sharing partnership between the army and the paramilitary Rapid Support Forces (RSF) collapsed into open fighting in Khartoum. The two forces had jointly ousted longtime dictator Omar al-Bashir in 2019 and then jointly crushed a civilian-led democratic transition in a 2021 coup, but fell out over a plan to fold the RSF -- a force built from the Darfur \"Janjaweed\" militias blamed for genocide in the 2000s -- into the regular army under army chief Abdel Fattah al-Burhan's command. RSF leader Mohamed Hamdan Dagalo, known as Hemedti, refused to give up his parallel power base.",
+      "The war has since split the country in two: Burhan's army holds the Red Sea coast and a government seated in Port Sudan, while the RSF controls much of Darfur from a rival administration in Nyala, after both sides were accused of mass atrocities and ethnic killings. Estimates of the dead range from the low tens of thousands to the hundreds of thousands once famine and disease are counted, and it is the world's largest displacement crisis. The UAE has been repeatedly accused, including by a 2024 UN panel, of arming the RSF via Chad, which it denies.",
+      "A US-Saudi-Egyptian-UAE \"Quad\" formed in September 2025 to broker a ceasefire and civilian transition, but Sudan's army rejected its truce proposal in November, calling the UAE's role biased, and this week the UAE withdrew from the group entirely, saying the other three would not back its preferred terms. That leaves the war's international diplomacy thinner just as fighting over the besieged city of el-Fasher continues to drive civilians toward famine."
     ],
     "learn_more": [
       {
-        "name": "CFR Backgrounder: The China-North Korea Relationship",
-        "url": "https://www.cfr.org/backgrounder/china-north-korea-relationship"
+        "name": "The National: What is happening in Sudan? The Darfur conflict explained",
+        "url": "https://www.thenationalnews.com/news/mena/2025/11/05/what-is-happening-sudan-darfur-conflict-explained-rsf-saf"
       },
       {
-        "name": "Al Jazeera: 'Sealed in blood' -- where does the China-North Korea alliance stand today?",
-        "url": "https://www.aljazeera.com/news/2026/7/11/sealed-in-blood-where-does-the-china-north-korea-alliance-stand-today"
+        "name": "Bloomberg: Sudan Civil War – Conflict, Origins, Impact and Human Toll",
+        "url": "https://www.bloomberg.com/news/articles/2025-03-21/sudan-civil-war-how-the-conflict-began-and-what-its-impact-has-been"
       }
     ]
   },
   "world": [
     {
-      "title": "Trump administration issues blunt warning about commercial ties with China",
-      "summary": "The Trump administration delivered a pointed warning to US companies about the risks of deepening commercial ties with China, part of a broader push to pressure firms into rethinking supply-chain and investment exposure as tensions over chips, espionage and export controls keep rising. The warning lands the same week Jensen Huang testifies to Congress over Nvidia's China ties.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews"
-        }
-      ]
-    },
-    {
-      "title": "Spain's far-right Vox captured young voters on its way to kingmaker status",
-      "summary": "Analysis of Sunday's Spanish election shows Vox's surge was powered disproportionately by young voters, a demographic shift that helped push the far-right party into position to extract major concessions from the conservatives as they try to form a government and end Pedro Sanchez's tenure. It's the latest sign of a generational realignment reshaping European politics.",
+      "title": "Earth spent a full week above 2°C of warming for the first time",
+      "summary": "Average global temperatures stayed above 2°C over pre-industrial levels for a full week in late November, the first such streak on record, Copernicus data show, putting November on track to be the hottest on record. Scientists stress this is a short-term spike, not a breach of the Paris Agreement's long-term target, but call the scale of the records \"exceptional.\"",
       "date": "2026-12-01",
       "sources": [
         {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews"
+          "name": "Ars Technica / Inside Climate News",
+          "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
         }
       ]
     },
     {
-      "title": "Duterte's ICC trial becomes a proxy fight over the court's survival",
-      "summary": "Former Philippine president Rodrigo Duterte's ICC trial over his drug-war killings is unfolding as the Trump administration presses a broader campaign against the court, including sanctions on its officials. Duterte's case, the court's first trial of a former head of state in years, has become a test of whether the ICC can function while its most powerful critic actively works against it.",
-      "date": "2026-11-30",
+      "title": "Migrant boat from Senegal capsizes off Mauritania, killing at least 100",
+      "summary": "A boat carrying migrants from Senegal capsized off Mauritania, killing at least 100 people, one of the deadliest wrecks on the West African route to Europe this year. Mauritania and Senegal have become a growing departure point as European and North African routes tighten, and rescue officials expect the toll to climb as search efforts continue along the coast.",
+      "date": "2026-12-01",
       "sources": [
         {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
         }
       ]
     },
     {
-      "title": "UN: global human development progress has stalled to a historic low",
-      "summary": "A new UNDP report finds human development progress -- measured by health, education and income -- has slowed to its lowest pace since the pandemic, with multidimensional poverty rising for the first time since tracking began in 2010. UNDP blames conflict, food insecurity and intensifying climate shocks, which hit countries with the least capacity to recover the hardest.",
-      "date": "2026-12-01",
+      "title": "As Germany's far right nears power, spy chiefs move to shield secrets",
+      "summary": "German security officials are tightening rules on who can access classified intelligence, worried that an AfD-led state government could use ministerial oversight to reach into extremism investigations targeting the party itself. Because German states oversee domestic intelligence, a party the agency has designated extremist could soon help supervise its own monitors; the safeguards are untested and courts have yet to rule on AfD's status.",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html"
+        }
+      ]
+    },
+    {
+      "title": "Thai appeals court upholds Thaksin Shinawatra's royal-defamation acquittal",
+      "summary": "A Thai appeals court upheld former prime minister Thaksin Shinawatra's acquittal on a royal defamation charge over 2015 remarks about the coup that ousted his sister, ruling his comments targeted the military and a royal advisory body, not the king himself. Lese-majeste carries up to 15 years in prison and is among the world's harshest such laws, increasingly used against government critics.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss"
         }
       ]
     },
     {
-      "title": "HIV infections are rising in several countries as US-driven funding cuts bite",
-      "summary": "UNAIDS data show new HIV infections rose in Fiji, Madagascar, the Philippines, Pakistan, Venezuela, Egypt and Sudan between 2020 and 2025, with Fiji's cases up 115 percent. International HIV assistance fell 18 percent in 2025 and OECD donor aid dropped a record 23 percent in real terms, driven largely by the US shutting down USAID, disrupting clinics, testing and PrEP access.",
-      "date": "2026-12-01",
+      "title": "Baghdad and Erbil settle three of four longstanding disputes",
+      "summary": "Baghdad and Erbil reached agreement on three of four outstanding disputes at a meeting brokered by Iraq's judiciary, easing tension between the federal government and the autonomous Kurdistan region over territory, oil exports and budget shares. Iraq's president, prime minister and rival Kurdish party leaders all attended; a follow-up committee will tackle the unresolved fourth issue.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss"
         }
       ]
     },
     {
-      "title": "Houthi attack on Saudi gas station comes as Yemen's war displaces 370,000",
-      "summary": "A Houthi drone set fire to a gas station in Khamis Mushait, Saudi Arabia, retaliation the group says for Saudi strikes on Yemeni gas stations and civilian sites. The World Food Programme says the renewed war, reignited in July amid regional turmoil linked to Iran, has displaced over 370,000 people, nearly 40 percent of them women and children, concentrated in Taiz, Lahij and Aden.",
-      "date": "2026-12-01",
+      "title": "Papua New Guinea's parliament rejects Bougainville's independence bid",
+      "summary": "Papua New Guinea's parliament voted 81-25 against recognizing Bougainville's 2019 independence referendum, in which 97.7 percent of islanders backed secession after a 1990s civil war that killed 15,000 people. PM James Marape called it a \"defining moment\" but not final, proposing 15 more years of self-government and economic development before independence is revisited.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss"
         }
       ]
     }
   ],
   "india": [
     {
-      "title": "Delimitation Bill reaches final Lok Sabha vote amid Opposition walkouts",
-      "summary": "The special Parliament session's three Delimitation and women's-quota bills headed to a Lok Sabha vote Tuesday evening after Home Minister Amit Shah and Opposition leader Rahul Gandhi traded barbs in the final hours of debate. Congress MP Prashant Padole, injured in a road accident en route to Delhi, pushed to reach the House in time to vote against the bill.",
+      "title": "Lok Sabha passes delimitation and women's-quota bills amid walkouts",
+      "summary": "The Lok Sabha passed the Constitution amendment bills tying delimitation to 33% women's reservation in Parliament and state assemblies, after NDA MPs called it historic and Opposition members called it a BJP ploy to redraw constituencies ahead of 2029. Samajwadi Party's Dimple Yadav said the women's-quota framing was a \"mask\"; debate moved to the Rajya Sabha, where Nirmala Sitharaman said the reservation cannot happen without delimitation.",
       "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/women-in-the-house-ayes-call-the-bill-historic-noes-term-it-bjp-ploy-10987341/"
+        }
+      ]
+    },
+    {
+      "title": "NCP (SP) fractures further as Amar Kale defies whip on delimitation vote",
+      "summary": "Wardha MP Amar Kale became the third NCP (Sharadchandra Pawar) leader to break ranks in 24 hours, voting against the delimitation bill despite a party whip to support it. Kale said he wanted to reflect his constituents' opposition; his defiance, following two other resignations, deepens a split in Sharad Pawar's party over the bill.",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/amar-kale-lone-ncp-sp-mp-delimitation-bill-vote-10987831/"
+        }
+      ]
+    },
+    {
+      "title": "Navy chief says India is planning for a 230-ship fleet",
+      "summary": "Navy chief Admiral Krishna Swaminathan said India is planning to grow its fleet to 230 ships, calling today's security environment one being \"pulled in two directions\" that requires expanded combat capability. The target reflects India's push to modernize its navy amid rising maritime competition with China in the Indian Ocean.",
+      "date": "2026-12-02",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
+          "url": "https://www.thehindu.com/news/national/planning-to-have-230-ship-navy-chief-of-the-naval-staff-admiral-krishna-swaminathan/article71768588.ece"
         }
       ]
     },
     {
-      "title": "NCP(SP) fractures as a third leader resigns over the party's delimitation stance",
-      "summary": "Natasha Awhad became the third Nationalist Congress Party (Sharadchandra Pawar) leader to resign in 24 hours, after spokesperson Clyde Crasto and MP Amar Kale broke ranks over the party's support for the Delimitation Bill. Crasto's resignation letter to Sharad Pawar said he was choosing \"integrity and dignity\" over political gain as the party \"treads on a different path now.\"",
+      "title": "Deputy NSA: make bypassing India in tech supply chains \"strategically untenable\"",
+      "summary": "Deputy National Security Adviser Pavan Kapoor told a Bengaluru technology dialogue that India must embed itself so deeply in global tech value chains that \"bypassing India becomes strategically untenable,\" arguing capability, not just potential, confers geopolitical influence. The remarks reflect growing anxiety in New Delhi about dependence on US and Chinese technology supply chains.",
       "date": "2026-12-01",
       "sources": [
         {
           "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/ncp-sp-clyde-crasto-breaks-ranks-delimitation-bill-vote-10986131/"
-        }
-      ]
-    },
-    {
-      "title": "Owaisi says Muslim representation in Lok Sabha has fallen from 9% to 4.42%",
-      "summary": "AIMIM chief Asaduddin Owaisi told the Lok Sabha that Muslim representation has dropped from a peak of 9 percent in 1980 to 4.42 percent today, a deficit of 53 seats against the community's census share, while opposing the delimitation exercise. \"Will Abdul only lay carpets and serve as slaves?\" he asked, accusing the government of deliberately drawing constituencies to block Muslim leadership.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/will-abdul-only-lay-carpets-asaduddin-owaisi-attack-delimitation-in-lok-sabha-10986018/"
+          "url": "https://indianexpress.com/article/india/must-make-bypassing-india-in-global-tech-chains-strategically-unstable-deputy-nsa-10987442/"
         }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Heretic creator Philipp Emanuel Weidmann found dead in Bhopal in suspected suicide",
-      "body": "Weidmann, 41, a German open-source AI researcher who built Heretic, a widely used tool for modifying language-model behavior, was found dead at his home in Bhopal, where he had lived with his Indian wife since 2015. His final GitHub post, days earlier, warned that controlling the AI models we use is becoming a fight over \"free thought,\" closing: \"one should be proud to be labelled a heretic.\"",
-      "date": "2026-12-01",
+      "headline": "Warren Buffett, the \"Oracle of Omaha,\" dies at 96",
+      "body": "Warren Buffett, who turned a failing textile mill into Berkshire Hathaway, died Tuesday at 96. He leaves roughly $160 billion, nearly all in Berkshire stock, which his three children will not inherit but will direct to charitable foundations; in 2006 he pledged to give away over 99% of his fortune, and co-founded the Giving Pledge with Bill and Melinda Gates in 2010.",
+      "date": "2026-12-02",
       "sources": [
         {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
         }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Zvi Mowshowitz writes about OpenAI's push to make \"perplexity\" a shared, trackable number for how intelligent a model is getting -- while today's Aeon essay argues that models of the human mind keep failing because they ignore metabolism, the messy biological cost of thinking. Both pieces are really about the same trap: reaching for one clean, measurable number to stand in for something as layered as \"intelligence\" or \"mind.\" Where in this week's news -- the Huang hearings, Anthropic's encryption claim, the delimitation debate -- do you think a convenient metric is already doing the most damage by standing in for the real, messier thing it's supposed to measure?",
+    "connection_question": "This week held two very different AI-risk claims side by side. A pre-announced finding that Anthropic's AI had cracked post-quantum encryption went viral over the weekend, then collapsed on inspection into something \"wildly impractical\" -- real math, zero near-term danger. Meanwhile Paul Christiano, a serious alignment researcher with no track record of hype, told Dwarkesh Patel he thinks there's roughly a one-in-three chance of AI capable of overthrowing a government within a year. Both claims sound similarly dramatic on a headline. What's your own rule of thumb for telling which alarming AI claim deserves to be taken seriously and which deserves the Ars Technica treatment -- and did anything in today's news almost fool you either way?",
     "connection_basis": [
       {
-        "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-        "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
       },
       {
-        "title": "All Our Models of How the Mind Functions Are Missing Something",
-        "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+        "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+        "url": "https://www.dwarkesh.com/p/paul-christiano-2"
       }
     ],
-    "tags": ["ai", "metrics", "cognitive-science", "epistemics"]
+    "tags": [
+      "ai-safety",
+      "epistemics",
+      "ai",
+      "hype"
+    ]
   }
 }
