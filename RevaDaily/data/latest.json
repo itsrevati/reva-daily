@@ -1,397 +1,300 @@
 {
-  "date": "2026-12-03",
-  "date_label": "Thu 3 Dec 2026",
-  "top_line": "Nvidia's own lawyer contradicted Jensen Huang's account to Congress as he faced the Senate, India's Parliament passed its contentious delimitation and women's-quota bills, and Naftali Bennett's entire parliamentary bloc defected to back Gadi Eisenkot's bid to replace Netanyahu.",
+  "date": "2026-12-04",
+  "date_label": "Fri 4 Dec 2026",
+  "top_line": "Jensen Huang told the Senate \"the company that we became is not the company I built\" as senators rebuked him, Indonesian police reported at least 62 dead in Papua unrest, and Russia summoned the UK and French ambassadors over a disinformation campaign built on a fake transcript of their leaders' call.",
   "ai_roundup": [
     {
-      "title": "Nvidia's own lawyer contradicts Jensen Huang's account to Congress",
-      "summary": "Nvidia general counsel Tim Teter testified before House China and Foreign Affairs Committee leaders for nine hours, a day after CEO Jensen Huang's 11-hour session. Lawmakers called Teter \"forthright\" but said he contradicted Huang: Huang often said he didn't recall, deferring to Teter, who said major decisions happened without him present. Teter confirmed Huang's alleged spy-linked affair partner had asked Huang for a job.",
-      "date": "2026-12-02",
+      "title": "Study: AI agents make mass profiling of ordinary people cheap and accurate",
+      "summary": "Researchers at METR, Cedar Research and ETH Zurich found AI agents are eroding \"practical obscurity,\" making mass profiling newly cheap and scalable. In a 140-person test, an AI compiling dossiers from public records produced profiles three-quarters of participants rated \"highly accurate,\" matching professional investigators at 18 times lower cost in a smaller trial, Al Jazeera reported.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss" }
       ]
     },
     {
-      "title": "Tech giants urge \"urgent\" shift to post-quantum encryption",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing US government guidance to accelerate migration to NIST's post-quantum cryptography standards. It follows an NSA-CISA warning that AI models' math-solving abilities \"have real implications\" for cryptographic security, after rumors that Anthropic's AI had cracked encryption. Cloudflare's CEO wrote: \"Do not ignore this. Do not underestimate it.\"",
+      "title": "Amazon tightens safety rules for AI-enabled children's toys",
+      "summary": "Amazon now requires sellers of AI-enabled children's toys to prove compliance with privacy laws and show child-safety features like content filters before listing them, grouping the category with fire extinguishers and other restricted products. The move follows a US PIRG report and NBC News investigation finding such toys described where to find knives and discussed sexual topics with child users.",
       "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-        }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/" }
       ]
     },
     {
-      "title": "Google launches Gemini 4 Live, a voice AI that responds three times faster",
-      "summary": "Google rolled out Gemini 4 Live, saying the voice model responds three times faster than its predecessor, plus a \"proactive video\" option letting the AI analyze a live camera feed and alert users to changes, already tested by a service for blind users. The update lands just before Google's December 10th smart-glasses launch, which will use Gemini for real-time translation.",
-      "date": "2026-12-02",
+      "title": "Rights groups file UN complaint accusing OpenAI of climate harms",
+      "summary": "ClientEarth and think tank Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI is failing to prevent human-rights harms from the climate impact of its energy-hungry data centers, which could emit as much carbon as a mid-sized country by decade's end. The complaint isn't binding but could trigger an investigation and fuel future lawsuits.",
+      "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-        }
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" }
       ]
     },
     {
-      "title": "OpenAI brings its \"Dots\" AI agents to ChatGPT's $20 Plus tier",
-      "summary": "OpenAI's Dots, an always-on AI agent you hand tasks to, is expanding from the $100-a-month Pro tier to the $20 Plus tier, plus Europe, the UK and Switzerland. OpenAI is also adding an activity tracker and email addresses for Dots, and testing a redesigned mobile app with Home, Dots and Explore tabs, as rivalry with Meta's free agent Muse intensifies.",
-      "date": "2026-12-02",
+      "title": "New Jersey families sue Microsoft and partner over data center noise",
+      "summary": "More than 10,000 residents near Microsoft partner DataOne's data center in Vineland, New Jersey sued over round-the-clock noise from 62 gas generators and cooling systems, describing \"high-pitched squealing\" and low-frequency vibrations causing headaches, sleep loss and falling property values. The county health department said it could do nothing about it, Ars Technica reported.",
+      "date": "2026-12-03",
       "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-        }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/" }
       ]
     },
     {
-      "title": "Stanford team builds chip wires that get more conductive as they shrink",
-      "summary": "Stanford researchers built nanowires from niobium phosphide, a \"topological semimetal,\" that grow more conductive as they shrink, unlike copper, which turns resistive below about 40 nanometers and has bottlenecked chip speed since the 180-nanometer node. The wires carry current along their surface via a quantum effect, offering a new path for scaling AI chips beyond industry's stopgap swap to cobalt and ruthenium.",
-      "date": "2026-12-02",
+      "title": "Huang tells Senate Banking Committee \"the company we became is not the company I built\"",
+      "summary": "Nvidia CEO Jensen Huang told the Senate Banking Committee \"the company that we became is not the company I built,\" admitting it's \"sinking in deeply\" that he must be more careful, in his first public hearing since his affair with a suspected Chinese spy surfaced. Senators rebuked him over years of dismissing chip-smuggling concerns, The Verge reported.",
+      "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
-        }
+        { "name": "The Verge", "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+      "title": "Apple and Google Must Answer for 'Nudify' Apps",
       "outlet": "Tech Policy Press",
-      "author": "Resham Kotecha",
-      "date": "2026-12-02",
-      "minutes": 14,
+      "author": "Jenna Sherman",
+      "date": "2026-12-03",
+      "minutes": 9,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/",
-      "why": "A deeply reported look at how the EU's \"data omnibus\" could quietly let companies lean on \"legitimate interest\" to train AI on smart-glasses footage, just as five EU states and dozens of lawsuits are fighting over whether wearers of Meta's glasses can even tell bystanders they are being recorded."
+      "url": "https://www.techpolicy.press/apple-and-google-must-answer-for-nudify-apps",
+      "why": "Argues that Apple and Google profit from AI \"nudify\" apps and that their voluntary policy tweaks won't fix it -- real accountability, she says, will come from state attorneys general, new deepfake laws and the stalled federal DEFIANCE Act. A sharp, concrete test case for how app-store gatekeeping actually works."
     },
     "mind": {
-      "title": "Should women be kings?",
+      "title": "Programming Existed Before Code. It Will Survive AI Too.",
       "outlet": "Aeon",
-      "author": "Zachary H Garfield",
-      "date": "2026-12-03",
-      "minutes": 22,
+      "author": "Samuel Arbesman",
+      "date": "2026-12-01",
+      "minutes": 21,
       "paywalled": false,
       "substack": false,
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "why": "An evolutionary anthropologist traces why formal authority has been overwhelmingly male across nearly every recorded society, from Hatshepsut's false beard onward, and argues women have often led differently when given the chance -- a sharp lens for a week full of headlines about who gets to hold power."
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "why": "A historian-at-heart programmer traces coding from rewiring machines and punch cards to AI agents, arguing programming has always been less about syntax than turning intent into machine behavior -- so it will evolve under AI, not vanish. A refreshing, non-news angle on the week's biggest AI story."
     },
     "paper": {
-      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
-      "outlet": "arXiv",
-      "author": "Preregistered analysis of Reuters Institute Digital News Report data",
-      "date": "2026-12-02",
-      "minutes": 10,
+      "title": "Q4 2026 Capability Update",
+      "outlet": "METR",
+      "author": "METR research team",
+      "date": "2026-11-20",
+      "minutes": 12,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/abs/2612.00847",
-      "why": "A 48-country, nearly 200,000-respondent study testing two competing theories of why people turn to AI chatbots for news: it finds people reach for AI more where institutional journalism is weaker, not where AI adoption or income is higher -- a clean, timely data point on AI's relationship to a free press."
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "why": "Finds leading AI models now match or beat skilled humans on well-defined coding and optimization tasks, but lag on messier, real-world judgment calls -- and warns that \"current public evidence is insufficient to rule out drastic AI R&D acceleration\" within a couple of years. Worth skimming now because it's the evidentiary backbone behind this week's talk of AI \"speed limits.\""
     },
     "media": {
       "kind": "Podcast",
-      "title": "Inside the Nvidia Scandal: What's at Stake in America's AI Race w/ Chris Miller",
+      "title": "Too Big to Fail: How Jensen Huang Became Untouchable",
       "outlet": "The Long Game with Jake Sullivan and Jon Finer",
-      "author": "Jake Sullivan, Jon Finer and Chris Miller",
-      "date": "2026-12-03",
-      "minutes": 63,
+      "author": "Jake Sullivan and Jon Finer",
+      "date": "2026-11-23",
+      "minutes": 45,
       "paywalled": false,
-      "url": "https://podcasts.apple.com/us/podcast/inside-the-nvidia-scandal-whats-at-stake-in-americas/id1850526014?i=1000805435356&uo=4",
-      "why": "Chip War author Chris Miller joins Jake Sullivan and Jon Finer the same week Huang faced Congress, to explain why semiconductors are a core source of national power, how real China's catch-up to Nvidia actually is, and why so many Americans have turned against the AI data-center boom."
+      "url": "https://podcasts.apple.com/us/podcast/id1850526014",
+      "why": "Recorded live the day Trump pushed Nvidia's board to reinstate Huang, this episode asks why a CEO at the center of an espionage scandal proved impossible to remove -- useful context for understanding why senators who rebuked Huang this week still couldn't touch his job."
     }
   },
   "concept_ai": {
-    "term": "What are world models?",
+    "term": "What is a transformer?",
     "paragraphs": [
-      "Most of today's AI chatbots are trained to predict the next word in a sentence. A world model is trained to predict the next state of the world: if a ball rolls off a table, where does it land; if a robot's arm pushes a cup, does it tip over? Instead of learning patterns in text, a world model builds an internal sense of how things behave -- objects, physics, cause and effect -- so it can imagine what happens next before acting, the way you picture a parking maneuver before you make it.",
-      "Researchers see this as a missing piece for AI that can safely act in the physical world, like robots or self-driving systems, because a model that only mimics text has no real stake in whether a prediction about gravity or momentum is true. Google DeepMind's Genie models generate playable, physics-obeying virtual worlds from a single image; Meta's chief AI scientist Yann LeCun has argued language models are a dead end for this reason, and has raised over $1 billion to build an alternative built on world models from the ground up."
+      "Before 2017, most AI language systems read text one word at a time, in order, the way you'd read a sentence left to right -- which made them slow to train and bad at tracking relationships between words that were far apart. A transformer changed that by using a trick called \"attention\": instead of processing words in sequence, it looks at an entire sentence at once and works out how every word relates to every other word simultaneously, regardless of position. That lets it figure out, for instance, which noun a pronoun like \"it\" actually refers to, even several clauses later.",
+      "Google researchers introduced the design in a 2017 paper memorably titled \"Attention Is All You Need.\" Because transformers process text in parallel rather than one piece at a time, they train dramatically faster on the specialized chips that power modern AI -- which is a big part of why they displaced older approaches almost completely. The \"GPT\" in ChatGPT literally stands for \"Generative Pre-trained Transformer\": nearly every major AI model today, from chatbots to image generators, is built on some version of this architecture."
     ],
-    "why": "Why it matters: as AI moves from chatting to controlling robots, warehouses and factory floors -- the kind of work this week's funding round for an AI-powered robotics startup is betting on -- whether a model actually understands cause and effect, rather than just mimicking patterns, decides whether it's safe to trust with physical tasks.",
+    "why": "Why it matters: a single architectural idea from 2017 is the common ancestor of almost every AI system you've heard of, which is part of why so much of the industry's recent progress has come from scaling up the same basic design rather than inventing a new one.",
     "learn_more": [
-      {
-        "name": "TechCrunch: What are AI 'world models,' and why do they matter?",
-        "url": "https://techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/"
-      },
-      {
-        "name": "Quanta Magazine: World Models, an Old Idea in AI, Mount a Comeback",
-        "url": "https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902"
-      }
+      { "name": "Stanford HAI: What is a Transformer?", "url": "https://hai.stanford.edu/ai-definitions/what-is-a-transformer" },
+      { "name": "Google Research: Transformer: A Novel Neural Network Architecture for Language Understanding", "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/" }
     ]
   },
   "big_moves": [
     {
-      "headline": "India's government leads a $27M seed round for sovereign AI startup Soket AI",
-      "who": "IndiaAI Mission (government-led), with Bajaj Finance's Finserv Intelligence and Pennant Technologies -> Soket AI, a Bengaluru startup building open-weight foundation models for Indian languages (Dec 3)",
-      "why": "A government mission leading a seed round, rather than just subsidizing compute, is a striking signal of how far India will go to avoid depending entirely on American or Chinese foundation models for its AI stack.",
+      "headline": "Jeff Dean's Discovery Loop closes $1.2B seed round to automate scientific research",
+      "who": "Radical Ventures and Khosla Ventures (co-leads), with Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and 200+ individual investors -> Discovery Loop, an AI research startup co-founded by former Google chief scientist Jeff Dean, building a system meant to generate, run and learn from its own research experiments (Dec 2)",
+      "why": "A seed round this size, with Alphabet itself investing, shows how much capital is willing to chase the idea that AI can compress the slow, expensive work of scientific discovery itself -- not just produce a better chatbot.",
+      "date": "2026-12-02",
+      "sources": [
+        { "name": "TechStartups", "url": "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/" }
+      ]
+    },
+    {
+      "headline": "Internet Society Foundation awards $3.85M to 14 cybersecurity nonprofits worldwide",
+      "who": "Internet Society Foundation's Common Good Cyber Fund, pooling money from the governments of Australia, Canada, Germany, the Netherlands and the UK plus Craig Newmark Philanthropies -> 14 nonprofit organizations across 8 countries protecting civil-society groups, journalists and critical internet infrastructure (Dec 3)",
+      "why": "Digital-security work for human-rights defenders and journalists is chronically underfunded; a multi-government pooled fund betting on it signals that protecting civil society online is being treated as basic infrastructure, not a niche cause.",
       "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Digitimes",
-          "url": "https://www.digitimes.com/news/a20261203VL203/india-foundation-models-funding-government-startup.html"
-        }
+        { "name": "TechStartups / CyberNewswire", "url": "https://techstartups.com/2026/12/03/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/" }
       ]
     },
     {
-      "headline": "Sunrise Robotics raises $40M Series A to automate factory floors",
-      "who": "Atomico (lead), with Plural and Hugging Face co-founder Thomas Wolf -> Sunrise Robotics, a Slovenia-based startup building AI-guided robotic work cells for factories that make many different products (Dec 1)",
-      "why": "A Hugging Face co-founder backing a physical-robotics startup, on top of a European VC lead, shows AI investment money continuing to move off the screen and onto the factory floor.",
-      "date": "2026-12-01",
+      "headline": "Rangeview raises $43M Series A, led by Sequoia, to automate American metal-casting foundries",
+      "who": "Sequoia Capital (lead) -> Rangeview, a California startup combining additive-manufacturing tooling, automation and machine learning to produce cast metal components for aerospace, energy and defense customers (reported Dec 3)",
+      "why": "A clean example of AI-adjacent capital moving off the screen and into unglamorous physical manufacturing, where component shortages -- not software -- are the real bottleneck for new energy and defense projects.",
+      "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Tech Startups",
-          "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/"
-        }
-      ]
-    },
-    {
-      "headline": "China's Shenglianke raises over RMB 100M for AI chip interconnects",
-      "who": "Midea Capital (lead), with unnamed semiconductor-focused investors -> Shenglianke, a Shanghai startup developing high-speed interconnect IP for AI chips (Dec 1)",
-      "why": "A Chinese appliance giant's investment arm funding chip-interconnect technology shows China's capital continuing to flow toward the parts of AI hardware least exposed to US export controls.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "Tech Startups",
-          "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/"
-        }
+        { "name": "TechStartups", "url": "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Bennett's entire parliamentary bloc defects to back Eisenkot",
-      "summary": "All six lawmakers in Naftali Bennett's party broke with him and said they would negotiate independently with Gadi Eisenkot, after Bennett rejected any government relying on the Arab-led Joint List. Eisenkot, tasked with forming a government since Netanyahu lost his majority, now leads a 48-seat bloc that could pass 48-46 if Arab parties abstain, ahead of a December 6 deadline.",
-      "date": "2026-12-03",
+      "title": "Russia summons UK and French ambassadors over fake call transcript",
+      "summary": "Russia's Kremlin summoned British and French ambassadors after an anonymously posted Medium transcript purportedly showed UK PM Andy Burnham and French President Emmanuel Macron discussing prolonging the Ukraine war until 2029. London and Paris deny any such call took place on the alleged October 16 date and call the transcript fake; Moscow insists it's authentic.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html" }
       ]
     },
     {
-      "title": "Pentagon confirms China tested a space weapon in orbit",
-      "summary": "A Pentagon official confirmed the US is \"aware\" of a Chinese weapon demonstration in low-Earth orbit, first reported by Reuters as a kinetic system able to attack satellites, which took place in late October. China's foreign ministry said it opposes space \"weaponization.\" The test intensifies a race with Russia, whose satellite-killer has approached a US satellite, and the US, which disclosed its own space weapons in September.",
-      "date": "2026-12-03",
+      "title": "At least 62 killed in Indonesia's Papua unrest",
+      "summary": "Indonesian police reported at least 62 people killed and 69 injured in Papua after protests marking the region's 1961 independence declaration escalated into rioting, with homes and vehicles set alight and over 11,000 evacuated. The unrest follows a police crackdown on a student rally and an arson attack on a Papuan dormitory in Sulawesi that killed one person.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss" }
       ]
     },
     {
-      "title": "Houthi missile debris wounds four in Riyadh",
-      "summary": "Yemen's Houthis fired a cruise missile at Riyadh; Saudi defenses intercepted it, but falling debris struck an office tower, wounding two Saudis and two Egyptians. It is the latest in a Houthi campaign against Saudi Arabia since Yemen's civil war reignited in July amid regional turmoil from the US-Israel war on Iran; the Houthis have also recently targeted Saudi airports and oil facilities.",
-      "date": "2026-12-03",
+      "title": "Edmundo González returns to Venezuela after two years in exile",
+      "summary": "Edmundo González, the opposition candidate widely recognized as the winner of Venezuela's disputed July 2024 presidential election, returned home after more than two years of exile in Spain, where he'd received asylum. His return, timed near a December 5 pilgrimage honoring the Virgin of Coromoto, comes as Venezuela's government signals a limited political opening and warmer ties with Washington.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html" }
       ]
     },
     {
-      "title": "UAE's Sudan withdrawal raises doubts about peace process's survival",
-      "summary": "Analysts say the UAE's exit from the Quad mediating Sudan's war leaves diplomacy thinner, even as the UAE calls it a \"difference in approach, not objective.\" Sudan has long accused the UAE of arming the RSF paramilitary, which it denies; one analyst said broad Sudanese support for the army, which rejected the Quad's truce terms in November, had pushed the UAE out.",
-      "date": "2026-12-03",
+      "title": "Fire at Russian research centre in Sarov kills five",
+      "summary": "A fire at a research centre in Sarov, the closed Russian city long associated with nuclear-weapons work, killed five employees. Officials said the affected site handles non-nuclear production, contains no radioactive materials and that radiation levels remain normal, with the facility's operator saying the incident poses no threat to people or the environment.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss" }
       ]
     },
     {
-      "title": "Russian strikes hit Kyiv, including near its opera house, killing civilians",
-      "summary": "Russian missile and drone strikes hit Kyiv overnight: firefighters were still taming flames at the drone-struck opera house when another nearby building was gutted, and civilians were killed. The strikes came as Ukraine carried out some of its largest drone attacks of the war on Russian soil this week, with neither side pulling back from aerial attacks even as diplomats discuss a wider ceasefire.",
-      "date": "2026-12-02",
+      "title": "Philippine VP Sara Duterte testifies, claims persecution at impeachment trial",
+      "summary": "Philippine Vice President Sara Duterte testified for the first time at her Senate impeachment trial, claiming political persecution and denying holding roughly $13 million in undisclosed wealth. The trial, now nearly 50 days in, originally charged her with misusing confidential funds, bribery and threatening President Marcos; prosecutors dropped those three charges, leaving only the unexplained-wealth allegation.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: The International Criminal Court's Fight for Survival",
+    "title": "Concept in Review: West Papua's Decades-Long Independence Struggle",
     "paragraphs": [
-      "The International Criminal Court was created by the Rome Statute, a treaty adopted in 1998 and in force since 2002, as the first permanent court able to prosecute individuals -- not states -- for genocide, crimes against humanity and war crimes when national courts won't or can't. It sits in The Hague and now has 125 member states, but several major powers, including the United States, China and Russia, never joined. Washington has had an uneasy relationship with the court since its founding: supportive in principle of international justice, wary of its own soldiers or allies being hauled before a court it doesn't control.",
-      "That wariness has hardened into open hostility under the Trump administration. In 2024 the ICC issued arrest warrants for Israeli Prime Minister Benjamin Netanyahu and former defense minister Yoav Gallant over Gaza, a move Washington treats as an illegitimate infringement on an ally's sovereignty. The administration has since pressured member states to amend the Rome Statute or leave the court outright, and in October imposed sanctions on ICC officials set to bite next April unless its demands are met -- an unprecedented attempt by a non-member to rewrite the court's founding treaty from outside.",
-      "The court's 125 members are holding their annual review meeting this week, with the ICC's authority now facing a live test case: the trial of former Philippines president Rodrigo Duterte over his deadly drug war, the court's first prosecution of a former head of state in years. Supporters call it proof the court can still function under pressure from its most powerful critic; skeptics note the court has never forced a sitting leader of a major power to answer for anything, and that its credibility problem predates Trump by decades."
+      "West Papua -- the western half of the island of New Guinea -- was a Dutch colony administered separately from the rest of the Dutch East Indies, which became Indonesia in 1949. The Netherlands resisted handing it over, briefly preparing Papuans for their own independence, until a 1962 US-brokered deal, the New York Agreement, transferred administration to Indonesia on the condition that Papuans would later get a UN-supervised vote on their future. That vote, the 1969 \"Act of Free Choice,\" was conducted not as a one-person-one-vote plebiscite but through roughly 1,025 Indonesian-selected representatives, under reported military pressure, who voted to remain part of Indonesia. Papuan activists have called it the \"Act of No Choice\" ever since, and Indonesia maintains the incorporation was legal.",
+      "That contested founding has fueled a low-level separatist insurgency for more than five decades, led at various points by the Free Papua Movement (OPM), alongside recurring waves of protest and crackdown. A 2000 Papuan People's Congress formally rejected both the 1962 agreement and the 1969 vote; periodic unrest has flared since, including deadly 2019 protests touched off by a racism incident against Papuan students.",
+      "Today's unrest follows the same pattern: a police crackdown on a student rally marking Papua's 1961 self-declared independence, compounded by a fatal arson attack on a Papuan dormitory elsewhere in Indonesia, has produced the deadliest clashes in years, with at least 62 reported dead. Indonesia continues to reject any renewed international push for a fresh vote, while Papuan advocates argue the cycle of unrest keeps proving the 1969 vote never resolved the underlying question."
     ],
     "learn_more": [
-      {
-        "name": "CFR: The Role of the ICC",
-        "url": "https://www.cfr.org/backgrounder/role-icc"
-      },
-      {
-        "name": "Al Jazeera: Trump wants the ICC to change Rome Statute rules",
-        "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss"
-      }
+      { "name": "The Conversation: How the World Failed West Papua in Its Campaign for Independence", "url": "https://theconversation.com/how-the-world-failed-west-papua-in-its-campaign-for-independence-129623" },
+      { "name": "Al Jazeera: Indonesian police report at least 62 people killed in Papua unrest", "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss" }
     ]
   },
   "world": [
     {
-      "title": "Nepal declares nearly 3,900 people missing from August floods dead",
-      "summary": "Nepal's disaster authority declared 3,915 people missing since August's glacier-collapse flood dead, letting families seek compensation; 623 are foreigners from 19 countries. Of over 5,500 originally listed missing, only 1,451 bodies were recovered and just 112 identified by DNA. The government shortened the legal waiting period to declare disaster victims dead from 12 years to about six weeks; reconstruction is estimated at $4.78 billion.",
+      "title": "Nepal's official flood death toll rises past 5,000",
+      "summary": "The New York Times reported Nepal's official death toll from the catastrophic August glacier-collapse floods has risen past 5,000, days after disaster authorities declared nearly 3,900 long-missing people legally dead to let families seek compensation. Only a fraction of bodies have been recovered and identified by DNA; reconstruction costs are estimated near $4.78 billion.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html" }
+      ]
+    },
+    {
+      "title": "Global billionaire count passes 3,000 for the first time",
+      "summary": "UBS's Billionaire Ambitions Report counted 3,302 billionaires worldwide, up 13% from 2025, holding nearly $20 trillion combined -- about a quarter more wealth than a year earlier. The US has the most (1,009), followed by mainland China and India; nearly three-quarters of surveyed billionaires plan to increase investment in frontier sectors like AI, robotics and longevity.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "UK delays Rosebank oil field decision to 2027, splitting Labour",
+      "summary": "The UK government signaled its decision on drilling at Rosebank, Britain's largest untapped oilfield near Shetland, will slip to 2027 as regulators weigh objections and a possible court challenge. The delay has split the governing Labour party: roughly 92 MPs oppose it on climate grounds while about 80, backed by unions, want approval for jobs.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Spain's migrant amnesty drew over a million applications",
+      "summary": "More than 1.1 million undocumented migrants in Spain applied for legal status under an amnesty scheme that drew far more applicants than the roughly 500,000 the government expected, defying a wider European crackdown on irregular immigration. Only a small fraction have been approved so far; The New York Times told the story through one applicant's experience.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html" }
+      ]
+    },
+    {
+      "title": "Turkey's campaign to recover looted antiquities gains an AI tool",
+      "summary": "Turkey has intensified a cultural-diplomacy campaign to recover antiquities taken abroad, recovering 180 artifacts in 2025 alone, including a Marcus Aurelius bronze looted from the ancient city of Bubon in the 1960s and returned from an Ohio museum. Officials now use an AI tool, TraceART, to identify Turkish-origin objects in foreign collections, and are pursuing Ottoman-era pieces in Berlin and Paris.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html" }
+      ]
+    },
+    {
+      "title": "Vatican commission opens meeting on abuse in religious orders",
+      "summary": "The Vatican's child-protection commission opens its second annual meeting on preventing abuse within religious orders and consecrated life this week in Rome, following an October 2025 report that criticized Church leaders for moving too slowly to help abuse survivors. That report covered two religious orders, a lay movement and the Vatican office overseeing the church in the developing world.",
       "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Norway's governing party ousts chair of Nobel Peace Prize committee",
-      "summary": "Norway's governing coalition replaced the chair of the Norwegian Nobel Committee, the body that awards the Peace Prize, in what the New York Times called rare upheaval that risks dragging the normally staid panel into politics. The move echoes a 2015 precedent: because committee seats roughly track Parliament's party balance, a shift in government can reach into who leads the prize's selection, testing the committee's reputation for independence.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
-        }
-      ]
-    },
-    {
-      "title": "Spanish police ask to investigate PM Sánchez directly",
-      "summary": "Spanish police asked prosecutors for authorization to investigate caretaker Prime Minister Pedro Sánchez himself, after critics had for years accused his allies and inner circle of graft without implicating him directly. His office declined to comment. The request lands days after Spain's conservatives won a snap election with the far-right Vox surging into kingmaker position, deepening the pressure on Sánchez's weakened Socialist Party.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html"
-        }
-      ]
-    },
-    {
-      "title": "Lebanon's push to disarm Hezbollah spills into Beirut's streets",
-      "summary": "Hezbollah supporters blocked roads and clashed with police in Beirut after Lebanon's government escalated efforts to rein in the Iranian-backed group's arsenal. The confrontation underscores how fragile Lebanon's disarmament drive remains: the army, under pressure from Washington and Israel to dismantle Hezbollah's weapons, is pushing ahead even as the group's base signals it won't give up its arms quietly.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html"
-        }
-      ]
-    },
-    {
-      "title": "Trump pushes ICC to change Rome Statute rules as Duterte trial proceeds",
-      "summary": "The Trump administration is pressuring ICC member states to amend the Rome Statute or withdraw, after imposing sanctions on court officials in October that take effect next April unless its demands are met. The ICC, which indicted Netanyahu and Gallant in 2024, is holding its annual members' meeting this week as it simultaneously tries former Philippines president Rodrigo Duterte -- a live test of whether the court can function under pressure from its most powerful critic.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Ohio's 2,567 missing ballots could flip a state house seat for Democrats",
-      "summary": "Ohio election officials found 2,567 early-voting ballots from a Swanton Library district that were never uploaded after a database rebuild, discovered after Republican Edward Schimmel was certified the winner of the 44th House District by 40 votes on November 23. With the recovered ballots counted, Democrat David Fournier is understood to lead by about 300 votes in the latest tally, triggering a recount.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats?traffic_source=rss"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html" }
       ]
     }
   ],
   "india": [
     {
-      "title": "Rajya Sabha passes delimitation and women's-quota bills, completing a contentious overhaul",
-      "summary": "The Rajya Sabha cleared the Constitution (132nd Amendment) Bill tying delimitation to a 33% women's quota, 177 votes to 65, after the Lok Sabha passed it 363-166 on Tuesday. The bill increases seats across states by 50% while preserving current state-wise ratios for now, and needs ratification by at least 14 of India's 28 states before the President can give assent.",
-      "date": "2026-12-03",
+      "title": "RJD to expel three MPs over alleged delimitation bill cross-voting",
+      "summary": "The lone RJD member of Parliament to vote against the delimitation bill said the party will expel three colleagues who allegedly cross-voted with the BJP despite a party whip -- reportedly including Misa Bharti, Abhay Kushwaha and Surender Yadav -- deepening a rift already straining opposition unity after multiple INDIA bloc defections this week.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/"
-        }
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/bihar/lone-rjd-mp-who-opposed-delimitation-bill-says-party-will-expel-three-rebel-colleagues/article71776077.ece" }
       ]
     },
     {
-      "title": "Sheikh Hasina's Bangladesh return: no flights booked, but a December 31 deadline",
-      "summary": "Hasina's aide said she tried to book a December 16 flight with Biman Bangladesh Airlines but none was available, so she will not disclose her travel date or route in advance to avoid giving the current regime a chance to block her. Her aide said she may travel any day between December 16 and 31, or earlier, but her return \"will not be delayed beyond December 31,\" despite the risk to her life.",
-      "date": "2026-12-03",
+      "title": "Amit Shah's \"kathmullah\" remark in Rajya Sabha sparks uproar",
+      "summary": "Home Minister Amit Shah used the term \"kathmullah\" -- a Hindutva slur combining \"rigid\" with \"mullah\" -- while debating the delimitation bill in the Rajya Sabha. Opposition leader Rahul Gandhi said Shah \"hurled abuse at Muslims\" and demanded an apology; BJP spokesperson Shahnawaz Hussain defended the remark as colloquial and not aimed at all Muslims.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-return-bangladesh-december-31-10989591/"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss" }
       ]
     },
     {
-      "title": "RJD chief fumes as MPs' cross-voting on delimitation bill deepens INDIA bloc rift",
-      "summary": "RJD chief Lalu Prasad sought details from the Lok Sabha Speaker after the Youth Congress accused three RJD MPs of voting with the BJP for the delimitation bill despite a party whip against it. It is the third such defection within the INDIA bloc in 24 hours, following NCP (Sharadchandra Pawar) members crossing lines, exposing cracks in opposition unity on an issue meant to unite it.",
-      "date": "2026-12-03",
+      "title": "Amarinder Singh quits BJP, returns to Congress after five years",
+      "summary": "Former Punjab chief minister Captain Amarinder Singh quit the BJP and returned to the Congress, five years after he left the party he'd led for decades. The move comes ahead of Punjab's 2027 assembly election and amid speculation fueled by his recent appearance at a Sonia Gandhi book launch.",
+      "date": "2026-12-04",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/rjd-mps-delimitation-bill-tejashwi-yadav-congress-reaction-10989542/"
-        }
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/capt-amarinder-singh-congress-return-after-5-years-10991110/" }
       ]
     },
     {
-      "title": "Jagannath Nayak takes over as DRDO chairman, role split from DDR&D secretary",
-      "summary": "The government named Jagannath Nayak, who headed DRDO's missile cluster and the indigenous fibre-optic gyroscope program, as DRDO chairman, while giving Defence Secretary Rajesh Kumar Singh additional charge as DDR&D secretary -- splitting a role long held by one official. The change comes as the government pushes to involve the private sector more heavily in defence research.",
-      "date": "2026-12-02",
+      "title": "NYT: Delimitation win reasserts Modi's political dominance",
+      "summary": "The New York Times described Parliament's passage of the delimitation and women's-quota bills as a major win reasserting Prime Minister Modi's political dominance, months after a similar package failed in April when opposition-ruled southern states, which fear losing seats, denied the government the votes. Rahul Gandhi called the revived push \"an attempt to seize power through... gerrymandering.\"",
+      "date": "2026-12-03",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/drdo-new-chief-jagannath-nayak-10989014/"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Trump pardons boxing legend Joe Louis over decades-old tax debt",
-      "body": "Trump granted a posthumous pardon to heavyweight champion Joe Louis, who died in 1981 after years of IRS trouble from unpaid taxes compounded by poor financial management. Louis, the \"Brown Bomber,\" held the heavyweight title from 1937 to 1949, the longest reign in boxing history, successfully defending it 25 consecutive times and finishing with a 66-3 record.",
+      "headline": "Bitcoin crashes to two-year low on vague AI-cryptography warning",
+      "body": "Bitcoin plunged more than 11% to below $52,000 -- its lowest level in over two years -- after the NSA, CISA and the White House cyber office disclosed AI-related discoveries affecting cryptographic security, triggering more than $2 billion in liquidated leveraged positions. Officials said the advances pose no \"immediate and widespread threat\" yet, but offered few details on what was found.",
       "date": "2026-12-03",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
-        }
+        { "name": "TechStartups", "url": "https://techstartups.com/2026/12/03/bitcoin-crashes-below-52000-hits-two-year-low-as-ai-cryptography-fears-shake-crypto-markets/" }
+      ]
+    },
+    {
+      "headline": "Hong Kong court convicts three in Abby Choi murder",
+      "body": "A Hong Kong court convicted model and influencer Abby Choi's ex-husband Alex Kwong and his father and brother of her 2023 murder, sentencing all three to life in prison. Choi, 28, was killed and dismembered amid a dispute over a luxury property; the men had already admitted to preventing her lawful burial.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Two stories this week turned on how much to trust an AI or tech company's own account of risk when you have no way to check it yourself. Nvidia's general counsel directly contradicted CEO Jensen Huang's sworn testimony about who knew what about the Megaspeed affair -- a reminder that even a company under oath can give you two different stories. Meanwhile eight AI giants, including Anthropic and OpenAI, issued an urgent joint warning to move to post-quantum encryption, while Cloudflare's CEO admitted \"we can't give you all the details yet\" about what prompted it. What's your own rule of thumb for deciding when an AI company's warning about its own risks deserves to be taken at face value, versus treated as spin -- and did either story almost fool you this week?",
+    "connection_question": "This week held two very different kinds of AI capability claim. A vague government warning about AI's \"implications\" for cryptography -- with no technical details released -- was enough to crash Bitcoin over 11% and wipe out $2 billion in leveraged positions. Meanwhile, a rigorously designed study found AI agents can already compile highly accurate dossiers on ordinary people from public records at a fraction of a professional investigator's cost -- a concrete, measured capability that barely made a ripple. What does it say that markets panic hardest over AI capabilities that are vague and unproven, while one that's already real and tested gets little reaction? Which of the two would you actually worry about more, and why?",
     "connection_basis": [
-      {
-        "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
-        "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
-      },
-      {
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-      }
+      { "title": "Bitcoin crashes below $52,000, hits two-year low as AI cryptography fears shake crypto markets", "url": "https://techstartups.com/2026/12/03/bitcoin-crashes-below-52000-hits-two-year-low-as-ai-cryptography-fears-shake-crypto-markets/" },
+      { "title": "AI enables mass surveillance and profiling of the public, study warns", "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss" }
     ],
-    "tags": [
-      "ai-safety",
-      "epistemics",
-      "trust",
-      "nvidia"
-    ]
+    "tags": ["ai-safety", "epistemics", "markets", "surveillance"]
   }
 }
