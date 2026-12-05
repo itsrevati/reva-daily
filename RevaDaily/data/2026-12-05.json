@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-05",
+  "date_label": "Sat 5 Dec 2026",
+  "top_line": "Armed separatists took dozens of foreign and local workers hostage at Barrick's Reko Diq copper-gold mine in Pakistan's Balochistan province, a leaked transcript showed Jensen Huang telling Congress \"I don't know\" 122 times, and Gadi Eisenkot said he hopes to swear in a new Israeli government within the week.",
+  "ai_roundup": [
+    {
+      "title": "Chamberlain quietly grants itself a permanent license to train AI on garage-camera footage",
+      "summary": "Chamberlain, maker of the myQ smart garage-door openers and cameras used by millions of US households, rewrote its terms of service to give itself a permanent, irrevocable license to customer data, including camera footage, which it says it may use to train AI, The Verge reported. The change arrived without a prominent notice to existing users.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" }
+      ]
+    },
+    {
+      "title": "California's new chatbot law lets customers demand a human agent starting 2027",
+      "summary": "Under California's Right to Human Customer Service Act, signed by Governor Newsom in September and taking effect in 2027, businesses earning over $500 million a year must make a good-faith effort to connect a customer to a human within 15 minutes of being asked, and chatbots must disclose they are not human. Ars Technica detailed the law as frustration with AI customer service mounts.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/" }
+      ]
+    },
+    {
+      "title": "Leaked transcript: Nvidia's Huang said \"I don't know\" 122 times in closed-door testimony",
+      "summary": "A transcript of Jensen Huang's closed-door testimony to congressional investigators, obtained and published this week, shows the Nvidia CEO answering \"I don't know\" 122 times when pressed on chip-smuggling and his ties to a suspected Chinese spy, Al Jazeera reported. Investigators called the pattern evidence of \"willful blindness\" rather than genuine ignorance.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "EU orders Meta to overhaul ad screening after AI-generated scam ads evade detection",
+      "summary": "European regulators ordered Meta to strengthen protections against AI-generated scam advertisements running on Facebook and Instagram, The New York Times reported, intensifying EU scrutiny of Meta's ad-review systems. The order follows months of complaints that fraudulent ads, many built with generative AI, were slipping past the company's automated moderation.",
+      "date": "2026-12-03",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html" }
+      ]
+    },
+    {
+      "title": "Eric Trump-backed robot-soldier startup implodes amid missed payroll, co-founder exit",
+      "summary": "Foundation Future Industries, a humanoid-military-robot startup advised by Eric Trump, is unraveling after missing payroll twice and a co-founder's departure, Ars Technica reported. CEO Sankaet Pathak reportedly borrowed $4.6 million from the company for a home purchase even as it seeks a new round at a $3 billion valuation.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Intellectual Debt After Generative AI",
+      "outlet": "Noema Magazine",
+      "author": "James O'Sullivan",
+      "date": "2026-12-03",
+      "minutes": 11,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "why": "Extends the 'technical debt' metaphor to AI: polished, correct-sounding outputs let people and institutions accumulate an unsecured debt of understanding they never had to build. Draws on Polanyi, a METR programmer study and a Lancet colonoscopy study to argue for oral exams, protected junior-staff time and a right to human review -- a sharp frame for the week's AI-literacy debates."
+    },
+    "mind": {
+      "title": "Is Mental Illness Universal?",
+      "outlet": "Aeon",
+      "author": "Alexander Pereira",
+      "date": "2026-11-24",
+      "minutes": 29,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
+      "why": "A Stanford philosophy-and-psychology PhD candidate argues culture doesn't just shape how we talk about mental illness but may reach into the neurocomputational mechanisms underlying it -- using the Hong Kong anorexia case and debates over whether emotions are universal. Shortlisted for Aeon's inaugural Philosophy Prize; a genuine change of register from the news cycle."
+    },
+    "paper": {
+      "title": "Tracking AI Chips: Assessing Location Verification as an Export Control Enforcement Tool",
+      "outlet": "CSET (Center for Security and Emerging Technology)",
+      "author": "Jacob Feldgoise, Kyle Miller and Hanna Dohmen",
+      "date": "2026-09",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://cset.georgetown.edu/publication/tracking-ai-chips/",
+      "why": "Evaluates seven ways to verify where a smuggled AI chip actually ends up and finds only two -- ping-based location checks and physical inspection -- work well, each with real limits. Worth skimming now because it's the technical backbone under this week's reporting on Nvidia chip-smuggling and the stalled Chip Security Act."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "The 5 Stages of AI Grief",
+      "outlet": "Machine Gods with Kevin Roose and Casey Newton",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2026-12-04",
+      "minutes": 45,
+      "paywalled": false,
+      "url": "https://www.iheart.com/podcast/1317-machine-gods-346159455/",
+      "why": "Released the same week Huang's closed-door evasions went public and a METR-adjacent study showed AI quietly reshaping mass surveillance, Roose and Newton's newest episode borrows the grief framework to ask why public reactions to AI swing between denial, anger and doom -- a useful lens for sorting real risk from reflexive panic."
+    }
+  },
+  "concept_ai": {
+    "term": "What are AI agents?",
+    "paragraphs": [
+      "Most AI you've used so far -- a chatbot, an image generator -- does one thing when asked and stops: you prompt, it answers. An AI agent is built to keep going. Instead of just producing an answer, it's given a goal, a set of tools (a web browser, a code interpreter, a calendar, a company database) and the ability to decide its own next step: search for something, run a calculation, check the result, try again if it failed, and only then report back. The loop of \"observe, plan, act, check\" repeats on its own, often dozens of times, before a human sees anything.",
+      "That shift from answering to acting is why 2026 has been called, a little breathlessly, the year of the agent: OpenAI's \"Dots,\" Anthropic's computer-use agents and a wave of startups selling AI browsers exist to let models click, type and book things the way a person would, not just describe how to do it. It's also why agents raise sharper safety and governance questions than chatbots do -- a wrong answer is an inconvenience, but a wrong *action*, taken autonomously across several steps with real tools, can be a mistake nobody catches until it's already done."
+    ],
+    "why": "Why it matters: almost every current debate about AI risk, liability and regulation -- from data-center build-outs to who's responsible when an AI books the wrong flight -- is really a debate about autonomy, which is exactly what separates an agent from a chatbot.",
+    "learn_more": [
+      { "name": "IBM: What Are AI Agents?", "url": "https://www.ibm.com/think/topics/ai-agents" },
+      { "name": "Anthropic: Building Effective Agents", "url": "https://www.anthropic.com/engineering/building-effective-agents" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "General Catalyst's Customer Value Fund puts $500M into Aries Global's AI software roll-up",
+      "who": "General Catalyst's Customer Value Fund (lead) -> Aries Global, a London-based company that buys established B2B software firms and rebuilds them with AI, plans to hire in London, New York and Berlin (Dec 1)",
+      "why": "A fast-growing slice of AI capital isn't funding new models at all -- it's funding roll-ups that buy boring, profitable software companies and bolt AI onto them, betting that's a faster path to returns than building frontier labs.",
+      "date": "2026-12-01",
+      "sources": [
+        { "name": "Pulse2", "url": "https://pulse2.com/aries-global-secures-500-million-to-buy-technology-companies-and-expand-ai-deployment/" }
+      ]
+    },
+    {
+      "headline": "Khosla Ventures files to raise a record $6.2B across three new funds",
+      "who": "Khosla Ventures -> itself, via three SEC filings: Khosla Ventures X ($4B), Khosla Ventures Opportunity IV ($1.5B) and Khosla Ventures Seed H ($700M) (filed Nov 30)",
+      "why": "The target is nearly double what Khosla raised in its last cycle and signals one of Silicon Valley's most AI-committed VC firms is betting the boom still has room to run, even as some investors warn of a bubble.",
+      "date": "2026-11-30",
+      "sources": [
+        { "name": "Value Add VC", "url": "https://valueaddvc.com/pulse/khosla-ventures-6-2b-fund-x-filing-2026" }
+      ]
+    },
+    {
+      "headline": "Lightspeed leads $60M Series B for Kernel, a cloud-browser maker for AI agents",
+      "who": "Lightspeed Venture Partners (lead) -> Kernel, a San Francisco startup building cloud-based browsers that keep AI agents logged into user accounts and help them get past bot blockers; round values it at $600M (Dec 1)",
+      "why": "As agents move from answering questions to actually clicking around the web, the infrastructure that lets them browse safely and reliably is becoming its own investable category -- a sign of where the 'year of agents' narrative is actually putting money.",
+      "date": "2026-12-01",
+      "sources": [
+        { "name": "Semafor", "url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Armed fighters take dozens hostage at Pakistan's Reko Diq copper-gold mine",
+      "summary": "Separatists attacked Barrick Mining's Reko Diq camp in Balochistan, killing at least four civilians and one security officer; three attackers also died. Pakistani forces rescued more than 950 people, but roughly two dozen hostages, including at least two Australians, remained held as of Saturday. The Balochistan Liberation Front claimed responsibility; officials blamed \"Indian proxies,\" which India denies.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" }
+      ]
+    },
+    {
+      "title": "Eisenkot says he hopes to seat a new Israeli government within the week",
+      "summary": "Gadi Eisenkot told reporters he hopes to have a new coalition government in place in the coming week, as his initial 28-day mandate to form a government nears its December 6 deadline. He has sealed deals with several parties but remains short of a 61-seat majority and is weighing a minority or emergency-unity government, The New York Times reported.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html" }
+      ]
+    },
+    {
+      "title": "Lebanon braces for possible clash between Hezbollah and its own government",
+      "summary": "Tensions are rising in Beirut over the Lebanese government's push to disarm Hezbollah, with analysts warning the standoff could tip into direct confrontation between the group and state forces, Al Jazeera reported. The disarmament push follows last year's ceasefire with Israel and sustained pressure from Washington and Gulf states.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Russian missile strike on Kyiv kills civilians near the opera house",
+      "summary": "A Russian missile attack on Kyiv killed at least two people and wounded eleven others, striking near the city's opera house, Al Jazeera reported. The strike is part of a renewed wave of Russian attacks on the Ukrainian capital as both sides' long-range strike campaigns keep intensifying heading into winter.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Sudan's war shadows the race to lead the United Nations",
+      "summary": "Candidates competing to become the next UN Secretary-General are being pressed on how they would handle Sudan's civil war, including the UAE's alleged backing of the Rapid Support Forces, The New York Times reported. The contest highlights how little leverage the UN has had over a conflict that has displaced millions.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Balochistan's Decades-Long Insurgency",
+    "paragraphs": [
+      "Balochistan is Pakistan's largest province by area but one of its poorest, home to the ethnic Baloch people, who speak their own language and have long felt governed from afar. Its disputed start as part of Pakistan is central to the grievance: the Khanate of Kalat briefly declared independence in 1947, and many Baloch nationalists view its 1948 accession to Pakistan, under pressure, as illegitimate. Insurgencies followed in 1948-50, 1958-60, 1962-63 and most fiercely in 1973-77, each put down by the Pakistani military, often with mass displacement of civilians.",
+      "The current, fifth wave of insurgency began around 2004 and hardened after the 2006 killing of tribal leader Nawab Akbar Bugti in a military operation, which radicalized a new generation and fed groups like the Balochistan Liberation Army and the Balochistan Liberation Front. Their core complaint is economic: Balochistan holds much of Pakistan's gas, copper and gold, including the giant Reko Diq deposit, yet locals see little of the revenue, while Chinese-backed projects like Gwadar port and the China-Pakistan Economic Corridor are, to separatists, proof that outsiders profit from Baloch land while Baloch people are policed and disappeared.",
+      "That is why foreign-linked infrastructure -- ports, mines, pipelines -- has become the insurgency's preferred target, and why Saturday's hostage-taking at Reko Diq fits a now-familiar pattern: gunmen killed 11 coal miners in Balochistan just last week, and April's attack on a separate copper-gold site killed at least nine. Islamabad consistently blames India for arming the separatists, which New Delhi denies, while Baloch nationalists say the cycle of attack and crackdown only proves the province's 1948 incorporation never resolved the question of who it belongs to."
+    ],
+    "learn_more": [
+      { "name": "Al Jazeera: Why peace remains elusive in Pakistan's troubled Balochistan", "url": "https://www.aljazeera.com/news/2026/2/3/why-peace-remains-elusive-in-pakistans-troubled-balochistan" },
+      { "name": "Combating Terrorism Center at West Point: The Baloch Insurgency in Pakistan", "url": "https://ctc.westpoint.edu/the-baloch-insurgency-in-pakistan-evolution-tactics-and-regional-security-implications/" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Trump names outgoing UN envoy Mike Waltz as White House press secretary",
+      "summary": "President Trump named Mike Waltz, currently US ambassador to the United Nations and previously his first national security adviser, as the new White House press secretary, Al Jazeera reported. The move is the latest reshuffle for Waltz, who was moved out of the national security role in 2025 after a group-chat leak controversy.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Truck driver arrested in China after tunnel fire kills 26",
+      "summary": "Chinese authorities arrested a truck driver after a fire broke out in a traffic tunnel and killed 26 people, Al Jazeera reported. Details on how the fire started and why the death toll was so high were still emerging.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "The Gambia votes, with its unique marble ballot system under strain",
+      "summary": "Gambians voted for president Saturday, with incumbent Adama Barrow leading pre-election polls, Al Jazeera reported. The New York Times examined the country's distinctive system of voting with marbles dropped into drums rather than paper ballots, a Gambian tradition now facing pressure to modernize.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html" }
+      ]
+    },
+    {
+      "title": "TSMC breaks ground on a fifth Arizona chip plant as Trump visits",
+      "summary": "TSMC broke ground on a fifth chipmaking plant in Arizona, set to produce 3-nanometer chips, as President Trump toured the site, The Verge and The New York Times reported. The expansion underscores how deeply US AI-chip supply now depends on a single Taiwanese manufacturer building inside American borders.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html" }
+      ]
+    },
+    {
+      "title": "Canada's high-speed rail plan becomes a fight over farms and costs",
+      "summary": "Canada's Alto high-speed rail project linking Toronto, Ottawa, Montreal and Quebec City is running into opposition from farmers over land seizures and from taxpayers over ballooning costs, The New York Times reported. The dispute has turned a signature infrastructure promise into a test of the government's ability to deliver big projects.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html" }
+      ]
+    },
+    {
+      "title": "El Niño pushes Peru's anchovies out of reach, hurting its seafood industry",
+      "summary": "An unusually strong El Niño has driven anchovy populations away from Peru's coast, battering the world's largest fishmeal and fish-oil industry and the communities that depend on it, The New York Times reported. Climate scientists warn this El Niño could be one of the strongest on record.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "AAP seeks disqualification of Lok Sabha MP who cross-voted for Delimitation Bill",
+      "summary": "The Aam Aadmi Party asked the Lok Sabha Speaker to disqualify an MP it says cross-voted in favour of the Delimitation Bill against the party whip, The Hindu reported, the latest defection fallout after the bill's passage split several opposition parties this week.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/aap-seeks-lok-sabha-mps-disqualification-for-cross-voting-in-favour-of-delimitation-bill/article71780446.ece" }
+      ]
+    },
+    {
+      "title": "Ladakh's hill council elections see record 71.85% turnout",
+      "summary": "Voting in Ladakh's eight hill council seats drew a historic 71.85% turnout, the Indian Express reported, with the process continuing into December 6. The polls are being closely watched as a gauge of local sentiment since Ladakh's 2019 split from Jammu and Kashmir.",
+      "date": "2026-12-04",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/ladakh-records-71-85-percent-turnout-eight-hill-council-polls-10992088/" }
+      ]
+    },
+    {
+      "title": "Indian-flagged tanker targeted in projectile attack near UAE's Fujairah",
+      "summary": "An Indian-flagged oil tanker was targeted in a projectile attack near Fujairah's anchorage off the UAE coast, the Indian Express reported, part of a pattern of unexplained strikes on tankers in the Gulf this year. The Indian seafarers aboard were reported safe.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/indian-flagged-tanker-mt-desh-viraat-targeted-at-uae-fujairah-anchorage-indian-seafarers-10992850/" }
+      ]
+    },
+    {
+      "title": "Sharad Pawar's health stable and improving, aide says",
+      "summary": "An aide to veteran NCP leader Sharad Pawar said his health is stable and improving, The Hindu reported, without detailing the underlying condition, after days of concern among supporters about the 85-year-old politician's wellbeing.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/maharashtra/sharad-pawars-health-stable-and-improving-says-his-aide/article71780473.ece" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Oxford's 2026 word of the year is \"slopaganda\"",
+      "body": "Oxford University Press named \"slopaganda\" -- a blend of AI \"slop\" and propaganda, meaning low-quality, AI-generated propaganda spread widely online -- its word of the year, citing a roughly 1,300% jump in usage. Finalists included \"doomerism\" and \"microdrama\"; Cambridge Dictionary's own pick for the year was simply \"human.\"",
+      "date": "2026-12-01",
+      "sources": [
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026" }
+      ]
+    },
+    {
+      "headline": "Chinese social media reaction to Huang's Senate grilling mixes sympathy and anger",
+      "body": "Chinese social media users reacted to Jensen Huang's rough Senate hearing with a mix of sympathy for an ethnic-Chinese executive publicly humiliated by American lawmakers and indignation at Nvidia's role in US chip controls, The New York Times reported -- a small but telling window into how the scandal is landing outside Washington.",
+      "date": "2026-12-05",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Chamberlain quietly rewrote its terms so it can train AI on footage from millions of home garage cameras, almost no one will read the clause that allows it. Meanwhile, James O'Sullivan's essay on \"intellectual debt\" argues that AI lets us accumulate a different kind of invisible debt -- accepting fluent, confident outputs without building the understanding that should back them. Are these the same phenomenon at different scales: a culture quietly signing away things (data, understanding) it hasn't really weighed the cost of, because the bill doesn't come due immediately? Where do you see your own intellectual or data debt piling up, and what would it take to notice it before the bill arrives?",
+    "connection_basis": [
+      { "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI", "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" },
+      { "title": "Intellectual Debt After Generative AI", "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/" }
+    ],
+    "tags": ["ai-ethics", "privacy", "epistemics", "consent"]
+  }
+}
