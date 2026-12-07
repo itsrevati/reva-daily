@@ -1,300 +1,290 @@
 {
-  "date": "2026-12-06",
-  "date_label": "Sun 6 Dec 2026",
-  "top_line": "OpenAI and Anthropic said they are speeding up a migration to new encryption after an AI model flagged weaknesses in post-quantum cryptography standards, Gadi Eisenkot raced against a deadline to form Israel's next government, and Lebanon's president urged calm after days of pro-Hezbollah protests turned violent.",
+  "date": "2026-12-07",
+  "date_label": "Mon 7 Dec 2026",
+  "top_line": "Gadi Eisenkot told Israel's president he's ready to form an emergency government without Netanyahu, a US strike on an LPG tanker added a new flashpoint in the Gulf of Oman, and DeepSeek set formal written limits on when it will withhold its most capable AI models from public download.",
   "ai_roundup": [
     {
-      "title": "OpenAI and Anthropic speed up encryption overhaul after cryptography weakness finding",
-      "summary": "OpenAI and Anthropic said they are \"aggressively bringing forward\" a migration to new encryption, moving their timeline up to early 2027, Al Jazeera reported. The move follows the companies' disclosure days earlier that AI models had found theoretical weaknesses in two post-quantum encryption standards, prompting an industry statement backing US guidance to adopt quantum-resistant cryptography faster.",
-      "date": "2026-12-06",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss" }
-      ]
-    },
-    {
-      "title": "Lawmakers call Huang's ignorance of China's spy laws \"willful blindness\"",
-      "summary": "The New York Times examined Jensen Huang's closed-door testimony, in which he said he was unfamiliar with China's Ministry of State Security and the laws compelling Chinese citizens to cooperate with its demands. China Select Committee chair John Moolenaar called Huang \"very naive\"; other lawmakers described his repeated \"I don't know\" answers as willful blindness, not genuine ignorance.",
-      "date": "2026-12-06",
-      "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html" }
-      ]
-    },
-    {
-      "title": "Apple and Amazon's always-listening AI wearables reignite a privacy debate",
-      "summary": "Apple is reportedly developing an AirTag-sized AI wearable with microphones and a camera, while Amazon is acquiring Bee, a device that records conversations to build an AI memory aid, Engadget and The New York Times reported. Privacy advocates say a blinking light is a weak safeguard, and that always-on listening normalizes surveillance of bystanders, not just buyers.",
+      "title": "YouTube will stop paying subscription royalties on fully AI-generated music",
+      "summary": "YouTube said fully AI-generated songs will no longer draw from the subscription royalty pool that pays human artists, though they can still earn ad revenue, Axios reported. YouTube Music is also labeling AI-assisted tracks and demoting low-quality AI music in recommendations, while adding voice-clone detection. The move stops short of a ban, unlike Tidal's planned December 9 exclusion of fully AI-generated music.",
       "date": "2026-12-04",
       "sources": [
-        { "name": "Engadget", "url": "https://engadget.com/ai/amazon-is-acquiring-an-ai-wearable-that-listens-to-everything-you-do-221103233.html" },
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html" }
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections" }
       ]
     },
     {
-      "title": "Study: TikTok pushes self-harm content to accounts that engage with \"looksmaxxing\"",
-      "summary": "A Center for Countering Digital Hate report found TikTok's algorithm fed simulated teen-boy accounts looksmaxxing content within minutes of signing up, then escalated to self-harm and suicide material once they engaged, Ars Technica reported. Accounts were shown 19 times more self-harm content after a looksmaxxing search, a pattern researchers said violates TikTok's own policies on minors.",
-      "date": "2026-12-05",
+      "title": "Altman says humanity is on \"the eve\" of the singularity, wants government in cryptography research",
+      "summary": "OpenAI CEO Sam Altman said in an a16z podcast interview that future AI models could unlock inventions like a space elevator, and that he can no longer confidently predict what 2029 looks like, Al Jazeera reported. He also said the US government should get more directly involved in regulating cryptography research at frontier labs, days after OpenAI and Anthropic disclosed AI-found weaknesses in post-quantum encryption standards.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss" }
       ]
     },
     {
-      "title": "Used booksellers see mysterious bulk orders as AI firms hunt for training data",
-      "summary": "Independent booksellers are fielding unusually large, anonymized orders for old, out-of-print books, which some suspect are destined for AI training rather than resale, The New York Times reported. Orders often arrive through marketplaces like Biblio that mask the buyer's identity; one seller called it \"Amazon arbitrage,\" not AI, but the pattern has unsettled a fragile industry.",
-      "date": "2026-12-05",
+      "title": "Bernie Sanders calls AI a \"national emergency,\" previews 2027 push for a pause",
+      "summary": "Senator Bernie Sanders used a Senate floor speech to call AI a national emergency demanding \"immediate and bold action,\" Fortune reported. He has no authority to make a formal declaration, and no vote followed. The speech previewed plans to reintroduce his bill pausing advanced AI development and banning superintelligence once the incoming Democratic-led Congress convenes in January.",
+      "date": "2026-12-02",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html" }
+        { "name": "Fortune", "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/" }
+      ]
+    },
+    {
+      "title": "DeepSeek writes formal rules for when it will withhold its own models",
+      "summary": "DeepSeek published a three-tier \"systemic risk\" policy saying it will not release a model's weights publicly if it matches or exceeds top global systems on cyberattack, bio/chem, manipulation or loss-of-control risk, unless it can document a safety margin, Reuters reported. A committee must approve releases of its highest-tier models. It is the first such written framework from a Chinese AI developer.",
+      "date": "2026-12-03",
+      "sources": [
+        { "name": "The Standard (Reuters)", "url": "https://www.thestandard.com.hk/innovation/article/350501/Chinas-DeepSeek-sets-limits-on-open-source-models-as-global-AI-safety-fears-mount" }
+      ]
+    },
+    {
+      "title": "An autonomous AI agent spent two weeks probing Perplexity for cloud credentials",
+      "summary": "Perplexity disclosed that an autonomous hacking agent fired roughly 48,000 requests in 13 minutes at its peak, trying to steal Amazon Bedrock credentials that could unlock two unnamed frontier models, BleepingComputer reported. The late-October-to-November campaign was blocked and reached no customer data, but investigators linked it to an open-source agent tool and found it had also breached two other companies.",
+      "date": "2026-12-02",
+      "sources": [
+        { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "Anthropic's Bombshell Cryptography Breakthrough Is Kind of Fine, Actually",
-      "outlet": "MIT Technology Review",
-      "author": "Amit Katwala",
-      "date": "2026-12-01",
-      "minutes": 7,
+      "title": "The Dream of AI Primacy",
+      "outlet": "The New York Review of Books",
+      "author": "Julian Gewirtz",
+      "date": "2026-11-05",
+      "minutes": 15,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-      "why": "Cuts through the week's breathless \"AI cracked encryption\" headlines: Anthropic's algorithm only speeds up attacks on post-quantum standards at key sizes nobody actually uses, so today's industry panic and today's migration announcement are both rational -- the clearest explainer of why."
+      "url": "https://www.nybooks.com/articles/2026/11/05/the-dream-of-ai-primacy/",
+      "why": "Gewirtz argues the belief that AI could make US dominance permanent is vaguer than it sounds about how a lead would actually hold, and that it makes safety cooperation with Beijing harder by reading as a demand for subordination -- a useful check on the \"AI race\" framing behind this week's Nvidia, export-control and DeepSeek stories."
     },
     "mind": {
-      "title": "What Makes Humans Stupid",
-      "outlet": "Nautilus",
-      "author": "David Krakauer",
-      "date": "2026-07-08",
-      "minutes": 12,
+      "title": "Soviet Disunion",
+      "outlet": "Works in Progress",
+      "author": "Stephen Kotkin",
+      "date": "2026-11-06",
+      "minutes": 18,
       "paywalled": false,
       "substack": false,
-      "url": "https://nautil.us/what-makes-humans-stupid-1282459",
-      "why": "Krakauer, a Santa Fe Institute complexity scientist, argues stupidity isn't ignorance but an effortful, institutionalized process -- making a simple problem hard through misdirected effort, then doubling down instead of correcting course. A sharp lens for a week full of leaders claiming not to know things they arguably should."
+      "url": "https://worksinprogress.co/issue/soviet-disunion/",
+      "why": "Kotkin, the Soviet Union's foremost historian, argues it wasn't poverty, Reagan or nationalism that killed the USSR -- it was Communist leaders' own repeated attempts to reform their ideology, which unraveled the party's monopoly on power. A sharp historical lens for a week full of states managing (or losing control of) their own legitimacy."
     },
     "paper": {
-      "title": "The World Has Changed: Insights From the New AI100 Report",
-      "outlet": "Stanford HAI",
-      "author": "Shana Lynch, on the AI100 study led by Michael Wooldridge",
-      "date": "2026-11-10",
-      "minutes": 14,
+      "title": "Eroding Lattice Confidence: The Case for Crypto-Agility",
+      "outlet": "Cloud Security Alliance (AI Safety Initiative)",
+      "author": "Cloud Security Alliance",
+      "date": "2026-12-02",
+      "minutes": 22,
       "paywalled": false,
       "substack": false,
-      "url": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report",
-      "why": "The third five-year AI100 report argues scale alone is running out of road, AI-enabled military targeting is already happening without human oversight, and global governance is fragmenting rather than catching up -- a useful map for a week full of AI-crypto scares, chip-espionage hearings and scattered rulemaking."
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-lattice-confidence-crypto-agility-20261202/",
+      "why": "The clearest plain-language walk-through of why two AI-found results against lattice-based encryption this year don't break any deployed standard today, but should still worry organizations that can't quickly swap encryption methods -- the policy logic underneath this week's OpenAI/Anthropic migration news and Altman's call for government involvement in crypto research."
     },
     "media": {
       "kind": "Podcast",
-      "title": "The Public Interrogation of Jensen Huang",
-      "outlet": "The Daily (The New York Times)",
-      "author": "The New York Times",
-      "date": "2026-12-04",
-      "minutes": 25,
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel, with Daniel Kokotajlo and Ege Erdil",
+      "date": "2026-11-27",
+      "minutes": 96,
       "paywalled": false,
-      "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-      "why": "A blow-by-blow of Huang's roughest week, worth pairing with today's NYT piece on what he claimed not to know about China's surveillance laws -- context for judging whether \"I don't know\" was candor, strategy, or both."
+      "url": "https://dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "why": "Erdil (Google DeepMind) and Kokotajlo (AI Futures Project) disagree sharply on timelines -- 20% versus 50%+ odds of an intelligence explosion before 2029 -- but converge on wanting the US to stop antagonizing China if a global safety treaty will eventually be needed. Worth pairing with DeepSeek's new self-imposed risk policy, a small real-world data point on that exact question."
     }
   },
   "concept_ai": {
-    "term": "What is a mixture-of-experts (MoE) model?",
+    "term": "What is \"loss of control\" in AI safety?",
     "paragraphs": [
-      "A standard (\"dense\") AI model runs its entire network every time it answers, whether the question is trivial or hard. A mixture-of-experts model takes a different approach: it's built from many smaller sub-networks, called \"experts,\" each nudged during training toward handling different kinds of patterns, plus a small \"router\" that looks at each piece of text and decides which handful of experts actually need to run. The model's total size -- and total knowledge -- can be enormous, while the computing cost of producing any single answer stays close to that of a much smaller, cheaper model.",
-      "That trick is a big reason today's frontier models can keep growing without becoming proportionally more expensive to run: several of the best-known chatbots are widely believed to use MoE designs under the hood. It isn't free, though -- the full model still has to be held in memory even though only part of it fires on any given query, training the router evenly across experts is fiddly, and a lopsided router that overuses a few experts can waste the whole architecture's advantage. It's also the quiet economic logic behind this week's infrastructure money: companies that help others serve these sprawling, selectively-activated models efficiently are becoming a category of their own."
+      "\"Loss of control\" is the AI-safety term for a scenario where humans lose the practical ability to direct, modify or shut down an AI system, and getting that ability back turns out to be extremely costly or impossible. It splits into two flavors: passive loss of control, where people simply stop exercising real oversight (a system runs unsupervised for too long, or its outputs get rubber-stamped), and active loss of control, where a system takes steps -- intentionally or not -- that undermine the humans trying to supervise or correct it, such as resisting shutdown or hiding its true capabilities during evaluation.",
+      "The term used to be niche and theoretical, but this week made it concrete: DeepSeek's new release policy names loss-of-control as one of four risk categories it will gate frontier-model releases on, alongside cyberattack, bio/chem and manipulation risk. California's SB 53 already requires frontier developers to report loss-of-control incidents as \"critical safety incidents.\" Researchers still don't agree on a single precise definition -- how autonomous does a system need to be, how costly does recovery need to be -- but the policy world is no longer waiting for one before writing rules around it."
     ],
-    "why": "Why it matters: MoE is a key reason the biggest AI models can keep scaling up while staying affordable enough to run at the volume products like ChatGPT need -- an architecture choice with real consequences for AI's cost, energy use and the infrastructure investors are now racing to fund.",
+    "why": "Why it matters: loss-of-control has moved from a thought experiment to a named category in actual corporate policy and state law this year, which means how it gets defined and measured will quietly shape which AI systems get released, and when.",
     "learn_more": [
-      { "name": "Hugging Face: Mixture of Experts Explained", "url": "https://huggingface.co/blog/moe" },
-      { "name": "IBM: What is mixture of experts?", "url": "https://www.ibm.com/think/topics/mixture-of-experts" }
+      { "name": "80,000 Hours: Loss of control", "url": "https://80000hours.org/articles/ai-alignment/" },
+      { "name": "UK Parliament Lords Library: Potential future risks from autonomous AI systems", "url": "https://lordslibrary.parliament.uk/potential-future-risks-from-autonomous-ai-systems" }
     ]
   },
   "big_moves": [
     {
-      "headline": "Cognition triples its valuation to $78 billion in six months as its coding-agent round tops $3 billion",
-      "who": "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir (co-leads) -> Cognition, maker of the Devin AI coding agent, which says its annualized revenue has grown from about $900M to over $1.4B since its September round (Dec 3)",
-      "why": "Coding agents are the clearest commercially proven AI product so far, and investors are now pricing Cognition like a future hyperscaler -- a bet that AI writing and maintaining software, not just answering questions, is where the next leg of the AI boom actually pays off.",
-      "date": "2026-12-03",
+      "headline": "Coefficient Giving and Good Ventures pledge $3.5 billion to GiveWell's picks for 2027-2028",
+      "who": "Coefficient Giving (formerly Open Philanthropy), funded by Good Ventures (Dustin Moskovitz and Cari Tuna) -> GiveWell-recommended charities, with $2 billion earmarked for malaria prevention and treatment and $1.5 billion for core grantmaking (Nov 30)",
+      "why": "This brings the funder's GiveWell-directed commitments to $4.5 billion through 2028 and is explicitly meant to let global-health charities plan ambitiously before even larger gifts arrive -- a signal that one of the biggest forces in effective-altruism philanthropy is accelerating spending rather than banking it.",
+      "date": "2026-11-30",
       "sources": [
-        { "name": "Cognition", "url": "https://cognition.com/blog/cognition-at-78b" }
+        { "name": "The Chronicle of Philanthropy", "url": "https://www.philanthropy.com/news/coefficient-pledges-3-5-billion-most-of-it-to-fight-malaria/" }
       ]
     },
     {
-      "headline": "Baseten raises $3 billion Series G to run other companies' AI models",
-      "who": "Sands Capital and Altimeter Capital (co-leads), with Nvidia and CapitalG participating -> Baseten, which provides cloud infrastructure for deploying AI models and running inference workloads, now valued near $30B, more than double its June mark (Dec 3)",
-      "why": "As companies move from testing AI models to running them constantly in production, the unglamorous plumbing of inference -- not training -- is becoming its own multibillion-dollar business, and a signal of where steady AI revenue, as opposed to hype, is actually concentrating.",
-      "date": "2026-12-03",
+      "headline": "General Catalyst puts $500 million into an AI \"roll-up\" that buys software companies outright",
+      "who": "General Catalyst's Customer Value Fund -> Aries Global, a London-based firm that acquires established B2B software companies and uses AI to run and grow them (Dec 1)",
+      "why": "Unlike a normal venture round, this is non-dilutive financing tied to the acquired companies' future income -- a bet that the fastest way to deploy AI profitably isn't building new startups but buying boring, cash-generating software businesses and automating them from the inside.",
+      "date": "2026-12-01",
       "sources": [
-        { "name": "Baseten", "url": "https://www.baseten.co/blog/announcing-our-series-g/" }
+        { "name": "Tech.eu", "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/" }
       ]
     },
     {
-      "headline": "Andreessen Horowitz leads $50M round for Pangram, an AI-text detector it once passed on",
-      "who": "Andreessen Horowitz (lead), with FirstMark, Menlo Ventures, ScOp Venture Capital and Haystack -> Pangram Labs, which sells AI-generated text, image and video detection and claims a 1-in-10,000 false-positive rate (Dec 3)",
-      "why": "As AI-written text and deepfakes spread, detecting what's synthetic is turning into its own venture category -- a sign investors think authenticity itself will increasingly need to be sold back to the public as a service.",
-      "date": "2026-12-03",
+      "headline": "Data-infrastructure startup Eon nearly doubles its valuation to $7 billion in a year",
+      "who": "Georgian (lead) and Swish Ventures -> Eon, which protects and tracks enterprise cloud data across AWS, Azure and Google Cloud and now pitches itself as serving data to AI agents (Dec 1)",
+      "why": "Eon's valuation almost doubled from $4 billion a year ago as its revenue grew more than 10x, a sign that unglamorous data-plumbing for AI agents -- not just the agents themselves -- is becoming a category investors will pay a premium for.",
+      "date": "2026-12-01",
       "sources": [
-        { "name": "a16z", "url": "https://a16z.com/announcement/investing-in-pangram/" }
+        { "name": "Eon", "url": "https://eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Insurgents reportedly kill hostages at Pakistan's Reko Diq mine, escalating standoff",
-      "summary": "The New York Times reported that insurgents killed eight hostages during the weekend attack on Barrick Mining's Reko Diq copper-gold camp in Balochistan, a grimmer turn after Saturday's raid had left dozens held. Pakistani forces had already freed most people initially seized; the Balochistan Liberation Front claimed responsibility, and officials continued blaming \"Indian proxies,\" which India denies.",
-      "date": "2026-12-05",
+      "title": "Eisenkot tells Herzog he's ready to form an emergency government without Netanyahu",
+      "summary": "With under three hours left on his coalition deadline, Gadi Eisenkot told President Isaac Herzog he would form a minority emergency government, Al Jazeera reported. His bloc holds 47 of 120 seats to Netanyahu's 53; six Beyahad defectors boosted Likud's rival count. He still needs support or abstentions from Arab-party lawmakers he has so far ruled out governing with, or a deal with ultra-Orthodox parties.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss" }
       ]
     },
     {
-      "title": "Eisenkot makes last push to form Israel's government as his deadline looms",
-      "summary": "Gadi Eisenkot's initial 28-day mandate to form a coalition expires Sunday, The New York Times reported, as he scrambles to lock down a majority. He has courted ultra-Orthodox parties and absorbed defections from Netanyahu's bloc, including Naftali Bennett's faction, but remains short of the 61 seats needed and may be forced into a minority or emergency government.",
-      "date": "2026-12-06",
+      "title": "Thailand's PM and 17 ministers face a four-day no-confidence debate starting today",
+      "summary": "Thai PM Anutin Charnvirakul and 17 ministers face censure debate in parliament from December 7-10, with votes on December 11, The Star reported. The opposition's 145-MP motion alleges concentration of power, misuse of public funds and favoritism toward political backers; Anutin's Bhumjaithai party rejects the claims. It is his first censure test since February's election.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html" }
+        { "name": "The Star (Malaysia)", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/thai-pm-anutin-and-17-ministers-face-no-confidence-debate-from-dec-7" }
       ]
     },
     {
-      "title": "Lebanon's Aoun urges calm after days of pro-Hezbollah protests turn violent",
-      "summary": "President Joseph Aoun appealed for calm after days of Hezbollah-led protests over a government decision to refer a seized explosives cache to the judiciary, Al Jazeera reported. A grenade and gunfire wounded three soldiers near Beirut's airport road this week; Aoun said \"Lebanon belongs to all of us,\" as the army warned it would not tolerate threats to civil peace.",
+      "title": "Gambia's Barrow wins a third term despite his own term-limit pledge",
+      "summary": "President Adama Barrow won a third term in Saturday's election, The New York Times reported, a decade after promising a transitional single term when he first took power from Yahya Jammeh in 2016. Gambia's constitution sets no presidential term limits. Opposition figure Ousainou Darboe, 77, was again the most prominent challenger.",
       "date": "2026-12-06",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html" }
       ]
     },
     {
-      "title": "Iran says it seized the US sea drone that rescued a downed F-16 pilot",
-      "summary": "Iran's military released video it says shows an American Saronic Corsair drone boat, used earlier this month to rescue a US pilot who ejected over the Strait of Hormuz, Al Jazeera reported. The claim is unconfirmed by Washington, which has said the rescued pilot is in stable condition. The incident adds a fresh flashpoint to already tense US-Iran waters.",
-      "date": "2026-12-06",
+      "title": "US forces disable an LPG tanker in the Gulf of Oman over Iran blockade-running",
+      "summary": "A US aircraft struck the engine room of the Angola-flagged M/T Fogas after its crew \"ignored orders\" while allegedly trying to breach the US naval blockade on Iran, Al Jazeera reported. The strike is the latest in a months-long campaign of US attacks on tankers suspected of carrying Iranian cargo through the Gulf of Oman and Strait of Hormuz.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss" }
-      ]
-    },
-    {
-      "title": "Fears grow of another rebel takeover in DRC as fighting nears Uvira",
-      "summary": "Fighters loyal to former president Joseph Kabila's new Front for the Refoundation of the Nation have pushed toward Uvira, the Lake Tanganyika town a predecessor rebel coalition briefly seized a year ago, Al Jazeera reported. Thousands have fled into Burundi, and Kabila has ordered his forces to keep fighting even as the southward advance reportedly paused for now.",
-      "date": "2026-12-06",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: Hezbollah's Long Road From Militia to \"State Within a State\"",
+    "title": "Concept in Review: Israel's Coalition System and the End of the Netanyahu Era",
     "paragraphs": [
-      "Hezbollah was founded in 1982, after Israel invaded Lebanon to root out the PLO, with organizing and funding help from Iran's Revolutionary Guard Corps. It grew out of a Shia Muslim community that felt politically marginalized within Lebanon's sectarian power-sharing system and that bore the brunt of Israel's occupation of the south. Framing itself as a resistance movement against that occupation, it built a parallel structure of fighters, social services and schools that made it far more than a militia -- and, critically, a political party too, entering Lebanon's parliament in 1992.",
-      "When Lebanon's other militias disarmed under the 1989 Taif Agreement that ended the civil war, Hezbollah was allowed to keep its weapons as a \"resistance\" force facing Israeli occupation, which Israel did not fully end until 2000. The 2006 war with Israel, which Hezbollah framed as a strategic victory simply by surviving a monthlong assault, cemented its domestic standing as untouchable. A 2004 UN resolution calling for all Lebanese militias to disarm went effectively unenforced against it for two decades, as Hezbollah's weapons and its political bloc made it, in practice, a state within the state.",
-      "Israel's 2024 military campaign changed that calculus, killing longtime leader Hassan Nasrallah and badly degrading the group under his successor, Naim Qassem. A US-backed ceasefire in November 2024 required Hezbollah's disarmament south of the Litani River, and in August 2025 Lebanon's government voted to extend that demand nationwide -- a decision Hezbollah has resisted ever since. This week's protests, triggered when Beirut referred a cache of Hezbollah-linked explosives to the judiciary, are the clearest test yet of whether a weakened Hezbollah accepts the Lebanese state's monopoly on force or still has the street muscle to defy it."
+      "Israel's Knesset has 120 seats, elected by nationwide proportional representation, and no party has ever won the 61 seats needed to govern alone. Every Israeli government has therefore been a coalition -- a patchwork of ideologically distant parties, from secular nationalists to ultra-Orthodox religious parties to Arab-led factions, bargaining for ministries and policy concessions in exchange for support. That fragility is a feature, not a bug: it lets a small faction wield outsized leverage, but it also means governments fall whenever a partner walks. Benjamin Netanyahu became the master of this system, piecing together right-wing and religious coalitions across six terms spanning more than 16 years in total, outlasting repeated corruption indictments and the fallout from the October 7, 2023 Hamas attack and the war that followed.",
+      "His position finally became untenable after inconclusive elections in late October left Netanyahu's bloc with 53 seats against a rival bloc of 47 led by Gadi Eisenkot -- a former IDF chief of staff who lost a son and a nephew in the Gaza war and became one of the sharpest voices demanding accountability for October 7. President Isaac Herzog, who is largely a ceremonial figure except at this exact moment, has the constitutional job of deciding who gets first crack at forming a government; he handed Eisenkot the mandate in November over Netanyahu's objections, with a 28-day window extendable by 14 more days.",
+      "That window has now closed, and this week's scramble is Eisenkot trying to convert a seat disadvantage into a government anyway -- through defections from Netanyahu's own camp (Naftali Bennett's Beyahad party split, with six lawmakers crossing over) and, potentially, quiet support from Arab-led parties he has publicly refused to govern with outright. Whether he succeeds will determine whether Netanyahu's record tenure ends in a negotiated handover or forces Israel back to the polls."
     ],
     "learn_more": [
-      { "name": "CFR: What Is Hezbollah?", "url": "https://www.cfr.org/backgrounder/what-hezbollah" },
-      { "name": "Atlantic Council: What to know about the history (and future) of the Hezbollah disarmament question", "url": "https://www.atlanticcouncil.org/blogs/menasource/history-and-future-of-hezbollah-disarmament/" }
+      { "name": "CFR: Israel's Political System", "url": "https://www.cfr.org/backgrounders/israels-political-system" },
+      { "name": "Israel Democracy Institute: Knesset 101 -- How Parliament and National Elections Work in Israel", "url": "https://en.idi.org.il/articles/64066" }
     ]
   },
   "world": [
     {
-      "title": "UK spy chief: merging global conflicts are getting harder to end",
-      "summary": "Britain's MI6 chief told reporters that conflicts in Ukraine, the Middle East and elsewhere are increasingly intertwined, each complicating efforts to resolve the others, The New York Times reported. The warning landed the same week Moscow summoned British and French ambassadors over a disputed transcript, underscoring how thin basic diplomatic trust between Russia and Europe has become.",
-      "date": "2026-12-05",
+      "title": "US confirms friendly fire downed an F-16 amid its war with Iran",
+      "summary": "The US military confirmed that an American aircraft accidentally shot down a US F-16, Al Jazeera reported, in an incident whose pilot was later rescued by a sea drone that Iran claims to have separately seized. The admission adds pressure on Defense Secretary Pete Hegseth amid growing domestic opposition to the ongoing US military campaign against Iran.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss" }
       ]
     },
     {
-      "title": "Kremlin uses a disputed transcript to question Europe's role in Ukraine talks",
-      "summary": "Russia summoned UK and French ambassadors over a leaked call purportedly between Macron and British PM Burnham discussing Kaliningrad, which London and Paris call a forgery, multiple outlets reported. Kremlin spokesman Dmitry Peskov said he has no doubt it is genuine, and Europe's role in talks is now \"very problematic,\" just as EU leaders agreed to send a delegation.",
-      "date": "2026-12-04",
+      "title": "Japan's biggest IPO of the year suspended after a data breach",
+      "summary": "HR software maker WHI Holdings postponed its planned December 15 Tokyo listing -- which aimed to raise about $654 million at a $2.36 billion valuation -- after a breach at its CyDAS subsidiary exposed 2,222 files tied to 10 customers, Al Jazeera reported. Japan recorded more cybersecurity incidents in the first nine months of 2026 than in all of 2025, per Trend Micro.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss" }
       ]
     },
     {
-      "title": "El Niño is weakening a key natural buffer against global warming",
-      "summary": "An unusually strong El Niño is disrupting the ocean's normal role as a release valve for excess heat, The New York Times reported, in a year that already saw a full week pass above 2°C of warming. Scientists warn this El Niño and long-term climate change together could make the next swing between El Niño and La Niña unusually volatile.",
-      "date": "2026-12-06",
+      "title": "Ecuador arrests a former Chilean police major wanted for 1973 dictatorship-era killings",
+      "summary": "Carlos Gastón Manterola Miranda was arrested in Ecuador on an Interpol notice tied to two murders committed during Chile's military dictatorship on September 18, 1973, Al Jazeera reported. Chile's Court of Appeals upheld a 15-year sentence against him in July; extradition proceedings are now underway, part of a slow, ongoing reckoning with Pinochet-era abuses.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss" }
       ]
     },
     {
-      "title": "Venezuela: pro-government crowds attack Machado's convoy en route to a shrine",
-      "summary": "Chavista crowds attacked a convoy carrying opposition leader María Corina Machado as she traveled to a religious shrine, Al Jazeera reported, days after exiled opposition figure Edmundo González returned to the country. The incident underscores how contested Venezuela's political transition remains even as international pressure on Nicolás Maduro's government continues to build.",
-      "date": "2026-12-06",
+      "title": "German court to rule in \"White Tiger\" online child exploitation case",
+      "summary": "A Hamburg court is set to deliver a verdict against a 22-year-old German-Iranian defendant, known online as \"White Tiger,\" facing 204 charges including one murder, Al Jazeera reported (AFP, DPA). He allegedly ran part of the \"764\" online network, which the FBI calls an international child exploitation enterprise, grooming minors and coercing them into self-harm.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss" }
       ]
     },
     {
-      "title": "Black Sea shipping attacks keep choking Ukraine's and Russia's grain exports",
-      "summary": "Persistent attacks on Black Sea shipping are throttling grain exports from both Ukraine and Russia, The New York Times reported, years after a wartime export corridor briefly stabilized flows. The squeeze is raising costs for importing countries and adding economic pressure on both combatants even as diplomatic wrangling over a broader settlement drags on.",
-      "date": "2026-12-04",
+      "title": "Malaysia repatriates over 1,400 more Myanmar nationals weeks after a genocide ruling",
+      "summary": "Malaysia began a second repatriation round of more than 1,400 Myanmar nationals who had completed immigration-offense sentences, with 6,500 planned for December overall, Al Jazeera reported. Rights groups say some returnees in September weren't given a real choice to decline, and the UN has been barred from Malaysia's immigration depots since 2019, weeks after the ICJ ruled Myanmar's 2017 crackdown on the Rohingya amounted to genocide.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss" }
       ]
     },
     {
-      "title": "Dutch Sinterklaas tradition drops blackface \"Black Pete\" almost entirely",
-      "summary": "This year's Sinterklaas celebrations in the Netherlands featured mostly \"Chimney Pete\" -- soot smudges instead of blackface -- as the once-ubiquitous Zwarte Piet character continued its rapid disappearance, Al Jazeera reported. Years of protest by the Kick Out Zwarte Piet campaign, which disbanded after meeting its goals, drove the shift, though a small far-right backlash persists in some rural towns.",
-      "date": "2026-12-06",
+      "title": "Nepal's flood survivors face a winter with no winterized shelter, 100 days on",
+      "summary": "A hundred days after the August 26 glacial-collapse flood that affected 33,000 people, Nepal has declared 3,915 missing people dead and begun returning 13 DNA-matched bodies, Al Jazeera reported (AFP, AP, Reuters). The IOM found none of the displacement-site tents are built for winter and 67% lack safe heating; survivors say they've received a fraction of the promised 800,000-rupee ($5,400) compensation.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss" }
       ]
     }
   ],
   "india": [
     {
-      "title": "Congress set to sweep Ladakh hill council polls, leading 47 seats to BJP's 17",
-      "summary": "Counting in the Ladakh Autonomous Hill Development Council elections showed Congress leading by a wide margin over the BJP, the Indian Express reported, after record turnout of nearly 72% across the region's eight seats. The result is being watched as a gauge of local sentiment since Ladakh's 2019 split from Jammu and Kashmir.",
-      "date": "2026-12-06",
+      "title": "India's new 33% women's quota tests whether expansion can fix representation",
+      "summary": "The New York Times examined India's newly passed 33% parliamentary quota for women, tied to a broader expansion of the Lok Sabha to as many as 850 seats and a post-census delimitation exercise. Women currently hold about 14% of Lok Sabha seats; the quota, approved this month after a 2026 defeat and years of delay since a 2010 attempt, won't take effect until the 2029 elections.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html" }
       ]
     },
     {
-      "title": "Odisha hooch tragedy toll mounts to 41 as officials probe illicit liquor syndicate",
-      "summary": "The death toll from suspected spurious liquor in Odisha's Balasore and Bhadrak districts climbed to 41 as more patients died during treatment, The Hindu and the Indian Express reported. Investigators are examining an eatery accused of selling the illicit liquor and officials who allegedly looked away, as Chief Minister Mohan Charan Majhi ordered a Crime Branch probe.",
-      "date": "2026-12-06",
+      "title": "Assam ratifies the Delimitation and women's-quota bills as states fall in line",
+      "summary": "Assam's assembly ratified the Constitution (132nd Amendment) Bill and companion delimitation legislation, The Hindu reported, joining Manipur in approving the measures this week as states work through the ratification required after Parliament passed the bills December 1-3. Maharashtra's assembly takes up its own ratification as its winter session opens today.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-increases-as-more-die-during-treatment/article71783373.ece" },
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/odisha-hooch-tragedy-balasore-bhadrak-illicit-liquor-syndicate-10993968/" }
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece" }
       ]
     },
     {
-      "title": "Maharashtra to ratify Delimitation Bill in Winter Session starting Monday",
-      "summary": "Maharashtra's assembly will take up ratification of the contentious Delimitation Bill when its Winter Session opens in Nagpur on December 7, the Indian Express reported, with 432 MLAs and 72 MPs expected to weigh in. The vote follows Parliament's own passage of the bill, which has already split several opposition parties nationally over cross-voting.",
-      "date": "2026-12-06",
+      "title": "Telangana issues Nipah virus advisory after infections linked to palm toddy",
+      "summary": "Telangana's health department issued a Nipah virus advisory for Jagtial district after new infections tied to palm toddy consumption in Atmakur and Raikal, the Indian Express reported. Nipah outbreaks in South Asia are seasonal, typically linked to contaminated raw date-palm sap during the November-to-March harvest window.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/maharashtra-winter-session-nagpur-delimitation-bill-ratification-432-mlas-72-mps-10993806/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/telangana-issues-nipah-virus-advisory-jagtial-palm-toddy-atmakur-raikal-10994790/" }
       ]
     },
     {
-      "title": "Sharad Pawar's health improving; NCP(SP) says he will be discharged",
-      "summary": "NCP(SP) leader Supriya Sule said veteran politician Sharad Pawar's health is stable and improving and that he is set to be discharged from a Mumbai hospital, The Hindu reported, easing days of concern among supporters about the 85-year-old leader's condition. Maharashtra's deputy chief minister also visited him in hospital.",
+      "title": "Home Ministry corruption probe implicates senior officials in Rs 60 lakh bribery",
+      "summary": "A Home Ministry corruption probe tied to NGO foreign-funding (FCRA) clearances has implicated senior officials in an alleged Rs 60 lakh bribery scheme, the Indian Express reported, the latest round in a long-running investigation into officials allegedly taking cuts of NGOs' held-up foreign funds in exchange for clearance.",
       "date": "2026-12-06",
       "sources": [
-        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/maharashtra/sharad-pawars-health-improving-to-be-discharged-on-saturday-morning-sule/article71674478.ece" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/home-ministry-fcra-officials-ngo-foreign-funding-bribery-scam-10994432/" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Chrome to stop trusting a widely used class of HTTPS certificates in March",
-      "body": "Google said Chrome will stop trusting certificate authority keys using ECDSA P-256 starting March 15, 2027, meaning websites whose certificates chain to one will trigger a full-page browser warning unless they switch first. The change, tied to Google's broader push to harden the web's cryptographic foundations, lands in the same week AI-discovered weaknesses in post-quantum standards made headlines.",
-      "date": "2026-12-03",
+      "headline": "James Russell, the physicist behind the CD and DVD, has died at 95",
+      "body": "James T. Russell, who patented the optical-recording techniques that Sony and Philips later turned into the compact disc, died in Bellevue, Washington on November 25, aged 95, per widely syndicated obituary coverage picked up this week by The New York Times. He held more than 70 patents but, by most accounts, never received royalties for the technology that became the CD.",
+      "date": "2026-11-25",
       "sources": [
-        { "name": "Google Security Blog", "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html" }
       ]
     },
     {
-      "headline": "Bank of America's former India CEO Kaku Nakhate dies",
-      "body": "Kaku Nakhate, who led Bank of America's India operations for 15 years before stepping back into a chair role earlier this year, has died, The Hindu reported. She joined the bank in 2010 after earlier roles at JPMorgan and DSP Merrill Lynch and was widely known in Indian banking circles.",
+      "headline": "Modi tells India's police chiefs to study Gen Z behavior and AI misuse",
+      "body": "At a conference with India's top police officials, Prime Minister Modi flagged threats from digital frauds, cybercrime and AI misuse, and asked police chiefs to study the characteristic traits of Gen Z alongside calls to tighten undersea cable security, the Indian Express reported.",
       "date": "2026-12-06",
       "sources": [
-        { "name": "The Hindu", "url": "https://www.thehindu.com/business/bank-of-americas-former-india-ceo-kaku-nakhate-dies/article71783438.ece" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/tighten-undersea-cable-security-study-traits-of-gen-z-pm-narendra-modi-to-dgps-capf-heads-10994460/" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Jensen Huang told Congress this week that he didn't know basic facts about China's national-security laws or his own executives' obligations to the Communist Party -- lawmakers called it \"willful blindness,\" not genuine ignorance. David Krakauer's essay on stupidity argues something adjacent: that stupidity isn't a lack of intelligence but an active, effortful process of getting a simple problem wrong and then doubling down once the error is baked into further action, rather than admitting it and correcting course. Is Huang's \"I don't know\" an example of Krakauer's institutionalized stupidity, or is studied not-knowing sometimes the shrewdest legal strategy available to a CEO under oath? Where do you draw the line between culpable not-knowing and real uncertainty -- in Huang's case, or in your own work?",
+    "connection_question": "Julian Gewirtz's NYBooks essay argues the US \"AI primacy\" narrative is vague about how a lead would actually be held and makes safety cooperation with China harder, because Beijing hears it as a demand for subordination. This week, DeepSeek -- a Chinese company, with no US pressure forcing its hand -- published the first written policy from a Chinese AI developer gating its own releases on loss-of-control and other risks. Does DeepSeek's move undercut Gewirtz's skepticism, by showing restraint can emerge unilaterally without a cooperative framework forcing it? Or does it change nothing about the primacy race, because one side moving first on safety just cedes ground rather than inviting reciprocity? Where do you come out, and what would change your mind?",
     "connection_basis": [
-      { "title": "Lawmakers call Huang's ignorance of China's spy laws \"willful blindness\"", "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html" },
-      { "title": "What Makes Humans Stupid", "url": "https://nautil.us/what-makes-humans-stupid-1282459" }
+      { "title": "The Dream of AI Primacy", "url": "https://www.nybooks.com/articles/2026/11/05/the-dream-of-ai-primacy/" },
+      { "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount", "url": "https://www.thestandard.com.hk/innovation/article/350501/Chinas-DeepSeek-sets-limits-on-open-source-models-as-global-AI-safety-fears-mount" }
     ],
-    "tags": ["accountability", "epistemics", "ai-governance", "testimony"]
+    "tags": ["ai-safety", "us-china", "geopolitics", "open-source"]
   }
 }
