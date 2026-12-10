@@ -1,407 +1,298 @@
 {
-  "date": "2026-12-09",
-  "date_label": "Wed 9 Dec 2026",
-  "top_line": "The far-right AfD took power in a German state for the first time since 1945, Microsoft's president declared \"humanity has lost control\" over AI and called for binding global rules, and a Houthi missile attack hit Riyadh's Kingdom Tower, wounding 13.",
+  "date": "2026-12-10",
+  "date_label": "Thu 10 Dec 2026",
+  "top_line": "Global average temperatures broke 2°C above pre-industrial levels for the first time on record, Saudi Arabia and the Houthis traded their heaviest strikes yet after a drone hit Riyadh's Kingdom Tower, and Israel's Knesset votes today on whether Gadi Eisenkot becomes prime minister without Netanyahu.",
   "ai_roundup": [
     {
-      "title": "Microsoft's president says \"humanity has lost control\" over AI, calls for binding rules",
-      "summary": "At a Washington event, Microsoft President Brad Smith said \"humanity has lost control, collectively, over the AI we have created\" and urged legally binding safety regulation for frontier AI models, The Verge reported. Smith released a five-step policy proposal, a notable break from the industry's usual resistance to binding AI rules.",
-      "date": "2026-12-08",
+      "title": "Anthropic's encryption-cracking discovery ignites a race to protect the internet",
+      "summary": "The New York Times reported that Anthropic's and OpenAI's unreleased models found theoretical weaknesses in the cryptography meant to replace today's internet encryption, pushing both labs to speed up security overhauls. Anthropic CEO Dario Amodei said the company delayed training its next model by at least six weeks to tighten safeguards after the discovery.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" }
       ]
     },
     {
-      "title": "The New York Times sues SpaceX, alleging Grok steals and rewrites its breaking news",
-      "summary": "The New York Times sued SpaceX, saying Elon Musk designed Grok to scrape and reconstruct its breaking news articles in near real time, Ars Technica reported. The suit seeks to have Grok outputs built on NYT content destroyed and argues the chatbot systematically reproduces copyrighted reporting rather than merely summarizing public facts.",
-      "date": "2026-12-08",
+      "title": "Nvidia chip-smuggling scandal widens as Rubio says US agencies are split on response",
+      "summary": "Secretary of State Marco Rubio said US agencies differ over how to respond to the Nvidia chip-export scandal, The New York Times reported, as separate court filings detailed how banned chips reached Chinese facilities tied to Alice Huang's business network. Nvidia's own delayed quarterly filing this week disclosed SEC, DOJ and Commerce investigations into CEO Jensen Huang.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html" }
       ]
     },
     {
-      "title": "Google unveils Nano Banana 3, an image model with layers and transparency support",
-      "summary": "Google released Nano Banana 3, the latest version of its Gemini image-generation model, adding support for transparent backgrounds, layered editing and more consistent multi-turn edits, Ars Technica reported. The update pushes Google's image tools closer to professional design software, intensifying competition with OpenAI and Adobe over AI-assisted creative work.",
-      "date": "2026-12-08",
+      "title": "Supreme Court rules 9-0 for consumers in a video-privacy case that could reshape internet suits",
+      "summary": "The Supreme Court unanimously sided with a plaintiff suing Paramount under the 1988 Video Privacy Protection Act over data shared with Meta, Ars Technica reported, adopting a broad definition of \"consumer\" that makes it easier to sue tech and media companies over tracking pixels and data-sharing practices across the internet, not just video services.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-        }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/" }
       ]
     },
     {
-      "title": "NSA weighs restrictions on AI-assisted cryptography research as major labs pause work",
-      "summary": "The US National Security Agency is weighing new restrictions on using AI to probe cryptographic systems, Reuters reported via The Block, after Google, OpenAI and Anthropic paused related internal research. The move follows AI models surfacing weaknesses in post-quantum encryption standards, raising questions about whether security research itself now needs its own AI guardrails.",
-      "date": "2026-12-06",
+      "title": "House passes bill to ban Chinese-made connected cars from US roads",
+      "summary": "The House voted to pass the Connected Vehicle Security Act, The New York Times reported, blocking the sale, import and manufacture of Chinese vehicles in the US for at least 15 years over fears that their software and sensors could let Beijing surveil or disable cars remotely. The bill, which cleared under fast-track rules, still needs Senate passage and the president's signature.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "The Block (Reuters)",
-          "url": "https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html" }
       ]
     },
     {
-      "title": "AI data centers' chip appetite will add $300 to new car prices by 2027",
-      "summary": "Automakers can't keep up with tech companies for scarce chips, especially memory chips, pushing new-car prices up by roughly $300 in 2027, the Wall Street Journal reported via Ars Technica. Subaru already idled a US factory for several days in October and November over the shortage, an early sign of AI's compute race spilling into other industries.",
-      "date": "2026-12-08",
+      "title": "Iraq bans Grand Theft Auto VI over \"harmful\" content",
+      "summary": "Iraq's Communications and Media Commission banned the sale and distribution of Grand Theft Auto VI, Al Jazeera reported, citing violent and sexually explicit content it said endangers children. Businesses that keep selling the game face fines of roughly $20,000, and the regulator said it would contact developer Rockstar Games directly to pull the title from the Iraqi market.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "Ars Technica (WSJ)",
-          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "Regulating AI Well Requires Paying Down Our Regulatory Debt",
-      "outlet": "Tech Policy Press",
-      "author": "Asad Ramzanali and Anna Lenhart",
-      "date": "2026-12-02",
-      "minutes": 9,
+      "title": "A Three-Point Plan for AI Regulation",
+      "outlet": "The Guardian",
+      "author": "Bruce Schneier and Nathan E. Sanders",
+      "date": "2026-11-25",
+      "minutes": 7,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.techpolicy.press/regulating-ai-well-requires-paying-down-our-regulatory-debt/",
-      "why": "Argues the US is piling up \"regulatory debt\" by forcing old laws to cover AI instead of building AI-specific institutions -- a useful frame for today's NSA-cryptography and Brad Smith binding-rules stories, both really about whether existing institutions can keep up."
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan",
+      "why": "Lays out a concrete structural alternative to voluntary industry safety efforts -- curb big tech's control of the AI stack, treat AI as a regulated public utility, and give workers and voters enforceable power over how it's used -- a useful counterpoint to today's story about Anthropic and OpenAI racing to patch problems on their own terms."
     },
     "mind": {
-      "title": "Why Is Everyone In Tech So Sad?",
-      "outlet": "Noema Magazine",
-      "author": "Aaron Horwath",
-      "date": "2026-08-06",
-      "minutes": 8,
-      "paywalled": false,
-      "substack": false,
-      "url": "https://noemamag.com/why-is-everyone-in-tech-so-sad/",
-      "why": "A step back from daily AI-jobs headlines into why knowledge workers feel their work has become meaningless -- using Graeber's \"bullshit jobs\" and Debord's \"spectacle\" to argue AI is accelerating a crisis of purpose that predates it."
-    },
-    "paper": {
-      "title": "Strategic Stalemates: The Paradox of Export Controls in the U.S.-China AI Race",
-      "outlet": "arXiv / Journal of Transnational Law & Policy",
-      "author": "Jingwen Liu and Jyh-An Lee",
-      "date": "2026-05-22",
+      "title": "The Future of War",
+      "outlet": "Works in Progress",
+      "author": "Pieter Garicano",
+      "date": "2026-11-08",
       "minutes": 12,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/abs/2605.23475",
-      "why": "Argues chip export controls are strategically dubious -- boosting Chinese self-reliance and risking WTO/GATT violations -- a sharp counterpoint to read right after the past week's Nvidia-Megaspeed smuggling coverage. Older than the preferred 30-day window but within the 12-month limit; included for its direct relevance."
+      "url": "https://worksinprogress.co/issue/the-future-of-war/",
+      "why": "A review of Jack Watling's 'The Arms of the Future' arguing that precision sensors and weapons have made surprise and concentration nearly impossible on the modern battlefield -- a sharp lens for a week when drones have struck a Colombian president's helicopter, Black Sea shipping and Saudi and Yemeni targets alike."
+    },
+    "paper": {
+      "title": "An Instrument to Evaluate Governance Proposals: AI Policy Analysis at Scale",
+      "outlet": "arXiv / Harvard M-RCBG",
+      "author": "Paulo Carvao, Claudio Mayrink Verdun, Isabel Adler and Jeffrey Zhou",
+      "date": "2026-07-30",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/pdf/2607.28094",
+      "why": "Builds a jurisdiction-agnostic rubric for scoring what any AI policy proposal actually prioritizes -- worth skimming as a tool for cutting through the flood of competing AI bills and frameworks now moving through Washington, Brussels and Beijing at once."
     },
     "media": {
       "kind": "Podcast",
-      "title": "Responding to Objections to Recursive Self-Improvement",
-      "outlet": "Dwarkesh Podcast",
-      "author": "Dwarkesh Patel, with Max Farrens",
-      "date": "2026-11-24",
-      "minutes": 65,
+      "title": "Machine Gods: Anthropic's Early Days",
+      "outlet": "NPR / Machine Gods",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2026-11-20",
+      "minutes": 35,
       "paywalled": false,
-      "url": "https://www.dwarkesh.com/p/rsiobjections",
-      "why": "Patel steelmans the strongest pushback on his own \"superintelligence by 2030\" thesis -- whether AI research gains actually transfer across domains -- a useful corrective lens alongside this week's AI-safety and scheming stories."
+      "url": "https://www.wunc.org/2026-11-20/machine-gods-anthropics-early-days",
+      "why": "Recorded just after Anthropic's record-setting IPO, Roose and Newton revisit the company's cramped, doubted early days and its founders' unusual anxiety about the technology they were building -- good context for today's story about Anthropic finding and racing to patch encryption weaknesses."
     }
   },
   "concept_ai": {
-    "term": "What is a diffusion model?",
+    "term": "What are \"world models\" in AI?",
     "paragraphs": [
-      "Most of today's best AI image and video generators -- Stable Diffusion, DALL-E, Midjourney, and Google's Nano Banana line -- are built on diffusion models. The idea: take a real image and gradually add random noise to it, step by step, until it's pure static. Then train a neural network to reverse each tiny step, learning to turn a slightly-noisier image back into a slightly-less-noisy one. Do that enough times in reverse, starting from pure random noise, and the network learns to conjure a coherent image out of nothing.",
-      "Diffusion models won out over earlier approaches like GANs because many small, easy steps are simpler to learn reliably than one giant leap from noise to finished image. The tradeoff is speed: each generation requires dozens or hundreds of denoising steps, part of why image and video models have historically lagged text models for speed. Google's new Nano Banana 3, announced this week with transparent layers and more consistent multi-turn edits, shows diffusion models maturing from novelty into professional-grade editing tools."
+      "Most of today's best-known AI, from ChatGPT to Gemini, is built on language models: systems trained to predict the next word in text. A world model takes a different approach, training a system to predict how a physical or simulated environment will change in response to an action -- building an internal, abstract representation of how the world works rather than just how words follow each other. Meta's former chief AI scientist Yann LeCun, who left to found a new startup around this idea, argues language alone is too thin a signal to teach a machine real understanding, since most of what a toddler learns about gravity, objects and cause and effect comes from watching and acting in the world, not from reading about it.",
+      "The approach is already shipping in narrower forms: video-generation models that simulate physics so a dropped ball falls convincingly, and robotics systems that rehearse actions inside a learned simulation before trying them in the real world. Stanford's Fei-Fei Li calls this \"spatial intelligence\" and has built a company, World Labs, around generating explorable 3D environments from a single image. Google DeepMind and Nvidia are pursuing similar bets, betting that world models, not ever-larger language models, are the more direct path to systems that can reliably plan, navigate and manipulate the physical world."
     ],
-    "why": "Why it matters: nearly every state-of-the-art image, video and audio generator is a diffusion model under the hood, so the race to make them faster, more controllable and more editable is what's actually determining how convincing -- and how easy to fake -- AI-generated media becomes.",
+    "why": "Why it matters: if language models are approaching the limits of what text alone can teach them, world models are the clearest bet on what comes next -- and the labs that get there first will have a head start on robotics, autonomous agents and anything else that requires understanding cause and effect, not just fluent text.",
     "learn_more": [
-      {
-        "name": "IBM: What are diffusion models?",
-        "url": "https://www.ibm.com/think/topics/diffusion-models"
-      }
+      { "name": "TechCrunch: Meta's AI chief says world models are key to human-level AI, but it might be 10 years out", "url": "https://techcrunch.com/2024/10/16/metas-ai-chief-says-world-models-are-key-to-human-level-ai-but-it-might-be-10-years-out" },
+      { "name": "Axios: AI's next act: World models that move beyond language", "url": "https://www.axios.com/2025/11/17/ai-world-models-digital-twins" }
     ]
   },
   "big_moves": [
     {
-      "headline": "Jane Street puts another $3 billion into CoreWeave",
-      "who": "Jane Street Group -> CoreWeave, the AI cloud-compute provider, buying $3B of stock and warrants at a 25% premium to its prior close, part of a package including a $4.3 billion term loan to cover CoreWeave's remaining capital needs on its existing AI-cloud backlog through the end of 2027 (Dec 7)",
-      "why": "A trading firm, not a typical venture investor or bank, is now writing multibillion-dollar checks to keep an AI-infrastructure buildout financed -- a sign of how far outside traditional VC and bank lending the money funding the AI boom has spread.",
-      "date": "2026-12-07",
+      "headline": "Outset raises $80 million Series C at a reported $800 million valuation",
+      "who": "Scale Venture Partners (lead), with Dropbox Ventures, Figma Ventures and HubSpot Ventures joining -> Outset, a San Francisco AI customer-research startup whose platform runs automated user interviews and simulations; the round brings total funding to $131 million less than a year after its Series B (Dec 2)",
+      "why": "Three of Outset's new backers -- Dropbox, Figma and HubSpot -- are also its customers, a sign that AI research tools are becoming embedded infrastructure for product teams rather than a separate vendor category.",
+      "date": "2026-12-02",
       "sources": [
-        {
-          "name": "Disruption Banking",
-          "url": "https://www.disruptionbanking.com/2026/12/07/why-is-jane-street-putting-another-3-billion-into-coreweave/"
-        }
+        { "name": "Ventureburn", "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/" }
       ]
     },
     {
-      "headline": "Aikido Security raises $370 million Series C at a $4 billion valuation",
-      "who": "PSG Equity (lead), with ADIA, Headline, Macquarie Capital Venture Capital and Ontario Teachers' Venture Growth joining -> Aikido Security, a Belgian AI-native application-security startup, quadrupling its valuation 10 months after a $60 million Series B (Dec 3)",
-      "why": "AI-native application-security tooling is becoming one of the fastest-growing corners of cybersecurity venture funding, as companies rush to secure code increasingly written by AI coding agents.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding"
-        }
-      ]
-    },
-    {
-      "headline": "Augment raises $100 million Series B for AI agents that run freight and supply-chain operations",
-      "who": "Generation Investment Management (lead), with Redpoint Ventures, 8VC, Shopify Ventures and others -> Augment, a San Francisco startup whose AI agent \"Augie\" automates freight and logistics workflows for clients including Schneider National and Penske Logistics; total funding now $210 million (Dec 1)",
-      "why": "Logistics is emerging as its own AI-agent vertical, distinct from the general-purpose coding and chat agents most funding has chased this year.",
+      "headline": "Mint Security emerges from stealth with $35 million, including a $27 million Series A",
+      "who": "Accel and Dell Technologies Capital (Series A), building on an earlier Accel- and Picture Capital-led seed -> Mint Security, an Israeli startup founded by former Unit 8200 and Prime Minister's Office cyber officials, building tools to secure AI agents that can bypass normal access controls (Dec 1)",
+      "why": "As companies hand more real work to autonomous AI agents, a new venture-backed security category is forming specifically around containing what those agents can do once they go wrong.",
       "date": "2026-12-01",
       "sources": [
-        {
-          "name": "DC Velocity",
-          "url": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding"
-        }
+        { "name": "Unite.AI", "url": "https://unite.ai/mint-security-announces-35m-in-funding-and-series-a-for-ai-agent-security" }
+      ]
+    },
+    {
+      "headline": "Arondite raises $30 million Series A to expand its military AI platform across Europe",
+      "who": "HV Capital (lead), with Schroders Capital and Paladin Capital Group joining existing backers Index Ventures, Concept Ventures and Creator Fund -> Arondite, a London defense-AI startup whose Cobalt platform helps militaries coordinate autonomous systems and sensors in real time; the round follows its first contract under Britain's new Sovereign AI R&D Procurement Programme (Dec 7)",
+      "why": "A small UK startup landing a sovereign defense contract and immediately raising to expand into allied markets shows how directly European governments are now trying to seed homegrown military AI suppliers rather than rely on US primes.",
+      "date": "2026-12-07",
+      "sources": [
+        { "name": "Tech.eu", "url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Eisenkot's new government faces a Knesset confidence vote Thursday",
-      "summary": "Israel's Knesset will hold a confidence vote Thursday on Gadi Eisenkot's new government, Al Jazeera reported, four days before his mandate deadline. Yashar lawmaker Hili Tropper resigned this week over the government's ultra-Orthodox draft exemptions, and Benjamin Netanyahu called supporters to protest outside the Knesset as he fights to block the handover.",
+      "title": "Israel's Knesset votes today on whether Eisenkot becomes PM without Netanyahu",
+      "summary": "The Knesset holds a confidence vote this afternoon on Gadi Eisenkot's coalition, Al Jazeera reported, after the ultra-Orthodox UTJ's defection gave him 54 seats plus abstentions from the Arab parties, a technical majority. Eisenkot plans a state commission on October 7 that Netanyahu's government had resisted; Netanyahu, now at 46 seats, has urged supporters to protest outside the Knesset.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Saudi Arabia and the Houthis trade their heaviest strikes yet after Riyadh tower attack",
+      "summary": "Yemen's government said it carried out 133 air strikes on Houthi targets in Sanaa, Hodeidah and elsewhere in 24 hours, Al Jazeera reported, while the Houthis claimed 68 strikes on nine Saudi-aligned governorates. The exchange follows Monday's Houthi missile strike on Riyadh's Kingdom Tower, part of an escalation that has broken a 2022 truce since fighting resumed in July.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows" }
+      ]
+    },
+    {
+      "title": "Drone attack on Colombian president's helicopter kills one woman near Ecuador border",
+      "summary": "President Abelardo De La Espriella said a drone attack on his helicopter near Pasto, in Nariño department, missed him but killed one woman and critically injured another person, Al Jazeera reported. He called it a \"terrorist\" attack and blamed FARC rebels, amid a broader surge in drone-bomb attacks by armed groups that a Colombian think tank says has nearly doubled this year.",
       "date": "2026-12-09",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman" }
       ]
     },
     {
-      "title": "Far-right AfD takes power in a German state for the first time since 1945",
-      "summary": "AfD candidate Ulrich Siegmund won a second Saxony-Anhalt parliamentary vote and was sworn in as state premier, The New York Times reported, a day after falling one vote short in the first round. Thousands protested nationwide, Al Jazeera reported, as Germany's decades-old informal \"firewall\" against far-right governance broke for the first time since World War II.",
+      "title": "North Korea fires ballistic missiles for a second straight day after Kim's China trip",
+      "summary": "North Korea fired more short-range ballistic missiles toward the East Sea on Thursday, South Korea's military said, according to Al Jazeera, a day after a similar launch. The tests follow Kim Jong Un's first full state visit to China and come ahead of a planned Trump-Xi meeting at the Miami G20, which analysts say may be the real target of the signal. Seoul's presidential office held an emergency security meeting.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles" }
+      ]
+    },
+    {
+      "title": "Pakistan and Afghanistan trade strikes after attack on Reko Diq mining project",
+      "summary": "Pakistan and Afghanistan exchanged fresh cross-border strikes, The New York Times reported, days after separatist gunmen stormed the Reko Diq copper-gold mine in Balochistan on December 5, killing at least eight people including foreign workers and prompting operator Barrick to pause the project. Bilateral trade has already collapsed amid the wider conflict that began in February.",
       "date": "2026-12-09",
       "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Houthi missile attack on Riyadh's Kingdom Tower injures 13",
-      "summary": "A Houthi missile attack damaged Saudi Arabia's Kingdom Tower in Riyadh and injured at least 13 people, The New York Times reported. Saudi air defenses said they intercepted two ballistic missiles overnight. The strike marks a rare direct hit inside the Saudi capital and a sharp escalation in Houthi attacks beyond Yemen's borders.",
-      "date": "2026-12-09",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
-        }
-      ]
-    },
-    {
-      "title": "US sanctions IRGC-linked oil-smuggling network in \"Operation Economic Outcast\"",
-      "summary": "The US Treasury sanctioned 11 people and 21 firms tied to an Iranian Revolutionary Guard oil-smuggling network, Al Jazeera reported, part of a campaign the administration calls \"Operation Economic Outcast.\" The action names Viktor Baranskyi as the network's leader and targets vessels and shell companies used to move sanctioned Iranian crude.",
-      "date": "2026-12-08",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Polish PM tells Beijing that Russia's war threatens all of Europe",
-      "summary": "Prime Minister Donald Tusk visited Beijing and told Chinese officials that Russia's war against Ukraine threatens all of Europe, not just its eastern frontier, The New York Times reported. The trip comes as Poland presses China to use its leverage over Moscow, and as Warsaw grows wary of a US-brokered peace framework European officials fear could reward Russian aggression.",
-      "date": "2026-12-08",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: Syria, Two Years After Assad's Fall",
+    "title": "Concept in Review: Yemen's War and the Saudi-Houthi Front",
     "paragraphs": [
-      "Syria's 2011 uprising against Bashar al-Assad spiraled into 13 years of civil war that drew in Iran, Russia, Turkey, the US and ISIS alongside a patchwork of rebel factions. By late 2024, Assad's army had hollowed out after years of attrition, and his Russian and Iranian patrons were distracted elsewhere. In December 2024, an Islamist-led rebel coalition under Hayat Tahrir al-Sham commander Ahmed al-Sharaa swept from Idlib through Aleppo, Hama, Homs and Damascus in under two weeks, ending five decades of Assad family rule; Assad fled to Russia.",
-      "Al-Sharaa, a former al-Qaeda affiliate who rebranded HTS as a nationalist movement, became interim president and pushed through a provisional constitution and an indirectly elected parliament -- a managed transition, critics say, rather than full democratization. The new government inherited a shattered economy and only partial sanctions relief, while sectarian violence against Alawite and Druze communities killed thousands through 2025. The Kurdish-led SDF agreed to dissolve into the national army in August 2026, but the Druze-majority Suwayda region remains outside Damascus's actual control.",
-      "Two years on, as Syrians marked the anniversary this week, roughly 90% of the population remains in poverty and reconstruction has barely begun. Turkey has become the dominant external patron in the north, Russia's footprint has shrunk but not disappeared, and Israel has expanded military operations in the south, citing the continuing power vacuum. Assad was sentenced to death in absentia for war crimes but remains out of reach in Russia -- accountability for the old regime is moving slowly, even as the new one faces its own accusations of sectarian killing."
+      "Yemen's civil war traces to September 2014, when the Iran-aligned Houthi movement swept into the capital, Sanaa, dissolved parliament and put President Abd-Rabbu Mansour Hadi under house arrest. Hadi fled to Saudi Arabia, and in March 2015 a Saudi-led coalition of mostly Gulf and Arab states launched Operation Decisive Storm, a bombing campaign and blockade meant to roll back Houthi gains and restore Hadi's government. The campaign killed thousands of civilians and devastated Yemen's infrastructure but never dislodged the Houthis from the capital; the war instead settled into a grinding stalemate that, combined with the world's worst cholera outbreak in decades, has killed more than 370,000 people by UN estimates.",
+      "A fragile UN-brokered truce in April 2022 mostly held for four years, with sporadic bilateral talks between Riyadh and the Houthis edging toward a roadmap that was never formally signed. That calm broke in July 2026, when fighting reignited after Iran flew a Houthi delegation to Sanaa; the Houthis framed the resumption as ending a period of unjust Saudi-backed pressure, while the Saudi-led coalition resumed strikes on Houthi military and economic targets.",
+      "Since late November the Houthis have shifted from attacking Red Sea shipping to striking Riyadh itself, culminating in Monday's missile strike on the capital's Kingdom Tower -- the first direct hit inside the Saudi capital in years. Saudi Arabia has answered with its heaviest bombing of Sanaa and other Houthi-held cities since the war's early phase, each side now citing the other's strikes as justification for further escalation. Nearly a decade after Decisive Storm began, the conflict that was supposed to be resolved in weeks is once again testing whether either side can impose a military outcome, or whether Yemen is locked into another open-ended round of a war that has already run for more than a decade."
     ],
     "learn_more": [
-      {
-        "name": "Carnegie Endowment: A Year Later, What Is Your Assessment of Bashar al-Assad's Downfall?",
-        "url": "https://carnegieendowment.org/middle-east/diwan/2025/12/a-year-later-what-is-your-assessment-of-bashar-al-assads-downfall"
-      },
-      {
-        "name": "CSIS: Syria's Promise and Challenges One Year After Assad's Fall",
-        "url": "https://www.csis.org/analysis/syrias-promise-and-challenges-one-year-after-assads-fall"
-      }
+      { "name": "Al Jazeera: A simple guide to the Yemen conflict", "url": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict" },
+      { "name": "Arab Center DC: A Timeline of the Yemen Crisis, from the 1990s to the Present", "url": "https://arabcenterdc.org/policy_analyses/a-timeline-of-the-yemen-crisis-from-the-1990s-to-the-present/" }
     ]
   },
   "world": [
     {
-      "title": "Syrians mark two years since Assad's fall as challenges mount",
-      "summary": "Syrians marked the second anniversary of Bashar al-Assad's ouster, Al Jazeera reported, with roughly 90% of the population still in poverty and reconstruction stalled. The Kurdish-led SDF dissolved in August, the Druze-majority Suwayda region remains outside Damascus's control, and Israel has expanded military operations in the south, underscoring how fragile the transition remains.",
-      "date": "2026-12-09",
+      "title": "Global temperatures exceed 2°C above pre-industrial levels for the first time on record",
+      "summary": "The EU's Copernicus Climate Change Service said November 2026 was the first month to average more than 2°C above pre-industrial levels, with temperatures staying above that threshold for a record 12 straight days. Copernicus puts the odds above 70% that 2026 will beat 2024 as the hottest year on record; a record El Niño is worsening the heat, and this year's UN climate talks ended without a political agreement.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record" }
       ]
     },
     {
-      "title": "Kenya's High Court voids a health cooperation deal with the US",
-      "summary": "Kenya's High Court struck down a health cooperation agreement with the United States, The New York Times reported, more than a year after an earlier order had paused the roughly $1.6 billion framework over data-privacy concerns. The ruling is a setback for a deal Nairobi and Washington signed, which critics said risked exposing Kenyans' sensitive medical data.",
-      "date": "2026-12-08",
+      "title": "WHO asks UN Security Council for a six-month truce to contain DR Congo's Ebola outbreak",
+      "summary": "WHO Director-General Tedros Adhanom Ghebreyesus asked the Security Council to demand a six-month humanitarian truce in eastern DRC, modeled on a COVID-era pause, Al Jazeera reported. The outbreak has infected more than 12,700 people and killed over 6,300, making it the fastest-growing Ebola outbreak on record in the DRC; WHO has verified 119 attacks on health workers and facilities since fighting resumed.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak" }
       ]
     },
     {
-      "title": "Journalist deaths hit a 20-year low, but RSF calls the drop \"deceptive\"",
-      "summary": "Reporters Without Borders said 35 journalists were killed worldwide this year, a 49% drop and the lowest total in two decades, Al Jazeera reported. The group warned the figure is \"deceptive\": drone strikes, not frontline crossfire, now cause 86% of press casualties in Ukraine, a shift that makes journalists killed from a distance harder to track and prosecute.",
-      "date": "2026-12-09",
+      "title": "Drone strikes in the Black Sea imperil civilian shipping and test NATO's limits",
+      "summary": "The New York Times reported on an expanding campaign of drone strikes against merchant ships in the Black Sea and Sea of Azov, which a Polish think tank counts as hitting 420 to 460 vessels since July. Romania and Bulgaria have faced strikes near their shores, and NATO has pledged maritime patrol aircraft and drones to its eastern flank, though allies remain divided on how far the alliance's protection should extend.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html" }
       ]
     },
     {
-      "title": "North Korea fires short-range ballistic missiles days after Kim's China trip",
-      "summary": "North Korea fired several short-range ballistic missiles toward the East Sea on Wednesday, South Korea's Joint Chiefs of Staff said, according to Al Jazeera. One missile flew more than 800km. The launch came days after Kim Jong Un returned from his first full state visit to China, and Seoul's presidential office urged Pyongyang to halt further tests.",
-      "date": "2026-12-09",
+      "title": "Putin holds marathon annual press conference as the war weighs on ordinary Russians",
+      "summary": "Vladimir Putin held his traditional year-end, call-in press conference on Thursday, The New York Times reported, with the economic and human toll of the nearly four-year war against Ukraine shaping questions from citizens and journalists alike. Putin has used the annual format in past years to project confidence in Russia's war aims while showing little readiness to compromise.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html" }
       ]
     },
     {
-      "title": "Lebanon's Hezbollah-government standoff reaches \"a point of no return\"",
-      "summary": "Nightly protests have injured roughly 80 security personnel since Lebanon's cabinet referred a Hezbollah explosives-smuggling case to a special court on December 1, Al Jazeera reported. Hezbollah chief Naim Qassem has vowed an open-ended campaign against the government, and the prime minister canceled a trip to Qatar as the standoff over disarming the group escalates.",
-      "date": "2026-12-09",
+      "title": "China secretly tried detained US seismologist ahead of Trump-Xi meeting, wife says",
+      "summary": "The wife of Youlin Chen, a US seismologist held in China since 2024 and charged with espionage over his research on North Korean nuclear tests, says he was secretly tried, The New York Times reported. Chen is the only American in China currently designated \"wrongfully detained\" by the State Department; Beijing denies any wrongdoing and says its courts handle cases according to law.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss"
-        }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html" }
       ]
     },
     {
-      "title": "Woolworths data breach widens; Australia's biggest supermarket chain still locked down",
-      "summary": "Woolworths' customer database and Everyday Rewards app remain offline five days after disclosing unauthorized access that may have exposed up to 14 million Australians' records, The New York Times reported. A purported sample of the stolen data appeared on the dark web last week; Woolworths says banking details and passwords were not affected but has not verified the leak's authenticity.",
-      "date": "2026-12-09",
+      "title": "Powerful storm kills at least 12 in Paraguay's capital, knocks out power",
+      "summary": "A storm tore through Asunción and central Paraguay, Al Jazeera reported, killing at least 12 people, toppling hundreds of trees and leaving most of the capital without electricity. President Pedro Alliana ordered all government agencies to respond immediately and canceled a planned trip to the Vatican.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226" }
       ]
     }
   ],
   "india": [
     {
-      "title": "India, US in \"round-the-clock\" trade talks ahead of Modi's four-nation tour",
-      "summary": "Foreign Secretary Vikram Misri said India and the US are in \"round-the-clock negotiation mode\" on a trade deal, with most terms settled and only final details left, The Indian Express reported. Trade is the central theme of PM Modi's four-nation tour starting Dec 10, which includes Czech Republic, Canada, the US for G20, and Belgium.",
-      "date": "2026-12-09",
+      "title": "Modi begins four-nation tour as India and Canada near a trade pact",
+      "summary": "Prime Minister Modi began an eight-day tour of the Czech Republic, Canada, the US and Belgium, Al Jazeera and The Indian Express reported, with India and Canada expected to conclude their Comprehensive Economic Partnership Agreement talks during his first standalone Canada visit since 2015. The tour also includes the G20 summit in Miami and a planned India-EU trade deal signing in Brussels on December 16.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/pm-narendra-modi-four-nation-visit-india-us-trade-deals-10997628/"
-        }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss" }
       ]
     },
     {
-      "title": "Nine dead, five children among them, as overloaded boat capsizes in Bihar",
-      "summary": "A boat carrying 16-20 wedding-function guests, well over its permitted capacity, capsized near Chainpur village in Bihar's Rohtas district, The Indian Express reported. Nine people, including five children, drowned; seven were rescued. Police say the exact circumstances are still under investigation.",
-      "date": "2026-12-08",
+      "title": "Ganga water treaty set to lapse Friday with no renewal in place",
+      "summary": "The 30-year India-Bangladesh Ganga water treaty expires at midnight Friday with no automatic renewal clause and no new agreement reached, The Indian Express reported. India's water minister told his Bangladeshi counterpart that any new arrangement must account for India's own irrigation, power and port needs, which he said are \"no less legitimate\" than Bangladesh's.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/"
-        }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-bangladesh-ganga-water-treaty-expiry-2026-10999082/" }
       ]
     },
     {
-      "title": "India rejects Bangladesh's claim of drone airspace violation, cites migratory birds",
-      "summary": "A day after Bangladesh's military alleged nine Indian drones violated its airspace, India's foreign ministry said no UAVs were operated by its forces along the border and that radar \"pickups\" likely show migratory birds, a seasonal pattern seen in prior Decembers, The Indian Express reported. India has asked Dhaka to consult it before going public with such claims.",
-      "date": "2026-12-09",
+      "title": "Kerala's Assembly unanimously rejects Centre's delimitation bill",
+      "summary": "Kerala's Assembly rejected the Constitution (132nd Amendment) Bill linking delimitation to women's reservation in the Lok Sabha and state assemblies, The Indian Express reported, with the ruling Congress-led UDF and opposition Left-led LDF voting together against it. The bill needs ratification from at least half of India's states to take effect.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-bangladesh-drone-airspace-row-border-tension-10997632/"
-        }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/" }
       ]
     },
     {
-      "title": "Supreme Court: a child born of rape is also a victim, entitled to independent compensation",
-      "summary": "In a December 3 order reported today, Justices J.B. Pardiwala and K. Vinod Chandran ruled that a child born of rape is independently entitled to victim compensation, not just the mother, The Hindu reported. The Kerala State Legal Services Authority was directed to determine and disburse compensation, including a fixed deposit in the child's name.",
-      "date": "2026-12-09",
+      "title": "Deputy NSA Pavan Kapoor named India's next Foreign Secretary",
+      "summary": "The government named Deputy National Security Adviser Pavan Kapoor as the next Foreign Secretary, The Indian Express reported, cutting short Vikram Misri's term despite an earlier extension. Kapoor, a 1990-batch IFS officer who was due to retire this month, has been granted service until December 2028 and takes charge December 30; Misri may be posted as ambassador to the US.",
+      "date": "2026-12-10",
       "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece"
-        }
-      ]
-    },
-    {
-      "title": "Cyclone Kaani set to intensify; Tamil Nadu and Sri Lanka on alert",
-      "summary": "The IMD said Cyclonic Storm Kaani, over the west equatorial Indian Ocean roughly 580km southeast of Kanniyakumari, is likely to intensify into a severe cyclonic storm by Wednesday evening, The Indian Express reported, tracking westward toward Sri Lanka and Tamil Nadu's coast.",
-      "date": "2026-12-09",
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-news-today-live-updates-9-december-2026-cyclone-kaani-indian-ocean-maldives-mumbai-ward-funds-congress-rjd-sabarimala-10997771/"
-        }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/deputy-nsa-pavan-kapoor-next-foreign-secretary-10998906/" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Accenture fires Americas CEO over undisclosed employee relationship",
-      "body": "Accenture terminated John Walsh as CEO-Americas effective Dec 6, after an independent review found he violated policy via an undisclosed personal relationship with an employee. Fired for cause, he forfeits severance and unvested equity; Manish Sharma was named his replacement.",
-      "date": "2026-12-07",
+      "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "body": "NASA's Mars Odyssey orbiter, launched in 2001, has exhausted its propellant and ended its record-setting mission, Ars Technica reported. It was the longest-serving spacecraft ever to operate at another planet, having mapped Mars's surface and relayed data from rovers for a quarter century.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship"
-        }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/" }
       ]
     },
     {
-      "headline": "Nigeria declared Ebola-free after 42 days without a new case",
-      "body": "Nigeria's government declared the country Ebola-free, 42 days after its last confirmed case, an imported Bundibugyo-strain infection in the Federal Capital Territory on Oct 20. Health officials say surveillance continues, noting the virus is still spreading in the DRC.",
-      "date": "2026-12-07",
+      "headline": "Researcher finds Backblaze was sending customers' file names to LinkedIn",
+      "body": "Security researcher Simon Fondrie-Teitler found that cloud storage provider Backblaze's website sent users' file names to LinkedIn's ad-tracking system whenever a customer clicked a file, Ars Technica reported, with the tracker still firing even after users rejected optional cookies. Backblaze said it was investigating; the company had a similar Facebook tracking-pixel incident in 2021.",
+      "date": "2026-12-09",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-        }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Microsoft's own president just said \"humanity has lost control, collectively\" over AI and called for legally binding global rules -- a striking admission from inside the industry. Today's Tech Policy Press piece argues the deeper problem is \"regulatory debt\": governments keep stretching decades-old laws to cover AI instead of building AI-specific institutions, and that gap only widens as capability jumps. If even AI companies are now asking for binding rules, what's actually stopping meaningful regulation -- institutional capacity, political will, or companies lobbying for rules shaped to favor themselves? And what would make you trust a binding rule enough to believe it would hold once the next capability jump arrives?",
+    "connection_question": "Today's top AI story is Anthropic and OpenAI racing to patch encryption weaknesses their own models discovered, on their own timeline and their own terms -- Amodei delayed a model launch by six weeks, but no outside body forced that choice. Today's reading pick argues that voluntary moves like this aren't enough: real accountability requires structural changes like breaking up control of the AI stack, treating AI as a regulated utility, and giving workers and voters enforceable power over how it's deployed. Do you think an AI company's internal safety response can be trusted when the stakes are this high, or does it always take external pressure -- regulation, litigation, or public scrutiny -- to get a result you'd actually rely on? Is there a point where you'd trust self-policing, or never?",
     "connection_basis": [
-      {
-        "title": "Microsoft's president says \"humanity has lost control\" over AI, calls for binding rules",
-        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-      },
-      {
-        "title": "Regulating AI Well Requires Paying Down Our Regulatory Debt",
-        "url": "https://www.techpolicy.press/regulating-ai-well-requires-paying-down-our-regulatory-debt/"
-      }
+      { "title": "How Anthropic's AI Discovery Ignited a Race to Protect the Internet", "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" },
+      { "title": "A Three-Point Plan for AI Regulation", "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan" }
     ],
-    "tags": [
-      "ai-governance",
-      "regulation",
-      "institutional-capacity",
-      "ai-safety"
-    ]
+    "tags": ["ai-safety", "self-regulation", "encryption", "accountability"]
   }
 }
