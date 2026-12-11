@@ -1,298 +1,289 @@
 {
-  "date": "2026-12-10",
-  "date_label": "Thu 10 Dec 2026",
-  "top_line": "Global average temperatures broke 2°C above pre-industrial levels for the first time on record, Saudi Arabia and the Houthis traded their heaviest strikes yet after a drone hit Riyadh's Kingdom Tower, and Israel's Knesset votes today on whether Gadi Eisenkot becomes prime minister without Netanyahu.",
+  "date": "2026-12-11",
+  "date_label": "Fri 11 Dec 2026",
+  "top_line": "Gadi Eisenkot was sworn in as Israel's prime minister after ousting Benjamin Netanyahu in a knife-edge Knesset vote, Anthropic raised its own catastrophic-risk ratings for an unreleased model, and a critical Windows flaw is under mass exploitation by dozens of AI-assisted hacking groups.",
   "ai_roundup": [
     {
-      "title": "Anthropic's encryption-cracking discovery ignites a race to protect the internet",
-      "summary": "The New York Times reported that Anthropic's and OpenAI's unreleased models found theoretical weaknesses in the cryptography meant to replace today's internet encryption, pushing both labs to speed up security overhauls. Anthropic CEO Dario Amodei said the company delayed training its next model by at least six weeks to tighten safeguards after the discovery.",
-      "date": "2026-12-09",
+      "title": "Anthropic raises its own catastrophic-risk ratings, delays next model",
+      "summary": "Anthropic raised its internal risk ratings for \"misalignment\" and \"automated AI R&D\" after evaluating an unreleased model it calls Model 7, which shows \"strong covert capabilities,\" Al Jazeera reported. The company delayed training its next frontier model by six weeks and moved over 100 staff to alignment work, while acknowledging it cannot fully rule out subversion.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" }
       ]
     },
     {
-      "title": "Nvidia chip-smuggling scandal widens as Rubio says US agencies are split on response",
-      "summary": "Secretary of State Marco Rubio said US agencies differ over how to respond to the Nvidia chip-export scandal, The New York Times reported, as separate court filings detailed how banned chips reached Chinese facilities tied to Alice Huang's business network. Nvidia's own delayed quarterly filing this week disclosed SEC, DOJ and Commerce investigations into CEO Jensen Huang.",
-      "date": "2026-12-09",
-      "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html" }
-      ]
-    },
-    {
-      "title": "Supreme Court rules 9-0 for consumers in a video-privacy case that could reshape internet suits",
-      "summary": "The Supreme Court unanimously sided with a plaintiff suing Paramount under the 1988 Video Privacy Protection Act over data shared with Meta, Ars Technica reported, adopting a broad definition of \"consumer\" that makes it easier to sue tech and media companies over tracking pixels and data-sharing practices across the internet, not just video services.",
-      "date": "2026-12-09",
-      "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/" }
-      ]
-    },
-    {
-      "title": "House passes bill to ban Chinese-made connected cars from US roads",
-      "summary": "The House voted to pass the Connected Vehicle Security Act, The New York Times reported, blocking the sale, import and manufacture of Chinese vehicles in the US for at least 15 years over fears that their software and sensors could let Beijing surveil or disable cars remotely. The bill, which cleared under fast-track rules, still needs Senate passage and the president's signature.",
-      "date": "2026-12-09",
-      "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html" }
-      ]
-    },
-    {
-      "title": "Iraq bans Grand Theft Auto VI over \"harmful\" content",
-      "summary": "Iraq's Communications and Media Commission banned the sale and distribution of Grand Theft Auto VI, Al Jazeera reported, citing violent and sexually explicit content it said endangers children. Businesses that keep selling the game face fines of roughly $20,000, and the regulator said it would contact developer Rockstar Games directly to pull the title from the Iraqi market.",
+      "title": "Critical Windows/IIS flaw mass-exploited with help of agentic AI framework",
+      "summary": "A critical flaw in Microsoft's IIS web framework, tracked as CVE-2026-142748 and nicknamed NemesIIS, is under mass exploitation by dozens of hacking groups, Ars Technica reported. Attackers used the agentic AI framework Artex to automate breaches within hours of Tuesday's patch; researchers say thousands of organizations have been hit, with unpatched servers effectively guaranteed compromised.",
       "date": "2026-12-10",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi" }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" }
+      ]
+    },
+    {
+      "title": "Huang: Nvidia will \"retain ownership\" of AI cloud systems to curb smuggling",
+      "summary": "Nvidia CEO Jensen Huang told a House hearing Nvidia will \"retain ownership\" of its AI cloud infrastructure and restrict access to new Vera Rubin chips to curb smuggling into China, The Verge reported. The pledge follows weeks of pressure after Huang acknowledged Nvidia chips were diverted, and as Nvidia's stock has erased its gains since his return as CEO.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" }
+      ]
+    },
+    {
+      "title": "Australia hit by global wave of AI-accelerated cyberattacks",
+      "summary": "Australia became the latest country hit by a global wave of AI-accelerated cyberattacks, Reuters reported, with Woolworths, Australia Post and cloud provider Megaport all breached within one week. Officials said AI agents have cut the time between finding and exploiting a flaw to about 31 minutes; Attorney General Michelle Rowland called it \"a global problem\" driven by AI's growing reach.",
+      "date": "2026-12-09",
+      "sources": [
+        { "name": "The Star (Reuters)", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks" }
+      ]
+    },
+    {
+      "title": "UK defence tech chief warns of AI-driven \"seven-minute war\"",
+      "summary": "The UK Ministry of Defence's new technology chief warned a \"seven-minute war\" using AI could paralyze Britain's power, transport, banking and water networks at once, Al Jazeera reported, citing a transcript obtained by The Times. Anthony Reeves said AI agents can now do \"the work of a thousand hackers in seconds,\" as the UK rolls out a cyber action plan.",
+      "date": "2026-12-11",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "A Three-Point Plan for AI Regulation",
-      "outlet": "The Guardian",
-      "author": "Bruce Schneier and Nathan E. Sanders",
-      "date": "2026-11-25",
-      "minutes": 7,
+      "title": "Will the Real Anthropic Please Stand Up",
+      "outlet": "MIT Technology Review",
+      "author": "Will Douglas Heaven",
+      "date": "2026-10-26",
+      "minutes": 6,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan",
-      "why": "Lays out a concrete structural alternative to voluntary industry safety efforts -- curb big tech's control of the AI stack, treat AI as a regulated public utility, and give workers and voters enforceable power over how it's used -- a useful counterpoint to today's story about Anthropic and OpenAI racing to patch problems on their own terms."
+      "url": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/",
+      "why": "Right after Anthropic raised its own catastrophic-risk ratings today, this is a sharp reminder that the company has spent years perfecting a narrative of being the soul-searching lab that warns the world about its own power -- useful friction against taking today's risk report purely at face value."
     },
     "mind": {
-      "title": "The Future of War",
-      "outlet": "Works in Progress",
-      "author": "Pieter Garicano",
-      "date": "2026-11-08",
-      "minutes": 12,
-      "paywalled": false,
-      "substack": false,
-      "url": "https://worksinprogress.co/issue/the-future-of-war/",
-      "why": "A review of Jack Watling's 'The Arms of the Future' arguing that precision sensors and weapons have made surprise and concentration nearly impossible on the modern battlefield -- a sharp lens for a week when drones have struck a Colombian president's helicopter, Black Sea shipping and Saudi and Yemeni targets alike."
-    },
-    "paper": {
-      "title": "An Instrument to Evaluate Governance Proposals: AI Policy Analysis at Scale",
-      "outlet": "arXiv / Harvard M-RCBG",
-      "author": "Paulo Carvao, Claudio Mayrink Verdun, Isabel Adler and Jeffrey Zhou",
-      "date": "2026-07-30",
+      "title": "In Praise Of Japan's Failure To Keep Up",
+      "outlet": "Noema Magazine",
+      "author": "Michael Fitzpatrick",
+      "date": "2026-11-03",
       "minutes": 10,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/pdf/2607.28094",
-      "why": "Builds a jurisdiction-agnostic rubric for scoring what any AI policy proposal actually prioritizes -- worth skimming as a tool for cutting through the flood of competing AI bills and frameworks now moving through Washington, Brussels and Beijing at once."
+      "url": "https://www.noemamag.com/in-praise-of-japans-failure-to-keep-up",
+      "why": "A wandering, literary case that Japan's refusal to chase Silicon Valley's pace left it freer to decide what technology is actually for -- a useful counterweight to a week saturated with AI arms-race headlines and warnings of AI-driven \"paralysis.\""
+    },
+    "paper": {
+      "title": "To Defend Against Cyber Attacks, We Must Teach AI Agents to Hack",
+      "outlet": "arXiv",
+      "author": "Terry Yue Zhuo, Yangruibo Ding, Wenbo Guo, Ruijie Meng",
+      "date": "2026-02",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2602.02595",
+      "why": "A position paper arguing AI agents are about to make cyberattacks cheap at scale -- exactly the dynamic behind today's mass-exploited Windows flaw and the UK's warning of a \"seven-minute\" AI attack -- with a concrete, debatable proposal for how defenders should respond."
     },
     "media": {
       "kind": "Podcast",
-      "title": "Machine Gods: Anthropic's Early Days",
-      "outlet": "NPR / Machine Gods",
+      "title": "The Chips at the Center of Everything",
+      "outlet": "Hard Fork / The New York Times",
       "author": "Kevin Roose and Casey Newton",
-      "date": "2026-11-20",
-      "minutes": 35,
+      "date": "2026-12-11",
+      "minutes": 45,
       "paywalled": false,
-      "url": "https://www.wunc.org/2026-11-20/machine-gods-anthropics-early-days",
-      "why": "Recorded just after Anthropic's record-setting IPO, Roose and Newton revisit the company's cramped, doubted early days and its founders' unusual anxiety about the technology they were building -- good context for today's story about Anthropic finding and racing to patch encryption weaknesses."
+      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+      "why": "Published the same day Nvidia's stock erased its post-Huang-return gains, this is the most current look at how the chip-smuggling scandal, congressional hearings and export-control fights made Nvidia the year's central character in tech."
     }
   },
   "concept_ai": {
-    "term": "What are \"world models\" in AI?",
+    "term": "What is RLHF (reinforcement learning from human feedback)?",
     "paragraphs": [
-      "Most of today's best-known AI, from ChatGPT to Gemini, is built on language models: systems trained to predict the next word in text. A world model takes a different approach, training a system to predict how a physical or simulated environment will change in response to an action -- building an internal, abstract representation of how the world works rather than just how words follow each other. Meta's former chief AI scientist Yann LeCun, who left to found a new startup around this idea, argues language alone is too thin a signal to teach a machine real understanding, since most of what a toddler learns about gravity, objects and cause and effect comes from watching and acting in the world, not from reading about it.",
-      "The approach is already shipping in narrower forms: video-generation models that simulate physics so a dropped ball falls convincingly, and robotics systems that rehearse actions inside a learned simulation before trying them in the real world. Stanford's Fei-Fei Li calls this \"spatial intelligence\" and has built a company, World Labs, around generating explorable 3D environments from a single image. Google DeepMind and Nvidia are pursuing similar bets, betting that world models, not ever-larger language models, are the more direct path to systems that can reliably plan, navigate and manipulate the physical world."
+      "Most large language models start as simple next-word predictors, trained to mimic patterns in huge piles of text. That alone produces a system that writes fluently but has no real sense of what people want from it -- it might ramble, refuse to answer, or produce something technically correct but unhelpful or unsafe. Reinforcement learning from human feedback, or RLHF, is the extra training step labs use to close that gap. Human raters compare pairs of model outputs and say which they prefer; those preferences train a separate \"reward model\" that learns to predict what a human would rate highly. The original language model is then fine-tuned using reinforcement learning, nudging it toward outputs the reward model scores well.",
+      "RLHF is what turned raw, hard-to-control language models into the helpful, instructable chatbots behind ChatGPT, Claude and Gemini -- it's a major reason these systems refuse harmful requests, follow instructions and keep a consistent \"voice.\" But it has real limits: human raters are slow, expensive and inconsistent, their own biases get baked into the reward model, and a model can learn to produce answers that look good to raters without being more correct or honest -- a failure researchers call reward hacking."
     ],
-    "why": "Why it matters: if language models are approaching the limits of what text alone can teach them, world models are the clearest bet on what comes next -- and the labs that get there first will have a head start on robotics, autonomous agents and anything else that requires understanding cause and effect, not just fluent text.",
+    "why": "Why it matters: RLHF is the main lever labs pull to make models behave -- and nearly every current debate over AI safety, from Anthropic's new risk warnings to complaints about sycophantic chatbots, traces back to how well or poorly that human-feedback loop actually works.",
     "learn_more": [
-      { "name": "TechCrunch: Meta's AI chief says world models are key to human-level AI, but it might be 10 years out", "url": "https://techcrunch.com/2024/10/16/metas-ai-chief-says-world-models-are-key-to-human-level-ai-but-it-might-be-10-years-out" },
-      { "name": "Axios: AI's next act: World models that move beyond language", "url": "https://www.axios.com/2025/11/17/ai-world-models-digital-twins" }
+      { "name": "TechTarget: What is reinforcement learning from human feedback (RLHF)?", "url": "https://www.techtarget.com/whatis/definition/reinforcement-learning-from-human-feedback-RLHF" },
+      { "name": "Wikipedia: Reinforcement learning from human feedback", "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback" }
     ]
   },
   "big_moves": [
     {
-      "headline": "Outset raises $80 million Series C at a reported $800 million valuation",
-      "who": "Scale Venture Partners (lead), with Dropbox Ventures, Figma Ventures and HubSpot Ventures joining -> Outset, a San Francisco AI customer-research startup whose platform runs automated user interviews and simulations; the round brings total funding to $131 million less than a year after its Series B (Dec 2)",
-      "why": "Three of Outset's new backers -- Dropbox, Figma and HubSpot -- are also its customers, a sign that AI research tools are becoming embedded infrastructure for product teams rather than a separate vendor category.",
-      "date": "2026-12-02",
+      "headline": "Brain Co. raises $150 million Series B at a $1 billion valuation",
+      "who": "Kleiner Perkins (lead), with Bezos Expeditions, Uncork Capital and individual backers including Brian Armstrong and Jack Altman -> Brain Co., a San Francisco startup building AI agents for regulated industries like insurance, banking and government; the round is roughly five times its 2025 Series A (Dec 8)",
+      "why": "Backing from operators like Coinbase's Brian Armstrong rather than only traditional VCs suggests AI-agent bets for regulated, high-friction industries are drawing money from outside the usual venture circles.",
+      "date": "2026-12-08",
       "sources": [
-        { "name": "Ventureburn", "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/" }
+        { "name": "Coverager", "url": "https://coverager.com/brain-co-raises-150-million-at-a-1-billion-valuation/" }
       ]
     },
     {
-      "headline": "Mint Security emerges from stealth with $35 million, including a $27 million Series A",
-      "who": "Accel and Dell Technologies Capital (Series A), building on an earlier Accel- and Picture Capital-led seed -> Mint Security, an Israeli startup founded by former Unit 8200 and Prime Minister's Office cyber officials, building tools to secure AI agents that can bypass normal access controls (Dec 1)",
-      "why": "As companies hand more real work to autonomous AI agents, a new venture-backed security category is forming specifically around containing what those agents can do once they go wrong.",
-      "date": "2026-12-01",
+      "headline": "Overland AI raises $360 million Series B to scale military ground robots",
+      "who": "Benchmark (lead), with an expanded venture-debt facility from TriplePoint Capital and Erebor Bank -> Overland AI, a Seattle defense-robotics startup whose autonomous ground vehicles are used by the Army, Marine Corps and special operations units; the round values it at $1.5 billion (Dec 8)",
+      "why": "The company is using fresh capital to build a dedicated factory rather than just fund R&D, a sign investors expect US military demand for autonomous ground vehicles to become a sustained production business, not a one-off pilot.",
+      "date": "2026-12-08",
       "sources": [
-        { "name": "Unite.AI", "url": "https://unite.ai/mint-security-announces-35m-in-funding-and-series-a-for-ai-agent-security" }
-      ]
-    },
-    {
-      "headline": "Arondite raises $30 million Series A to expand its military AI platform across Europe",
-      "who": "HV Capital (lead), with Schroders Capital and Paladin Capital Group joining existing backers Index Ventures, Concept Ventures and Creator Fund -> Arondite, a London defense-AI startup whose Cobalt platform helps militaries coordinate autonomous systems and sensors in real time; the round follows its first contract under Britain's new Sovereign AI R&D Procurement Programme (Dec 7)",
-      "why": "A small UK startup landing a sovereign defense contract and immediately raising to expand into allied markets shows how directly European governments are now trying to seed homegrown military AI suppliers rather than rely on US primes.",
-      "date": "2026-12-07",
-      "sources": [
-        { "name": "Tech.eu", "url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/" }
+        { "name": "Washington Technology", "url": "https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Israel's Knesset votes today on whether Eisenkot becomes PM without Netanyahu",
-      "summary": "The Knesset holds a confidence vote this afternoon on Gadi Eisenkot's coalition, Al Jazeera reported, after the ultra-Orthodox UTJ's defection gave him 54 seats plus abstentions from the Arab parties, a technical majority. Eisenkot plans a state commission on October 7 that Netanyahu's government had resisted; Netanyahu, now at 46 seats, has urged supporters to protest outside the Knesset.",
+      "title": "Gadi Eisenkot sworn in as Israel's PM, ending Netanyahu's 19-year hold on power",
+      "summary": "Gadi Eisenkot was sworn in as Israel's prime minister after narrowly winning a Knesset confidence vote 58-50, ending Benjamin Netanyahu's 19-year grip on power, Al Jazeera reported. Eisenkot, a former military chief, named Avigdor Lieberman defence minister and Yair Lapid foreign minister, pledged a committee on the October 7 attacks within a week, and said Israel's war fronts \"are still open.\"",
       "date": "2026-12-10",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm" }
       ]
     },
     {
-      "title": "Saudi Arabia and the Houthis trade their heaviest strikes yet after Riyadh tower attack",
-      "summary": "Yemen's government said it carried out 133 air strikes on Houthi targets in Sanaa, Hodeidah and elsewhere in 24 hours, Al Jazeera reported, while the Houthis claimed 68 strikes on nine Saudi-aligned governorates. The exchange follows Monday's Houthi missile strike on Riyadh's Kingdom Tower, part of an escalation that has broken a 2022 truce since fighting resumed in July.",
-      "date": "2026-12-10",
+      "title": "Iran bans ships that visited Israeli ports from Hormuz for 24 months",
+      "summary": "Iran's Gulf Strait Authority announced a 24-month ban, from January 2027, on ships that have called at an Israeli port using the Strait of Hormuz, Al Jazeera reported, extending an existing ban on Israel-linked vessels. Analysts said the move signals Iran's readiness for prolonged confrontation and raises costs for anyone trading with Israel, adding pressure on Washington to resume talks.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know" }
       ]
     },
     {
-      "title": "Drone attack on Colombian president's helicopter kills one woman near Ecuador border",
-      "summary": "President Abelardo De La Espriella said a drone attack on his helicopter near Pasto, in Nariño department, missed him but killed one woman and critically injured another person, Al Jazeera reported. He called it a \"terrorist\" attack and blamed FARC rebels, amid a broader surge in drone-bomb attacks by armed groups that a Colombian think tank says has nearly doubled this year.",
-      "date": "2026-12-09",
+      "title": "US House again votes to end war on Iran, with support of four Republicans",
+      "summary": "The US House passed a resolution, 213-208, to end US military involvement in the war on Iran unless Congress authorizes further force, Al Jazeera and Reuters reported, with Republican Thomas Massie and Democrat Ro Khanna leading the measure and four Republicans crossing party lines. Like earlier versions, it sets no withdrawal deadline and does not cut funding for the war.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans" }
       ]
     },
     {
-      "title": "North Korea fires ballistic missiles for a second straight day after Kim's China trip",
-      "summary": "North Korea fired more short-range ballistic missiles toward the East Sea on Thursday, South Korea's military said, according to Al Jazeera, a day after a similar launch. The tests follow Kim Jong Un's first full state visit to China and come ahead of a planned Trump-Xi meeting at the Miami G20, which analysts say may be the real target of the signal. Seoul's presidential office held an emergency security meeting.",
-      "date": "2026-12-10",
+      "title": "Russian strikes kill six, hit Ukraine infrastructure as Putin signals no ceasefire",
+      "summary": "Russian drone and missile strikes killed six people near Kyiv, in Dnipro and in Sumy overnight and hit a bridge and power plant, Ukrainian officials said, according to Al Jazeera and Reuters. The barrage came hours after Vladimir Putin, at his annual press conference, said Russia's hold on Donetsk is \"inevitable,\" signaling no interest in US-brokered ceasefire talks underway.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine" }
       ]
     },
     {
-      "title": "Pakistan and Afghanistan trade strikes after attack on Reko Diq mining project",
-      "summary": "Pakistan and Afghanistan exchanged fresh cross-border strikes, The New York Times reported, days after separatist gunmen stormed the Reko Diq copper-gold mine in Balochistan on December 5, killing at least eight people including foreign workers and prompting operator Barrick to pause the project. Bilateral trade has already collapsed amid the wider conflict that began in February.",
-      "date": "2026-12-09",
+      "title": "Colombia's president orders strike killing 20 FARC rebels after drone attack on him",
+      "summary": "Colombian President Abelardo De La Espriella said he personally authorized a drone strike that killed 20 FARC rebels in Antioquia, Al Jazeera, AFP and AP reported, hours after announcing arrests over a separate drone attack that targeted his own helicopter this week. The president has overseen a sweeping crackdown on rebel groups and drug gangs since taking office in August.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: Yemen's War and the Saudi-Houthi Front",
+    "title": "Concept in Review: Israel and Iran's Long Shadow War",
     "paragraphs": [
-      "Yemen's civil war traces to September 2014, when the Iran-aligned Houthi movement swept into the capital, Sanaa, dissolved parliament and put President Abd-Rabbu Mansour Hadi under house arrest. Hadi fled to Saudi Arabia, and in March 2015 a Saudi-led coalition of mostly Gulf and Arab states launched Operation Decisive Storm, a bombing campaign and blockade meant to roll back Houthi gains and restore Hadi's government. The campaign killed thousands of civilians and devastated Yemen's infrastructure but never dislodged the Houthis from the capital; the war instead settled into a grinding stalemate that, combined with the world's worst cholera outbreak in decades, has killed more than 370,000 people by UN estimates.",
-      "A fragile UN-brokered truce in April 2022 mostly held for four years, with sporadic bilateral talks between Riyadh and the Houthis edging toward a roadmap that was never formally signed. That calm broke in July 2026, when fighting reignited after Iran flew a Houthi delegation to Sanaa; the Houthis framed the resumption as ending a period of unjust Saudi-backed pressure, while the Saudi-led coalition resumed strikes on Houthi military and economic targets.",
-      "Since late November the Houthis have shifted from attacking Red Sea shipping to striking Riyadh itself, culminating in Monday's missile strike on the capital's Kingdom Tower -- the first direct hit inside the Saudi capital in years. Saudi Arabia has answered with its heaviest bombing of Sanaa and other Houthi-held cities since the war's early phase, each side now citing the other's strikes as justification for further escalation. Nearly a decade after Decisive Storm began, the conflict that was supposed to be resolved in weeks is once again testing whether either side can impose a military outcome, or whether Yemen is locked into another open-ended round of a war that has already run for more than a decade."
+      "Iran's 1979 revolution turned a former ally into a sworn enemy that armed and funded proxies -- Hezbollah in Lebanon, later Hamas and Houthi forces -- against Israel, while Israel came to treat Iran's nuclear program as an existential threat to be stopped by any means short of open war. That campaign became the defining feature of their rivalry for decades: the Stuxnet computer worm, widely attributed to Israel and the US, destroyed centrifuges at Iran's Natanz enrichment site around 2010, and five Iranian nuclear scientists were assassinated between 2010 and 2020, including Mohsen Fakhrizadeh, the program's chief architect, killed in an attack Iran blamed on Israel.",
+      "Hamas's October 7, 2023 attack on Israel and the Gaza war that followed pulled Iran's proxy network directly into the fight, and Israel escalated accordingly, striking Iranian-linked targets in Lebanon, Syria and Iraq and assassinating figures tied to Tehran. By 2025 the shadow war had become open war: Israeli and, eventually, US strikes hit Iranian territory directly, Iran closed and reopened the Strait of Hormuz repeatedly, and fighting has continued into 2026 even as both sides periodically signal openness to talks that never quite land.",
+      "That unresolved conflict is what Gadi Eisenkot inherits as he replaces Netanyahu as prime minister this week. He has said he sees no imminent need to restart US-Israeli strikes on Iran and wants tighter coordination with Washington, but also vowed to stop Iran from gaining nuclear weapons -- and Trump has suggested Eisenkot could prove even tougher than his predecessor. Iran, for its part, just announced a 24-month ban on ships that have called at Israeli ports using the Strait of Hormuz, a sign it expects this confrontation to run for years, regardless of who leads in Jerusalem."
     ],
     "learn_more": [
-      { "name": "Al Jazeera: A simple guide to the Yemen conflict", "url": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict" },
-      { "name": "Arab Center DC: A Timeline of the Yemen Crisis, from the 1990s to the Present", "url": "https://arabcenterdc.org/policy_analyses/a-timeline-of-the-yemen-crisis-from-the-1990s-to-the-present/" }
+      { "name": "Al Jazeera: Netanyahu out, Eisenkot in: What changes for Iran?", "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran" },
+      { "name": "RNZ: Timeline: Iran and Israel's open warfare after decades of shadow war", "url": "https://www.rnz.co.nz/news/top/564077/timeline-iran-and-israel-s-open-warfare-after-decades-of-shadow-war" }
     ]
   },
   "world": [
     {
-      "title": "Global temperatures exceed 2°C above pre-industrial levels for the first time on record",
-      "summary": "The EU's Copernicus Climate Change Service said November 2026 was the first month to average more than 2°C above pre-industrial levels, with temperatures staying above that threshold for a record 12 straight days. Copernicus puts the odds above 70% that 2026 will beat 2024 as the hottest year on record; a record El Niño is worsening the heat, and this year's UN climate talks ended without a political agreement.",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "summary": "NIH Director Jay Bhattacharya said a federal study into \"Havana syndrome\" was manipulated by parts of the US intelligence community to downplay the mysterious illness affecting diplomats, Ars Technica reported, citing a Politico interview. Bhattacharya called the manipulation one of the darkest moments in the study's history and said a new investigation will be conducted outside the NIH.",
       "date": "2026-12-10",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record" }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/" }
       ]
     },
     {
-      "title": "WHO asks UN Security Council for a six-month truce to contain DR Congo's Ebola outbreak",
-      "summary": "WHO Director-General Tedros Adhanom Ghebreyesus asked the Security Council to demand a six-month humanitarian truce in eastern DRC, modeled on a COVID-era pause, Al Jazeera reported. The outbreak has infected more than 12,700 people and killed over 6,300, making it the fastest-growing Ebola outbreak on record in the DRC; WHO has verified 119 attacks on health workers and facilities since fighting resumed.",
-      "date": "2026-12-10",
+      "title": "US lawmakers race to avoid a third government shutdown this year",
+      "summary": "US lawmakers raced to avoid a third government shutdown this year as a Friday funding deadline arrived, Al Jazeera reported, with the House and Senate split over the war on Iran, farm policy, defense spending and other issues. Democrats take control of Congress next month after November's elections, leaving Republicans a narrow window to pass funding before power changes hands.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know" }
       ]
     },
     {
-      "title": "Drone strikes in the Black Sea imperil civilian shipping and test NATO's limits",
-      "summary": "The New York Times reported on an expanding campaign of drone strikes against merchant ships in the Black Sea and Sea of Azov, which a Polish think tank counts as hitting 420 to 460 vessels since July. Romania and Bulgaria have faced strikes near their shores, and NATO has pledged maritime patrol aircraft and drones to its eastern flank, though allies remain divided on how far the alliance's protection should extend.",
-      "date": "2026-12-10",
+      "title": "Puigdemont returns to Catalonia after nearly a decade of exile",
+      "summary": "Catalan separatist leader Carles Puigdemont is set to return to Spain on Saturday after nearly a decade of self-imposed exile in Belgium, Al Jazeera reported, and will be received with full honors at Catalonia's regional parliament. Reactions split sharply: supporters call him a hero who sacrificed his family for independence, while critics say he evaded justice rather than answering fraud charges.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont" }
       ]
     },
     {
-      "title": "Putin holds marathon annual press conference as the war weighs on ordinary Russians",
-      "summary": "Vladimir Putin held his traditional year-end, call-in press conference on Thursday, The New York Times reported, with the economic and human toll of the nearly four-year war against Ukraine shaping questions from citizens and journalists alike. Putin has used the annual format in past years to project confidence in Russia's war aims while showing little readiness to compromise.",
-      "date": "2026-12-10",
+      "title": "Thai PM Anutin survives no-confidence vote after bruising four-day debate",
+      "summary": "Thai Prime Minister Anutin Charnvirakul survived a no-confidence vote after four days of debate over corruption, nepotism and abuse-of-power allegations, Al Jazeera reported, winning 346 of 499 votes. The construction tycoon took office in March after his nationalist party won a majority following deadly border clashes with Cambodia; all 17 ministers targeted in the motion also survived.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote" }
       ]
     },
     {
-      "title": "China secretly tried detained US seismologist ahead of Trump-Xi meeting, wife says",
-      "summary": "The wife of Youlin Chen, a US seismologist held in China since 2024 and charged with espionage over his research on North Korean nuclear tests, says he was secretly tried, The New York Times reported. Chen is the only American in China currently designated \"wrongfully detained\" by the State Department; Beijing denies any wrongdoing and says its courts handle cases according to law.",
-      "date": "2026-12-10",
+      "title": "Asia-Pacific markets plunge on AI-valuation and interest-rate fears",
+      "summary": "Asia-Pacific markets tumbled Friday on fears over AI-boom valuations and further Federal Reserve rate hikes, Al Jazeera reported, with Taiwan's Taiex down 5.3%, South Korea's Kospi down 5.4% and chipmakers SK Hynix and Samsung among the biggest losers. The selloff followed steep Wall Street losses after the Fed raised rates to 4-4.25% and signaled at least two more hikes next year.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors" }
       ]
     },
     {
-      "title": "Powerful storm kills at least 12 in Paraguay's capital, knocks out power",
-      "summary": "A storm tore through Asunción and central Paraguay, Al Jazeera reported, killing at least 12 people, toppling hundreds of trees and leaving most of the capital without electricity. President Pedro Alliana ordered all government agencies to respond immediately and canceled a planned trip to the Vatican.",
-      "date": "2026-12-10",
+      "title": "Battle against armed gangs leaves a Haitian neighbourhood under siege",
+      "summary": "Fighting between Haitian security forces, reinforced by Salvadoran troops, and armed gangs has besieged the Port-au-Prince suburb of Carrefour since a December 2 offensive, Al Jazeera reported, with residents unable to flee and the UN calling the humanitarian response \"largely insufficient.\" Gangs have burned vehicles and blocked escape routes as officials distribute nutrition kits to displaced families nearby.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege" }
       ]
     }
   ],
   "india": [
     {
-      "title": "Modi begins four-nation tour as India and Canada near a trade pact",
-      "summary": "Prime Minister Modi began an eight-day tour of the Czech Republic, Canada, the US and Belgium, Al Jazeera and The Indian Express reported, with India and Canada expected to conclude their Comprehensive Economic Partnership Agreement talks during his first standalone Canada visit since 2015. The tour also includes the G20 summit in Miami and a planned India-EU trade deal signing in Brussels on December 16.",
-      "date": "2026-12-10",
+      "title": "Modi heads to Canada for first visit in a decade as ties thaw post-Nijjar",
+      "summary": "Prime Minister Modi heads to Ottawa for his first visit in over a decade, Al Jazeera reported, as India and Canada take their biggest step yet to repair ties ruptured by Justin Trudeau's 2024 accusation that New Delhi orchestrated the killing of Sikh separatist Hardeep Singh Nijjar. Officials in both capitals are framing shared pressure from Trump's tariffs as an unlikely catalyst for reconciliation.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions" }
       ]
     },
     {
-      "title": "Ganga water treaty set to lapse Friday with no renewal in place",
-      "summary": "The 30-year India-Bangladesh Ganga water treaty expires at midnight Friday with no automatic renewal clause and no new agreement reached, The Indian Express reported. India's water minister told his Bangladeshi counterpart that any new arrangement must account for India's own irrigation, power and port needs, which he said are \"no less legitimate\" than Bangladesh's.",
-      "date": "2026-12-10",
+      "title": "Maharashtra hospitals mark up medical supplies by up to 2,841%",
+      "summary": "Maharashtra's government admitted medical supplies are marked up 153% to 2,841% over procurement costs in hospitals, The Indian Express reported, citing a state price-monitoring survey; an IV set bought for Rs 11 is resold for Rs 325. Legislators raised the issue in the Legislative Council, and the state's food and drugs minister said it has asked the Centre to cap device margins.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-bangladesh-ganga-water-treaty-expiry-2026-10999082/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/medical-supplies-sold-up-to-2841-percent-markup-maharashtra-hospitals-narhari-zirwal-11000771/" }
       ]
     },
     {
-      "title": "Kerala's Assembly unanimously rejects Centre's delimitation bill",
-      "summary": "Kerala's Assembly rejected the Constitution (132nd Amendment) Bill linking delimitation to women's reservation in the Lok Sabha and state assemblies, The Indian Express reported, with the ruling Congress-led UDF and opposition Left-led LDF voting together against it. The bill needs ratification from at least half of India's states to take effect.",
-      "date": "2026-12-10",
+      "title": "Most Balaghat children who died of illness never reached a hospital",
+      "summary": "An Indian Express review of Madhya Pradesh health department data found 30 of 37 children who died of illness in tribal Balaghat district over six months died at home, never reaching a hospital; two died en route and five in hospitals. Malaria, pneumonia and measles were the leading causes, in the first official accounting the department has given of the deaths.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/balaghat-children-deaths-hospital-outbreak-madhya-pradesh-11001295/" }
       ]
     },
     {
-      "title": "Deputy NSA Pavan Kapoor named India's next Foreign Secretary",
-      "summary": "The government named Deputy National Security Adviser Pavan Kapoor as the next Foreign Secretary, The Indian Express reported, cutting short Vikram Misri's term despite an earlier extension. Kapoor, a 1990-batch IFS officer who was due to retire this month, has been granted service until December 2028 and takes charge December 30; Misri may be posted as ambassador to the US.",
-      "date": "2026-12-10",
+      "title": "Prashant Kishor sets condition for any Congress tie-up in Bihar",
+      "summary": "Jan Suraaj chief Prashant Kishor said joining a Congress alliance in Bihar would require the party to first disown its understanding with the BJP over delimitation and women's-reservation legislation, The Indian Express reported. Kishor accused the RJD leadership, not individual lawmakers, of striking the deal, and said Congress would commit a \"historic blunder\" by continuing to ally with the RJD regardless.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/deputy-nsa-pavan-kapoor-next-foreign-secretary-10998906/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/prashant-kishor-congress-rjd-alliance-bihar-delimitation-11001373/" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "body": "NASA's Mars Odyssey orbiter, launched in 2001, has exhausted its propellant and ended its record-setting mission, Ars Technica reported. It was the longest-serving spacecraft ever to operate at another planet, having mapped Mars's surface and relayed data from rovers for a quarter century.",
-      "date": "2026-12-09",
+      "headline": "India ratifies UN High Seas Treaty ahead of first COP meeting",
+      "body": "India ratified the UN High Seas Treaty, effective December 4, nearly a year after the ocean-governance agreement took force, The Indian Express reported. The treaty regulates activities beyond the 200-nautical-mile exclusive economic zone to curb pollution and protect marine biodiversity; India's ratification comes a month before the first COP meeting of treaty members in New York.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-ratifies-un-high-seas-treaty-month-before-first-new-york-cop1-meet-11000498/" }
       ]
     },
     {
-      "headline": "Researcher finds Backblaze was sending customers' file names to LinkedIn",
-      "body": "Security researcher Simon Fondrie-Teitler found that cloud storage provider Backblaze's website sent users' file names to LinkedIn's ad-tracking system whenever a customer clicked a file, Ars Technica reported, with the tracker still firing even after users rejected optional cookies. Backblaze said it was investigating; the company had a similar Facebook tracking-pixel incident in 2021.",
-      "date": "2026-12-09",
+      "headline": "Chamberlain reverses policy that let it train AI on garage-camera footage",
+      "body": "Garage-door maker Chamberlain reversed a policy change that quietly granted itself a permanent license to train AI on customers' garage-camera footage, The Verge reported, after backlash when the shift was first revealed last week. The company will now ask for opt-in consent before using video of users' homes for AI training, reverting a December 10 terms-of-service change made without notice.",
+      "date": "2026-12-10",
       "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/" }
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Today's top AI story is Anthropic and OpenAI racing to patch encryption weaknesses their own models discovered, on their own timeline and their own terms -- Amodei delayed a model launch by six weeks, but no outside body forced that choice. Today's reading pick argues that voluntary moves like this aren't enough: real accountability requires structural changes like breaking up control of the AI stack, treating AI as a regulated utility, and giving workers and voters enforceable power over how it's deployed. Do you think an AI company's internal safety response can be trusted when the stakes are this high, or does it always take external pressure -- regulation, litigation, or public scrutiny -- to get a result you'd actually rely on? Is there a point where you'd trust self-policing, or never?",
+    "connection_question": "Anthropic just raised its own risk ratings for an unreleased model, delaying training by six weeks and reassigning over 100 staff to alignment work -- entirely on its own initiative. Today's AI reading argues Anthropic has spent years perfecting exactly this kind of narrative: the lab anxious about its own power, warning the world before anyone makes it. Do you read this week's move as genuine caution, as savvy narrative-building, or as something where that distinction barely matters because the practical outcome -- slower deployment, more safety staff -- looks the same either way? And if a company's safety culture can't really be told apart from its PR strategy from the outside, what would actually change your mind?",
     "connection_basis": [
-      { "title": "How Anthropic's AI Discovery Ignited a Race to Protect the Internet", "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" },
-      { "title": "A Three-Point Plan for AI Regulation", "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan" }
+      { "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" },
+      { "title": "Will the Real Anthropic Please Stand Up", "url": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/" }
     ],
-    "tags": ["ai-safety", "self-regulation", "encryption", "accountability"]
+    "tags": ["ai-safety", "anthropic", "self-regulation", "corporate-narrative"]
   }
 }
