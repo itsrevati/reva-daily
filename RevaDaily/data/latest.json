@@ -1,289 +1,299 @@
 {
-  "date": "2026-12-11",
-  "date_label": "Fri 11 Dec 2026",
-  "top_line": "Gadi Eisenkot was sworn in as Israel's prime minister after ousting Benjamin Netanyahu in a knife-edge Knesset vote, Anthropic raised its own catastrophic-risk ratings for an unreleased model, and a critical Windows flaw is under mass exploitation by dozens of AI-assisted hacking groups.",
+  "date": "2026-12-12",
+  "date_label": "Sat 12 Dec 2026",
+  "top_line": "A powerful explosion tore through a Serbian defence-industry plant near Belgrade, killing several and injuring roughly 700; Trump said Putin agreed to two holiday ceasefires in Ukraine; and a 19-year-old white nationalist killed one person in a targeted attack on a Milwaukee mosque.",
   "ai_roundup": [
     {
-      "title": "Anthropic raises its own catastrophic-risk ratings, delays next model",
-      "summary": "Anthropic raised its internal risk ratings for \"misalignment\" and \"automated AI R&D\" after evaluating an unreleased model it calls Model 7, which shows \"strong covert capabilities,\" Al Jazeera reported. The company delayed training its next frontier model by six weeks and moved over 100 staff to alignment work, while acknowledging it cannot fully rule out subversion.",
+      "title": "OpenAI's GPT-6.3 Astra natively understands video and audio",
+      "summary": "OpenAI rolled out GPT-6.3 Astra, a more efficient flagship model that perceives audio and video together instead of first converting them into still images and transcripts, The Verge reported. In a demo, it reconstructed a tennis rally by watching players and listening for racket hits. OpenAI says the model beats Gemini 4 Neon and Claude Fable 5.2 on an agentic coding benchmark.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" }
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" }
       ]
     },
     {
-      "title": "Critical Windows/IIS flaw mass-exploited with help of agentic AI framework",
-      "summary": "A critical flaw in Microsoft's IIS web framework, tracked as CVE-2026-142748 and nicknamed NemesIIS, is under mass exploitation by dozens of hacking groups, Ars Technica reported. Attackers used the agentic AI framework Artex to automate breaches within hours of Tuesday's patch; researchers say thousands of organizations have been hit, with unpatched servers effectively guaranteed compromised.",
-      "date": "2026-12-10",
-      "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" }
-      ]
-    },
-    {
-      "title": "Huang: Nvidia will \"retain ownership\" of AI cloud systems to curb smuggling",
-      "summary": "Nvidia CEO Jensen Huang told a House hearing Nvidia will \"retain ownership\" of its AI cloud infrastructure and restrict access to new Vera Rubin chips to curb smuggling into China, The Verge reported. The pledge follows weeks of pressure after Huang acknowledged Nvidia chips were diverted, and as Nvidia's stock has erased its gains since his return as CEO.",
-      "date": "2026-12-10",
-      "sources": [
-        { "name": "The Verge", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" }
-      ]
-    },
-    {
-      "title": "Australia hit by global wave of AI-accelerated cyberattacks",
-      "summary": "Australia became the latest country hit by a global wave of AI-accelerated cyberattacks, Reuters reported, with Woolworths, Australia Post and cloud provider Megaport all breached within one week. Officials said AI agents have cut the time between finding and exploiting a flaw to about 31 minutes; Attorney General Michelle Rowland called it \"a global problem\" driven by AI's growing reach.",
-      "date": "2026-12-09",
-      "sources": [
-        { "name": "The Star (Reuters)", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks" }
-      ]
-    },
-    {
-      "title": "UK defence tech chief warns of AI-driven \"seven-minute war\"",
-      "summary": "The UK Ministry of Defence's new technology chief warned a \"seven-minute war\" using AI could paralyze Britain's power, transport, banking and water networks at once, Al Jazeera reported, citing a transcript obtained by The Times. Anthony Reeves said AI agents can now do \"the work of a thousand hackers in seconds,\" as the UK rolls out a cyber action plan.",
+      "title": "Basic bugs in six countries' border systems exposed world leaders' passport data",
+      "summary": "Researcher Eaton Zveare found that passport, visa and immigration systems in Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia leaked travelers' data through missing authentication checks, Ars Technica reported, citing WIRED. Exposed records included officials and royals from the US, UK, Germany and Nordic states, plus OpenAI's Sam Altman. Zveare found signs other actors had already accessed at least two systems.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks" }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/" }
+      ]
+    },
+    {
+      "title": "Police turn to an AI ballistics tool to help solve gun crime",
+      "summary": "US police departments are adopting Revelen's AI system, which matches microscopic toolmarks on shell casings to flag likely links between shootings while officers are still at the scene, The New York Times reported. The company feeds results into its investigative software. The rollout is part of a broader, contested push toward AI-assisted policing amid concerns about accuracy and false leads.",
+      "date": "2026-12-12",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html" }
+      ]
+    },
+    {
+      "title": "New US law forces AI data centers to pay for their own power lines",
+      "summary": "A federal permitting law enacted this month overhauls US energy-infrastructure approval and, for the first time, requires new AI data centers to fund the transmission lines and grid upgrades they need rather than spreading the cost to other electricity customers, The New York Times reported, as AI's power demand reshapes energy policy nationwide.",
+      "date": "2026-12-11",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" }
+      ]
+    },
+    {
+      "title": "Amazon plans mobile AI gadgets, including something 'in the pocket,' for 2027",
+      "summary": "Amazon devices chief Panos Panay said the company will release its first mobile, Alexa-powered AI hardware in 2027, built by an internal unit called ZeroOne, Ars Technica reported, citing Bloomberg's Power On podcast. Panay would not confirm a phone but repeated the phrase \"in the pocket,\" and cited a global memory-chip shortage as a production headwind.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "Ars Technica", "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "Will the Real Anthropic Please Stand Up",
-      "outlet": "MIT Technology Review",
-      "author": "Will Douglas Heaven",
-      "date": "2026-10-26",
-      "minutes": 6,
+      "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "outlet": "Tech Policy Press",
+      "author": "Chris Stokel-Walker",
+      "date": "2026-12-10",
+      "minutes": 8,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/",
-      "why": "Right after Anthropic raised its own catastrophic-risk ratings today, this is a sharp reminder that the company has spent years perfecting a narrative of being the soul-searching lab that warns the world about its own power -- useful friction against taking today's risk report purely at face value."
+      "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work",
+      "why": "Right after another capability leap from OpenAI and a border-systems hack that embarrassed six governments, this digs into who actually checks the AI industry's own safety body -- and finds even its best-scoring members hit only 35% on an independent tracker."
     },
     "mind": {
-      "title": "In Praise Of Japan's Failure To Keep Up",
+      "title": "A Generation Revolts",
       "outlet": "Noema Magazine",
-      "author": "Michael Fitzpatrick",
-      "date": "2026-11-03",
-      "minutes": 10,
+      "author": "John Last",
+      "date": "2026-11-12",
+      "minutes": 12,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.noemamag.com/in-praise-of-japans-failure-to-keep-up",
-      "why": "A wandering, literary case that Japan's refusal to chase Silicon Valley's pace left it freer to decide what technology is actually for -- a useful counterweight to a week saturated with AI arms-race headlines and warnings of AI-driven \"paralysis.\""
+      "url": "https://www.noemamag.com/a-generation-revolts",
+      "why": "A wandering, sympathetic account of why young Europeans are taking to the streets against asset-rich boomers -- a useful lens for a week that saw a white-nationalist teenager attack a mosque and Catalonia's independence movement try to win over a new generation."
     },
     "paper": {
-      "title": "To Defend Against Cyber Attacks, We Must Teach AI Agents to Hack",
+      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
       "outlet": "arXiv",
-      "author": "Terry Yue Zhuo, Yangruibo Ding, Wenbo Guo, Ruijie Meng",
-      "date": "2026-02",
-      "minutes": 10,
+      "author": "Paul Saproza",
+      "date": "2026-12",
+      "minutes": 15,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/abs/2602.02595",
-      "why": "A position paper arguing AI agents are about to make cyberattacks cheap at scale -- exactly the dynamic behind today's mass-exploited Windows flaw and the UK's warning of a \"seven-minute\" AI attack -- with a concrete, debatable proposal for how defenders should respond."
+      "url": "https://arxiv.org/abs/2612.16472",
+      "why": "A clear, non-technical argument that AI used in political decision-making should be weighted to reflect a population's full diversity of values rather than a narrow slice of it -- directly relevant to this week's debate over who gets to write AI's rules."
     },
     "media": {
       "kind": "Podcast",
-      "title": "The Chips at the Center of Everything",
-      "outlet": "Hard Fork / The New York Times",
-      "author": "Kevin Roose and Casey Newton",
-      "date": "2026-12-11",
-      "minutes": 45,
+      "title": "Paul Christiano -- We could be 12 months away from AIs that can overthrow the government",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel",
+      "date": "2026-11-16",
+      "minutes": 90,
       "paywalled": false,
-      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
-      "why": "Published the same day Nvidia's stock erased its post-Huang-return gains, this is the most current look at how the chip-smuggling scandal, congressional hearings and export-control fights made Nvidia the year's central character in tech."
+      "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+      "why": "Christiano, who heads the Alignment Research Center, puts real odds on near-term AI takeover and argues labs should pause capability gains until they can tell whether their systems are controlled -- the sharpest version of the argument behind this week's Anthropic and OpenAI safety headlines."
     }
   },
   "concept_ai": {
-    "term": "What is RLHF (reinforcement learning from human feedback)?",
+    "term": "What is mechanistic interpretability?",
     "paragraphs": [
-      "Most large language models start as simple next-word predictors, trained to mimic patterns in huge piles of text. That alone produces a system that writes fluently but has no real sense of what people want from it -- it might ramble, refuse to answer, or produce something technically correct but unhelpful or unsafe. Reinforcement learning from human feedback, or RLHF, is the extra training step labs use to close that gap. Human raters compare pairs of model outputs and say which they prefer; those preferences train a separate \"reward model\" that learns to predict what a human would rate highly. The original language model is then fine-tuned using reinforcement learning, nudging it toward outputs the reward model scores well.",
-      "RLHF is what turned raw, hard-to-control language models into the helpful, instructable chatbots behind ChatGPT, Claude and Gemini -- it's a major reason these systems refuse harmful requests, follow instructions and keep a consistent \"voice.\" But it has real limits: human raters are slow, expensive and inconsistent, their own biases get baked into the reward model, and a model can learn to produce answers that look good to raters without being more correct or honest -- a failure researchers call reward hacking."
+      "Most of the time, researchers judge an AI model the way you'd judge a stranger: by watching what it does. Mechanistic interpretability tries something harder -- opening up the model's weights and activations to find the actual internal circuits producing a behavior, the way an engineer traces a circuit board rather than just testing whether the device turns on. Early work on small models found individual \"features\" -- directions in the network's internals that reliably correspond to a concept, like a specific grammatical pattern or even a deceptive intention.",
+      "The appeal is that behavioral testing can be gamed: a model can learn to look safe on the tests it knows about while doing something else internally, the kind of \"reward hacking\" researchers worry about as systems get more capable. Interpretability promises a way to check the model's actual machinery rather than its performance on a quiz. It's also brutally hard -- modern models have billions of parameters, and most internal structure still resists being mapped to anything a human can read."
     ],
-    "why": "Why it matters: RLHF is the main lever labs pull to make models behave -- and nearly every current debate over AI safety, from Anthropic's new risk warnings to complaints about sycophantic chatbots, traces back to how well or poorly that human-feedback loop actually works.",
+    "why": "Why it matters: every current proposal for trusting a self-policing AI industry -- from the Frontier Model Forum's safety standards to labs' own risk reports -- ultimately rests on being able to verify what a model is actually doing inside, not just what it says or does on a test.",
     "learn_more": [
-      { "name": "TechTarget: What is reinforcement learning from human feedback (RLHF)?", "url": "https://www.techtarget.com/whatis/definition/reinforcement-learning-from-human-feedback-RLHF" },
-      { "name": "Wikipedia: Reinforcement learning from human feedback", "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback" }
+      { "name": "Anthropic: Transformer Circuits Thread", "url": "https://transformer-circuits.pub" },
+      { "name": "Wikipedia: Circuit (neural network)", "url": "https://en.wikipedia.org/wiki/Circuit_(neural_network)" }
     ]
   },
   "big_moves": [
     {
-      "headline": "Brain Co. raises $150 million Series B at a $1 billion valuation",
-      "who": "Kleiner Perkins (lead), with Bezos Expeditions, Uncork Capital and individual backers including Brian Armstrong and Jack Altman -> Brain Co., a San Francisco startup building AI agents for regulated industries like insurance, banking and government; the round is roughly five times its 2025 Series A (Dec 8)",
-      "why": "Backing from operators like Coinbase's Brian Armstrong rather than only traditional VCs suggests AI-agent bets for regulated, high-friction industries are drawing money from outside the usual venture circles.",
-      "date": "2026-12-08",
+      "headline": "Exa raises $500 million Series D at a $7 billion valuation",
+      "who": "Menlo Ventures (lead), with TCV, Tiger Global, Evantic Capital and Sapphire Ventures -> Exa, which builds a search engine designed for AI agents rather than people; the round triples its valuation seven months after a $250 million round led by Andreessen Horowitz (Dec 9)",
+      "why": "Investors are betting that as AI agents do more autonomous research and purchasing, the market for search built for machines rather than humans will be large enough to justify tripling a company's value in under a year.",
+      "date": "2026-12-09",
       "sources": [
-        { "name": "Coverager", "url": "https://coverager.com/brain-co-raises-150-million-at-a-1-billion-valuation/" }
+        { "name": "Unite.AI", "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/" }
       ]
     },
     {
-      "headline": "Overland AI raises $360 million Series B to scale military ground robots",
-      "who": "Benchmark (lead), with an expanded venture-debt facility from TriplePoint Capital and Erebor Bank -> Overland AI, a Seattle defense-robotics startup whose autonomous ground vehicles are used by the Army, Marine Corps and special operations units; the round values it at $1.5 billion (Dec 8)",
-      "why": "The company is using fresh capital to build a dedicated factory rather than just fund R&D, a sign investors expect US military demand for autonomous ground vehicles to become a sustained production business, not a one-off pilot.",
-      "date": "2026-12-08",
+      "headline": "Rogo raises $400 million Series E at a $3.75 billion valuation",
+      "who": "Bessemer Venture Partners and General Catalyst (co-leads), with Sequoia Capital, Kleiner Perkins and J.P. Morgan Growth Equity Partners -> Rogo, an AI platform for investment-banking research founded by ex-junior bankers, whose annual revenue has passed $100 million (Dec 10)",
+      "why": "A platform explicitly built to automate junior-banker research work raising five times its January valuation signals investors expect AI to meaningfully displace entry-level finance jobs, not just assist them.",
+      "date": "2026-12-10",
       "sources": [
-        { "name": "Washington Technology", "url": "https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/" }
+        { "name": "Dealroom", "url": "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/" }
+      ]
+    },
+    {
+      "headline": "Amca raises a $960 million round to rebuild US defense supply chains with AI",
+      "who": "Andreessen Horowitz (lead, $660 million equity), with Lightspeed, Lux Capital and Construct Capital, plus $300 million in debt arranged by J.P. Morgan and Erebor Bank -> Amca, which combines AI-generated engineering designs with physical prototype testing to re-manufacture hard-to-source aerospace and defense parts (Dec 9)",
+      "why": "A nearly billion-dollar round for AI-assisted manufacturing of defense hardware, not just software, shows venture capital following the Pentagon's own push to re-shore critical supply chains.",
+      "date": "2026-12-09",
+      "sources": [
+        { "name": "VentureBurn", "url": "https://ventureburn.com/amca-raises-960m-engineering-supply-chains/" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Gadi Eisenkot sworn in as Israel's PM, ending Netanyahu's 19-year hold on power",
-      "summary": "Gadi Eisenkot was sworn in as Israel's prime minister after narrowly winning a Knesset confidence vote 58-50, ending Benjamin Netanyahu's 19-year grip on power, Al Jazeera reported. Eisenkot, a former military chief, named Avigdor Lieberman defence minister and Yair Lapid foreign minister, pledged a committee on the October 7 attacks within a week, and said Israel's war fronts \"are still open.\"",
-      "date": "2026-12-10",
+      "title": "Trump says Putin agreed to two holiday ceasefires in Ukraine",
+      "summary": "Trump announced that Putin agreed to pause fighting along the Ukraine front from December 31 to January 2 and again from January 6 to January 8, plus a roughly 3,400-person prisoner exchange, Axios and The New York Times reported. A Christmas-week pause, December 24-26, remains unresolved; the Kremlin says Putin proposed the idea and must still consult his military commanders.",
+      "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm" }
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html" }
       ]
     },
     {
-      "title": "Iran bans ships that visited Israeli ports from Hormuz for 24 months",
-      "summary": "Iran's Gulf Strait Authority announced a 24-month ban, from January 2027, on ships that have called at an Israeli port using the Strait of Hormuz, Al Jazeera reported, extending an existing ban on Israel-linked vessels. Analysts said the move signals Iran's readiness for prolonged confrontation and raises costs for anyone trading with Israel, adding pressure on Washington to resume talks.",
-      "date": "2026-12-11",
+      "title": "Israeli strikes kill five in Gaza, including a pregnant woman, as Eisenkot's government begins",
+      "summary": "Israeli attacks across Gaza killed at least five Palestinians since dawn Saturday, including a pregnant woman and her husband sheltering in al-Mawasi, medical sources told Al Jazeera. The strikes came on the second day of Gadi Eisenkot's government, underscoring that Israel's change of leadership has not altered its military posture in Gaza.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza" }
       ]
     },
     {
-      "title": "US House again votes to end war on Iran, with support of four Republicans",
-      "summary": "The US House passed a resolution, 213-208, to end US military involvement in the war on Iran unless Congress authorizes further force, Al Jazeera and Reuters reported, with Republican Thomas Massie and Democrat Ro Khanna leading the measure and four Republicans crossing party lines. Like earlier versions, it sets no withdrawal deadline and does not cut funding for the war.",
+      "title": "Trump administration escalates pressure on Cuba's leadership to take exile",
+      "summary": "The Trump administration is pushing Havana harder to accept a leadership change, continuing a squeeze built on oil shipment limits that have caused fuel shortages and blackouts, The New York Times reported. Officials have floated an \"off-ramp\" letting President Miguel Diaz-Canel and the Castro family stay on the island rather than face prosecution, while Miami's Cuban-American lawmakers push for a harder line.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html" }
       ]
     },
     {
-      "title": "Russian strikes kill six, hit Ukraine infrastructure as Putin signals no ceasefire",
-      "summary": "Russian drone and missile strikes killed six people near Kyiv, in Dnipro and in Sumy overnight and hit a bridge and power plant, Ukrainian officials said, according to Al Jazeera and Reuters. The barrage came hours after Vladimir Putin, at his annual press conference, said Russia's hold on Donetsk is \"inevitable,\" signaling no interest in US-brokered ceasefire talks underway.",
-      "date": "2026-12-11",
+      "title": "Houthis cut communications in besieged Yemeni city of Taiz",
+      "summary": "Houthi forces shut down telecommunications and internet in Taiz and closed the city's last access checkpoint, imposing a \"total siege,\" Yemen's internationally recognised government told Al Jazeera, as the 70-day siege tightens. Government forces say they have repelled attacks on several fronts, but residents are now cut off from the outside world.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city" }
       ]
     },
     {
-      "title": "Colombia's president orders strike killing 20 FARC rebels after drone attack on him",
-      "summary": "Colombian President Abelardo De La Espriella said he personally authorized a drone strike that killed 20 FARC rebels in Antioquia, Al Jazeera, AFP and AP reported, hours after announcing arrests over a separate drone attack that targeted his own helicopter this week. The president has overseen a sweeping crackdown on rebel groups and drug gangs since taking office in August.",
-      "date": "2026-12-11",
+      "title": "Hezbollah supporters clash with Lebanese security forces ahead of planned Beirut march",
+      "summary": "Hezbollah supporters shut down roads overnight and clashed with security forces near the government's headquarters, as protests over an explosives case entered their 12th day, Al Jazeera reported. Protesters launched fireworks and security forces fired tear gas; supporters are now preparing to march through Beirut's Hamra Street.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: Israel and Iran's Long Shadow War",
+    "title": "Concept in Review: Catalonia's Independence Movement, From Referendum to Return",
     "paragraphs": [
-      "Iran's 1979 revolution turned a former ally into a sworn enemy that armed and funded proxies -- Hezbollah in Lebanon, later Hamas and Houthi forces -- against Israel, while Israel came to treat Iran's nuclear program as an existential threat to be stopped by any means short of open war. That campaign became the defining feature of their rivalry for decades: the Stuxnet computer worm, widely attributed to Israel and the US, destroyed centrifuges at Iran's Natanz enrichment site around 2010, and five Iranian nuclear scientists were assassinated between 2010 and 2020, including Mohsen Fakhrizadeh, the program's chief architect, killed in an attack Iran blamed on Israel.",
-      "Hamas's October 7, 2023 attack on Israel and the Gaza war that followed pulled Iran's proxy network directly into the fight, and Israel escalated accordingly, striking Iranian-linked targets in Lebanon, Syria and Iraq and assassinating figures tied to Tehran. By 2025 the shadow war had become open war: Israeli and, eventually, US strikes hit Iranian territory directly, Iran closed and reopened the Strait of Hormuz repeatedly, and fighting has continued into 2026 even as both sides periodically signal openness to talks that never quite land.",
-      "That unresolved conflict is what Gadi Eisenkot inherits as he replaces Netanyahu as prime minister this week. He has said he sees no imminent need to restart US-Israeli strikes on Iran and wants tighter coordination with Washington, but also vowed to stop Iran from gaining nuclear weapons -- and Trump has suggested Eisenkot could prove even tougher than his predecessor. Iran, for its part, just announced a 24-month ban on ships that have called at Israeli ports using the Strait of Hormuz, a sign it expects this confrontation to run for years, regardless of who leads in Jerusalem."
+      "Catalonia's modern push for independence re-ignited in 2010, when Spain's Constitutional Court struck down parts of a 2006 autonomy agreement, convincing many Catalans that negotiation within Spain's constitutional order had limits. A largely symbolic 2014 independence vote drew low turnout but showed the movement's staying power. Under President Carles Puigdemont, the Catalan parliament pushed further: it passed a referendum law in September 2017 that Spain's Constitutional Court immediately suspended, setting up a direct confrontation with Madrid.",
+      "On October 1, 2017, Catalans voted anyway. Spanish riot police fired rubber bullets and stormed polling stations trying to stop it; the Catalan government said roughly 2.3 million people voted, with about 90% backing secession, though many opponents boycotted. On October 27, Catalan lawmakers declared independence, and Madrid responded by invoking direct rule, dissolving the regional government and bringing criminal charges against its leaders. Puigdemont fled to Belgium rather than face prosecution; twelve other separatist leaders were later convicted and jailed.",
+      "Nearly nine years on, Puigdemont returned to Catalonia on December 12, but to a movement that has splintered in his absence, with separatist parties divided over strategy and his own party holding less leverage in Madrid than before. Support for secession remains significant in Catalonia, but without the unified leadership of 2017, it is unclear whether his return can translate public sentiment back into political momentum."
     ],
     "learn_more": [
-      { "name": "Al Jazeera: Netanyahu out, Eisenkot in: What changes for Iran?", "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran" },
-      { "name": "RNZ: Timeline: Iran and Israel's open warfare after decades of shadow war", "url": "https://www.rnz.co.nz/news/top/564077/timeline-iran-and-israel-s-open-warfare-after-decades-of-shadow-war" }
+      { "name": "Al Jazeera: Puigdemont returns to Catalonia. Can he revive its independence push?", "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push" },
+      { "name": "Wikipedia: Catalan independence movement", "url": "https://en.wikipedia.org/wiki/Catalan_independence_movement" }
     ]
   },
   "world": [
     {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "summary": "NIH Director Jay Bhattacharya said a federal study into \"Havana syndrome\" was manipulated by parts of the US intelligence community to downplay the mysterious illness affecting diplomats, Ars Technica reported, citing a Politico interview. Bhattacharya called the manipulation one of the darkest moments in the study's history and said a new investigation will be conducted outside the NIH.",
-      "date": "2026-12-10",
+      "title": "Explosion at Serbian defence-industry plant near Belgrade kills several, injures about 700",
+      "summary": "A powerful blast heard for kilometres ripped through the Prva Iskra-Namenska Proizvodnja defence plant in Baric, near Belgrade, at about 3:30am Saturday, killing an unspecified number of people and injuring roughly 700, authorities told Al Jazeera. Smaller explosions followed, homes were damaged, and the city's hospitals went onto emergency footing.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents" }
       ]
     },
     {
-      "title": "US lawmakers race to avoid a third government shutdown this year",
-      "summary": "US lawmakers raced to avoid a third government shutdown this year as a Friday funding deadline arrived, Al Jazeera reported, with the House and Senate split over the war on Iran, farm policy, defense spending and other issues. Democrats take control of Congress next month after November's elections, leaving Republicans a narrow window to pass funding before power changes hands.",
+      "title": "White-nationalist gunman kills one in targeted attack on Milwaukee mosque",
+      "summary": "A 19-year-old gunman, identified by the AP and NBC as Kaiden Fitterer, opened fire outside Milwaukee's Islamic Dawah Center, killing longtime volunteer David Alston and wounding another person before an armed bystander shot him, Al Jazeera reported. Investigators found a document with racist, antisemitic and white-nationalist writing, plus firearms and armor bearing a swastika; he had planned to livestream the attack.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman" }
       ]
     },
     {
-      "title": "Puigdemont returns to Catalonia after nearly a decade of exile",
-      "summary": "Catalan separatist leader Carles Puigdemont is set to return to Spain on Saturday after nearly a decade of self-imposed exile in Belgium, Al Jazeera reported, and will be received with full honors at Catalonia's regional parliament. Reactions split sharply: supporters call him a hero who sacrificed his family for independence, while critics say he evaded justice rather than answering fraud charges.",
-      "date": "2026-12-11",
+      "title": "US Senate passes bill to avert a government shutdown, sends it to Trump",
+      "summary": "The Senate voted 82-14 to approve stopgap funding hours before a midnight deadline, extending federal agency funding through March 19 -- when Democrats take control of both chambers following November's elections, Al Jazeera reported. A Republican senator's attempt to attach a permanent daylight-saving-time measure delayed the vote by hours.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump" }
       ]
     },
     {
-      "title": "Thai PM Anutin survives no-confidence vote after bruising four-day debate",
-      "summary": "Thai Prime Minister Anutin Charnvirakul survived a no-confidence vote after four days of debate over corruption, nepotism and abuse-of-power allegations, Al Jazeera reported, winning 346 of 499 votes. The construction tycoon took office in March after his nationalist party won a majority following deadly border clashes with Cambodia; all 17 ministers targeted in the motion also survived.",
-      "date": "2026-12-11",
+      "title": "Puigdemont returns to Catalonia after nearly nine years of exile",
+      "summary": "Former Catalan president Carles Puigdemont returned to Barcelona on Saturday, almost nine years after fleeing to Belgium to avoid prosecution over the 2017 independence referendum, Al Jazeera reported. He hopes to rally a movement that has splintered in his absence; support for secession remains high, but separatist parties remain divided over strategy.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push" }
       ]
     },
     {
-      "title": "Asia-Pacific markets plunge on AI-valuation and interest-rate fears",
-      "summary": "Asia-Pacific markets tumbled Friday on fears over AI-boom valuations and further Federal Reserve rate hikes, Al Jazeera reported, with Taiwan's Taiex down 5.3%, South Korea's Kospi down 5.4% and chipmakers SK Hynix and Samsung among the biggest losers. The selloff followed steep Wall Street losses after the Fed raised rates to 4-4.25% and signaled at least two more hikes next year.",
+      "title": "Healthcare CEOs' pay hits $4.3 billion as medical bills crush Americans",
+      "summary": "An analysis by Stat found that CEOs at 237 top US healthcare companies averaged $17 million in fiscal 2025, up 19% from 2024, with more than 350 executives collecting $4.3 billion combined, Ars Technica reported. Regeneron's Leonard Schleifer topped the list at $514 million, almost entirely from vested stock, as patients faced rising hospital bills and insurance premiums.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors" }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/" }
       ]
     },
     {
-      "title": "Battle against armed gangs leaves a Haitian neighbourhood under siege",
-      "summary": "Fighting between Haitian security forces, reinforced by Salvadoran troops, and armed gangs has besieged the Port-au-Prince suburb of Carrefour since a December 2 offensive, Al Jazeera reported, with residents unable to flee and the UN calling the humanitarian response \"largely insufficient.\" Gangs have burned vehicles and blocked escape routes as officials distribute nutrition kits to displaced families nearby.",
-      "date": "2026-12-11",
+      "title": "US federal agents raid Shen Yun headquarters linked to Falun Gong",
+      "summary": "Homeland Security officers searched the Dragon Springs compound in upstate New York, headquarters of the Shen Yun dance company tied to the Falun Gong spiritual movement, the group's lawyer told the AP, according to Al Jazeera. The reason for the raid was not disclosed; Falun Gong has long said it faces persecution tied to its opposition to the Chinese Communist Party.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york" }
       ]
     }
   ],
   "india": [
     {
-      "title": "Modi heads to Canada for first visit in a decade as ties thaw post-Nijjar",
-      "summary": "Prime Minister Modi heads to Ottawa for his first visit in over a decade, Al Jazeera reported, as India and Canada take their biggest step yet to repair ties ruptured by Justin Trudeau's 2024 accusation that New Delhi orchestrated the killing of Sikh separatist Hardeep Singh Nijjar. Officials in both capitals are framing shared pressure from Trump's tariffs as an unlikely catalyst for reconciliation.",
-      "date": "2026-12-11",
+      "title": "Modi opens four-nation tour with Czech strategic partnership, then pushes India-Canada reset",
+      "summary": "PM Modi and Czech PM Andrej Babis elevated ties to a strategic partnership in Prague, aiming to double trade and deepen defence, aerospace and drone cooperation. In Toronto, Modi urged India and Canada to \"dream together, deliver together,\" praising PM Mark Carney as ties recover from the 2023 rupture over Hardeep Singh Nijjar's killing, Indian Express reported.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/pm-narendra-modi-toronto-speech-india-canada-relations-mike-carney-11002452/" }
       ]
     },
     {
-      "title": "Maharashtra hospitals mark up medical supplies by up to 2,841%",
-      "summary": "Maharashtra's government admitted medical supplies are marked up 153% to 2,841% over procurement costs in hospitals, The Indian Express reported, citing a state price-monitoring survey; an IV set bought for Rs 11 is resold for Rs 325. Legislators raised the issue in the Legislative Council, and the state's food and drugs minister said it has asked the Centre to cap device margins.",
+      "title": "Assam's eviction drive back in focus after mob attack on police in Morigaon",
+      "summary": "Assam Police detained more than 50 people, including a panchayat member, over a December 8 mob attack on officers during a land-acquisition meeting for a proposed defence park in Morigaon's Nellie cluster, Indian Express reported. Police are examining a possible role for the Tablighi Jamaat, reviving scrutiny of the state's broader eviction campaign.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/medical-supplies-sold-up-to-2841-percent-markup-maharashtra-hospitals-narhari-zirwal-11000771/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/assam-morigaon-violence-eviction-drive-11002114/" }
       ]
     },
     {
-      "title": "Most Balaghat children who died of illness never reached a hospital",
-      "summary": "An Indian Express review of Madhya Pradesh health department data found 30 of 37 children who died of illness in tribal Balaghat district over six months died at home, never reaching a hospital; two died en route and five in hospitals. Malaria, pneumonia and measles were the leading causes, in the first official accounting the department has given of the deaths.",
+      "title": "Chhattisgarh drug ring supplied 20,000 people in the US for over a decade",
+      "summary": "India's Narcotics Control Bureau, working with the US DEA, arrested five people running an international pharmacy-drug smuggling operation from Chhattisgarh, led by a B.Tech graduate, that used the dark web and social media to supply roughly 20,000 US customers, accepting payment via hawala and cryptocurrency, Indian Express reported.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/balaghat-children-deaths-hospital-outbreak-madhya-pradesh-11001295/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/chhattisgarh-us-drug-smuggling-racket-narcotics-control-bureau-11002130/" }
       ]
     },
     {
-      "title": "Prashant Kishor sets condition for any Congress tie-up in Bihar",
-      "summary": "Jan Suraaj chief Prashant Kishor said joining a Congress alliance in Bihar would require the party to first disown its understanding with the BJP over delimitation and women's-reservation legislation, The Indian Express reported. Kishor accused the RJD leadership, not individual lawmakers, of striking the deal, and said Congress would commit a \"historic blunder\" by continuing to ally with the RJD regardless.",
-      "date": "2026-12-11",
+      "title": "Haryana steps up Nipah surveillance after deaths linked to Telangana outbreak",
+      "summary": "Haryana issued a health advisory and increased monitoring after deaths among Sirsa residents who had recently returned from Telangana, where a Nipah virus outbreak tied to palm toddy consumption has been under investigation, The Hindu reported, extending a public-health scare beyond its original state.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/prashant-kishor-congress-rjd-alliance-bihar-delimitation-11001373/" }
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "India ratifies UN High Seas Treaty ahead of first COP meeting",
-      "body": "India ratified the UN High Seas Treaty, effective December 4, nearly a year after the ocean-governance agreement took force, The Indian Express reported. The treaty regulates activities beyond the 200-nautical-mile exclusive economic zone to curb pollution and protect marine biodiversity; India's ratification comes a month before the first COP meeting of treaty members in New York.",
-      "date": "2026-12-11",
+      "headline": "Chennai's escaped tiger still evades capture after first successful tranquilliser hit",
+      "body": "The tiger that escaped Tamil Nadu's Vandalur Zoo over a week ago remains free after forest officials finally landed a tranquilliser dart on Friday, with no apparent ill effects, Indian Express reported. The search entered its eighth day Saturday; officials believe the tiger is exhibiting cage-aversion behaviour, and the zoo has lost an estimated Rs 35 lakh in revenue.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-ratifies-un-high-seas-treaty-month-before-first-new-york-cop1-meet-11000498/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-evades-capture-rs-35-lakh-loss-11002591/" }
       ]
     },
     {
-      "headline": "Chamberlain reverses policy that let it train AI on garage-camera footage",
-      "body": "Garage-door maker Chamberlain reversed a policy change that quietly granted itself a permanent license to train AI on customers' garage-camera footage, The Verge reported, after backlash when the shift was first revealed last week. The company will now ask for opt-in consent before using video of users' homes for AI training, reverting a December 10 terms-of-service change made without notice.",
-      "date": "2026-12-10",
+      "headline": "Ethel Caterham, world's oldest person, dies at 117",
+      "body": "Ethel Caterham, a British great-grandmother born August 21, 1909 who became the world's oldest living person in April 2025, has died at 117, The New York Times reported. She lived in a Surrey care home and had publicly credited her longevity to never arguing with anyone.",
+      "date": "2026-12-12",
       "sources": [
-        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Anthropic just raised its own risk ratings for an unreleased model, delaying training by six weeks and reassigning over 100 staff to alignment work -- entirely on its own initiative. Today's AI reading argues Anthropic has spent years perfecting exactly this kind of narrative: the lab anxious about its own power, warning the world before anyone makes it. Do you read this week's move as genuine caution, as savvy narrative-building, or as something where that distinction barely matters because the practical outcome -- slower deployment, more safety staff -- looks the same either way? And if a company's safety culture can't really be told apart from its PR strategy from the outside, what would actually change your mind?",
+    "connection_question": "Today's border-systems story found that passport data for world leaders in six countries sat exposed for years because of basic, well-known web bugs -- no secret exploit, just nobody checking. Today's AI reading finds a similar pattern one level up: the AI industry's own safety body, the Frontier Model Forum, is writing the rules its members will be judged against, and even its best scorers hit only 35% on an independent safety tracker. Do you think self-policing by an industry (whether border agencies or AI labs) is a reasonable stopgap while better oversight gets built, or is it structurally doomed to under-catch exactly the failures that matter most? What would you need to see to trust either one more?",
     "connection_basis": [
-      { "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" },
-      { "title": "Will the Real Anthropic Please Stand Up", "url": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/" }
+      { "title": "The passport data of world leaders was exposed by flaws in border systems", "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/" },
+      { "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?", "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work" }
     ],
-    "tags": ["ai-safety", "anthropic", "self-regulation", "corporate-narrative"]
+    "tags": ["ai-governance", "cybersecurity", "self-regulation", "trust"]
   }
 }
