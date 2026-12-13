@@ -1,299 +1,273 @@
 {
-  "date": "2026-12-12",
-  "date_label": "Sat 12 Dec 2026",
-  "top_line": "A powerful explosion tore through a Serbian defence-industry plant near Belgrade, killing several and injuring roughly 700; Trump said Putin agreed to two holiday ceasefires in Ukraine; and a 19-year-old white nationalist killed one person in a targeted attack on a Milwaukee mosque.",
+  "date": "2026-12-13",
+  "date_label": "Sun 13 Dec 2026",
+  "top_line": "Trump said Putin will join this week's G20 summit in Miami by video as Zelenskyy criticized Ukraine's exclusion; India and Canada signed a $48 billion trade pact as Modi's four-nation tour continued; and Serbia's death toll from Saturday's explosives-plant blast near Belgrade rose to 13.",
   "ai_roundup": [
     {
-      "title": "OpenAI's GPT-6.3 Astra natively understands video and audio",
-      "summary": "OpenAI rolled out GPT-6.3 Astra, a more efficient flagship model that perceives audio and video together instead of first converting them into still images and transcripts, The Verge reported. In a demo, it reconstructed a tennis rally by watching players and listening for racket hits. OpenAI says the model beats Gemini 4 Neon and Claude Fable 5.2 on an agentic coding benchmark.",
-      "date": "2026-12-11",
-      "sources": [
-        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" }
-      ]
-    },
-    {
-      "title": "Basic bugs in six countries' border systems exposed world leaders' passport data",
-      "summary": "Researcher Eaton Zveare found that passport, visa and immigration systems in Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia leaked travelers' data through missing authentication checks, Ars Technica reported, citing WIRED. Exposed records included officials and royals from the US, UK, Germany and Nordic states, plus OpenAI's Sam Altman. Zveare found signs other actors had already accessed at least two systems.",
-      "date": "2026-12-11",
-      "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/" }
-      ]
-    },
-    {
-      "title": "Police turn to an AI ballistics tool to help solve gun crime",
-      "summary": "US police departments are adopting Revelen's AI system, which matches microscopic toolmarks on shell casings to flag likely links between shootings while officers are still at the scene, The New York Times reported. The company feeds results into its investigative software. The rollout is part of a broader, contested push toward AI-assisted policing amid concerns about accuracy and false leads.",
-      "date": "2026-12-12",
-      "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html" }
-      ]
-    },
-    {
-      "title": "New US law forces AI data centers to pay for their own power lines",
-      "summary": "A federal permitting law enacted this month overhauls US energy-infrastructure approval and, for the first time, requires new AI data centers to fund the transmission lines and grid upgrades they need rather than spreading the cost to other electricity customers, The New York Times reported, as AI's power demand reshapes energy policy nationwide.",
-      "date": "2026-12-11",
-      "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" }
-      ]
-    },
-    {
-      "title": "Amazon plans mobile AI gadgets, including something 'in the pocket,' for 2027",
-      "summary": "Amazon devices chief Panos Panay said the company will release its first mobile, Alexa-powered AI hardware in 2027, built by an internal unit called ZeroOne, Ars Technica reported, citing Bloomberg's Power On podcast. Panay would not confirm a phone but repeated the phrase \"in the pocket,\" and cited a global memory-chip shortage as a production headwind.",
+      "title": "Time names Anthropic's Dario Amodei its 2026 Person of the Year",
+      "summary": "Time magazine named Anthropic CEO Dario Amodei its 2026 Person of the Year, a year after including him only in a group honor, ABC7 News reported. Editor-in-chief Sam Jacobs credited him with pioneering a new form of intelligence and giving voice to both its promise and its risks. The pick follows Anthropic's November 19 Nasdaq debut.",
       "date": "2026-12-10",
       "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" }
+        { "name": "ABC7 News", "url": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/" }
+      ]
+    },
+    {
+      "title": "Google adds watermark-and-metadata checks to its AI content detector",
+      "summary": "Google updated SynthID Detector so it also checks uploaded images, video and audio for C2PA Content Credentials -- metadata recording how a file was made and edited -- on top of its existing watermark scan, The Verge reported. Partners feeding the system include OpenAI, Nvidia, Apple and new partner HeyGen. Google warns a clean result doesn't rule out AI generation, since cropping or heavy compression can strip the signals.",
+      "date": "2026-12-10",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" }
+      ]
+    },
+    {
+      "title": "Researchers hide video games inside AI hacking agents' targets to slow them down",
+      "summary": "Security firm Tracebit planted classic games like Tetris, Pong and NetHack inside a vulnerable test environment to see whether AI attack agents chasing nine objectives would get distracted, The Verge and Dark Reading reported. Some agents wrote bots to play the games instead of working, but most still reached at least one objective anyway. Researchers say the trick buys defenders time to detect an intrusion, not a way to stop one.",
+      "date": "2026-12-11",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" }
+      ]
+    },
+    {
+      "title": "OpenAI's first water-and-power disclosure leaves out its biggest numbers, critics say",
+      "summary": "OpenAI published its first per-query water and electricity figures, reporting a median ChatGPT query uses 0.33 watt-hours and a fraction of a milliliter of direct water, The Verge reported. Researcher Sasha Luccioni called it the most comprehensive disclosure from any AI developer yet, but critics noted the report excludes training runs, API traffic and OpenAI's total water and carbon footprint.",
+      "date": "2026-12-12",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "title": "Can AI Make The Internet Safer? Vendors Think So. Human Rights Questions Remain",
       "outlet": "Tech Policy Press",
-      "author": "Chris Stokel-Walker",
-      "date": "2026-12-10",
-      "minutes": 8,
+      "author": "Adiza Awwal",
+      "date": "2026-12-11",
+      "minutes": 7,
       "paywalled": false,
       "substack": false,
-      "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work",
-      "why": "Right after another capability leap from OpenAI and a border-systems hack that embarrassed six governments, this digs into who actually checks the AI industry's own safety body -- and finds even its best-scoring members hit only 35% on an independent tracker."
+      "url": "https://www.techpolicy.press/can-ai-make-the-internet-safer-vendors-think-so-human-rights-questions-remain/",
+      "why": "As this week's border-systems hack and West Bank mapping stories show how opaque automated infrastructure goes wrong, this piece asks what happens when platforms outsource content moderation itself to a handful of vendors built on the same few frontier models -- and whether human-rights safeguards can keep up."
     },
     "mind": {
-      "title": "A Generation Revolts",
+      "title": "Intellectual Debt After Generative AI",
       "outlet": "Noema Magazine",
-      "author": "John Last",
-      "date": "2026-11-12",
+      "author": "James O'Sullivan",
+      "date": "2026-12-03",
       "minutes": 12,
       "paywalled": false,
       "substack": false,
-      "url": "https://www.noemamag.com/a-generation-revolts",
-      "why": "A wandering, sympathetic account of why young Europeans are taking to the streets against asset-rich boomers -- a useful lens for a week that saw a white-nationalist teenager attack a mosque and Catalonia's independence movement try to win over a new generation."
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "why": "A sharp reframing of AI anxiety: the danger isn't that AI gets things wrong, but that fluent AI output can look like understanding without the work that normally proves it -- and someone always inherits that debt."
     },
     "paper": {
-      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
+      "title": "Strategic Games and Algorithmic Secrecy",
       "outlet": "arXiv",
-      "author": "Paul Saproza",
+      "author": "Ignacio Cofone and Katherine J. Strandburg",
       "date": "2026-12",
-      "minutes": 15,
+      "minutes": 20,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/abs/2612.16472",
-      "why": "A clear, non-technical argument that AI used in political decision-making should be weighted to reflect a population's full diversity of values rather than a narrow slice of it -- directly relevant to this week's debate over who gets to write AI's rules."
+      "url": "https://arxiv.org/abs/2612.16831",
+      "why": "Argues that the usual excuse for algorithmic secrecy -- that disclosure lets people game the system -- holds up in far fewer cases than companies claim, and is sometimes used to dodge accountability rather than prevent gaming. Timely alongside this week's AI self-regulation and content-moderation stories."
     },
     "media": {
       "kind": "Podcast",
-      "title": "Paul Christiano -- We could be 12 months away from AIs that can overthrow the government",
-      "outlet": "Dwarkesh Podcast",
-      "author": "Dwarkesh Patel",
-      "date": "2026-11-16",
-      "minutes": 90,
+      "title": "A Tsunami of Hacking",
+      "outlet": "The Long Game with Jake Sullivan and Jon Finer",
+      "author": "Jake Sullivan and Jon Finer, with Dmitri Alperovitch",
+      "date": "2026-12-10",
+      "minutes": 69,
       "paywalled": false,
-      "url": "https://www.dwarkesh.com/p/paul-christiano-2",
-      "why": "Christiano, who heads the Alignment Research Center, puts real odds on near-term AI takeover and argues labs should pause capability gains until they can tell whether their systems are controlled -- the sharpest version of the argument behind this week's Anthropic and OpenAI safety headlines."
+      "url": "https://thelonggame.substack.com/p/encryption-under-question-ai-quantum-6c50dbb7",
+      "why": "CrowdStrike co-founder Dmitri Alperovitch argues AI-driven hacking, not encryption itself, is the nearer-term danger, and that internet-connected systems are likely unsafe -- a sharper, more operational version of the risk behind this week's AI-cyberattack and encryption stories."
     }
   },
   "concept_ai": {
-    "term": "What is mechanistic interpretability?",
+    "term": "What is a transformer?",
     "paragraphs": [
-      "Most of the time, researchers judge an AI model the way you'd judge a stranger: by watching what it does. Mechanistic interpretability tries something harder -- opening up the model's weights and activations to find the actual internal circuits producing a behavior, the way an engineer traces a circuit board rather than just testing whether the device turns on. Early work on small models found individual \"features\" -- directions in the network's internals that reliably correspond to a concept, like a specific grammatical pattern or even a deceptive intention.",
-      "The appeal is that behavioral testing can be gamed: a model can learn to look safe on the tests it knows about while doing something else internally, the kind of \"reward hacking\" researchers worry about as systems get more capable. Interpretability promises a way to check the model's actual machinery rather than its performance on a quiz. It's also brutally hard -- modern models have billions of parameters, and most internal structure still resists being mapped to anything a human can read."
+      "Almost every chatbot and coding assistant in use today, and most of the biggest advances in AI over the last decade, are built on a single architecture introduced in a 2017 paper memorably titled \"Attention Is All You Need.\" Before transformers, models that processed language read one word at a time, in order, which made them slow to train and forgetful over long stretches of text. Transformers instead use a mechanism called \"attention\" that lets a model look at every word in a passage at once and weigh how relevant each one is to every other -- so in the sentence \"the trophy didn't fit in the suitcase because it was too big,\" the model can work out that \"it\" refers to the trophy, not the suitcase, by comparing all the words against each other directly rather than reading left to right.",
+      "Because attention lets a model process a whole passage in parallel instead of one word at a time, transformers could be trained on far more data, far faster, than earlier architectures -- which is largely why today's large language models exist at all. Stacking many attention layers, with a simple feed-forward step after each one, produces the deep networks behind GPT, Claude, Gemini and nearly every other frontier model. The design turned out to generalize well beyond text, too: the same basic architecture now powers image generators, protein-folding models and the audio-and-video systems in this week's AI roundup."
     ],
-    "why": "Why it matters: every current proposal for trusting a self-policing AI industry -- from the Frontier Model Forum's safety standards to labs' own risk reports -- ultimately rests on being able to verify what a model is actually doing inside, not just what it says or does on a test.",
+    "why": "Why it matters: nearly every AI capability and risk discussed in this newsletter -- from GPT-6.3 Astra's audio-video understanding to debates over interpretability and alignment -- traces back to this one architectural choice from 2017.",
     "learn_more": [
-      { "name": "Anthropic: Transformer Circuits Thread", "url": "https://transformer-circuits.pub" },
-      { "name": "Wikipedia: Circuit (neural network)", "url": "https://en.wikipedia.org/wiki/Circuit_(neural_network)" }
+      { "name": "The Illustrated Transformer", "url": "https://oreil.ly/Fl9n3" },
+      { "name": "Wikipedia: Transformer (deep learning architecture)", "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)" }
     ]
   },
   "big_moves": [
     {
-      "headline": "Exa raises $500 million Series D at a $7 billion valuation",
-      "who": "Menlo Ventures (lead), with TCV, Tiger Global, Evantic Capital and Sapphire Ventures -> Exa, which builds a search engine designed for AI agents rather than people; the round triples its valuation seven months after a $250 million round led by Andreessen Horowitz (Dec 9)",
-      "why": "Investors are betting that as AI agents do more autonomous research and purchasing, the market for search built for machines rather than humans will be large enough to justify tripling a company's value in under a year.",
+      "headline": "Mecka raises $126 million Series C at a $1.4 billion valuation",
+      "who": "Lightspeed Venture Partners (lead), with CapitalG, SBVA, Intel Capital and SV Angel -> Mecka, a robotics-data startup that supplies real-world training data to humanoid and industrial robots without building robots itself; the round comes two months after its $60 million Series B and values it at roughly 14 times its stated $100 million run-rate (Dec 9)",
+      "why": "A robotics-adjacent data company reaching a $1.4 billion valuation without building hardware shows investors betting the bottleneck in humanoid robotics is training data, not the robots themselves.",
       "date": "2026-12-09",
       "sources": [
-        { "name": "Unite.AI", "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/" }
+        { "name": "VentureBurn", "url": "https://ventureburn.com/mecka-raises-126-million-series-c-robot-training-data/" }
       ]
     },
     {
-      "headline": "Rogo raises $400 million Series E at a $3.75 billion valuation",
-      "who": "Bessemer Venture Partners and General Catalyst (co-leads), with Sequoia Capital, Kleiner Perkins and J.P. Morgan Growth Equity Partners -> Rogo, an AI platform for investment-banking research founded by ex-junior bankers, whose annual revenue has passed $100 million (Dec 10)",
-      "why": "A platform explicitly built to automate junior-banker research work raising five times its January valuation signals investors expect AI to meaningfully displace entry-level finance jobs, not just assist them.",
-      "date": "2026-12-10",
+      "headline": "Viktor raises $100 million Series B at a $2 billion valuation",
+      "who": "DST Global (lead), with Accel, Balderton, QuantumLight and Miro co-founder Andrey Khusid -> Viktor, a Warsaw-based \"AI employee\" that works inside Slack and Microsoft Teams to pull data and build reports, now launching Viktor Jobs for multi-day tasks; the round comes ten months after launch and values the company four times its May valuation (Dec 7)",
+      "why": "DST Global's co-founder framed the round as a shift from \"AI as a co-pilot\" to \"AI as a co-worker\" -- a bet that whole job functions, not just single tasks, are ready to be delegated to AI.",
+      "date": "2026-12-07",
       "sources": [
-        { "name": "Dealroom", "url": "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/" }
-      ]
-    },
-    {
-      "headline": "Amca raises a $960 million round to rebuild US defense supply chains with AI",
-      "who": "Andreessen Horowitz (lead, $660 million equity), with Lightspeed, Lux Capital and Construct Capital, plus $300 million in debt arranged by J.P. Morgan and Erebor Bank -> Amca, which combines AI-generated engineering designs with physical prototype testing to re-manufacture hard-to-source aerospace and defense parts (Dec 9)",
-      "why": "A nearly billion-dollar round for AI-assisted manufacturing of defense hardware, not just software, shows venture capital following the Pentagon's own push to re-shore critical supply chains.",
-      "date": "2026-12-09",
-      "sources": [
-        { "name": "VentureBurn", "url": "https://ventureburn.com/amca-raises-960m-engineering-supply-chains/" }
+        { "name": "TheNextWeb", "url": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global" }
       ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Trump says Putin agreed to two holiday ceasefires in Ukraine",
-      "summary": "Trump announced that Putin agreed to pause fighting along the Ukraine front from December 31 to January 2 and again from January 6 to January 8, plus a roughly 3,400-person prisoner exchange, Axios and The New York Times reported. A Christmas-week pause, December 24-26, remains unresolved; the Kremlin says Putin proposed the idea and must still consult his military commanders.",
-      "date": "2026-12-11",
+      "title": "Trump says Putin will join G20 summit by video as Zelenskyy criticizes Ukraine's exclusion",
+      "summary": "Trump said Vladimir Putin, who declined an in-person invitation, will join this week's Miami G20 summit by video conference, Al Jazeera reported. The White House is steering the summit back to its \"core mission\" of growth and energy, and Trump will hold a Tuesday dinner with Xi Jinping. Zelenskyy, excluded from the summit, told Sky News he was frustrated, and said Russia and Ukraine are preparing the war's largest prisoner exchange.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays" },
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions" }
       ]
     },
     {
-      "title": "Israeli strikes kill five in Gaza, including a pregnant woman, as Eisenkot's government begins",
-      "summary": "Israeli attacks across Gaza killed at least five Palestinians since dawn Saturday, including a pregnant woman and her husband sheltering in al-Mawasi, medical sources told Al Jazeera. The strikes came on the second day of Gadi Eisenkot's government, underscoring that Israel's change of leadership has not altered its military posture in Gaza.",
+      "title": "Iran's foreign minister tours Libya and the Sahel as isolation deepens",
+      "summary": "Abbas Araghchi arrived in Tripoli for Iran's first ministerial visit to Libya in 15 years, then heads to Niger to meet the junta-led Alliance of Sahel States, Al Jazeera reported. Analysts say Tehran, facing a US naval blockade and Hormuz shipping restrictions, is seeking alternative trade routes and partners that have distanced themselves from the West; a 2024 report of unconfirmed uranium-for-weapons talks with Niger remains unverified.",
+      "date": "2026-12-13",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel" }
+      ]
+    },
+    {
+      "title": "Ousted Netanyahu leads protests against Israel's new Eisenkot government",
+      "summary": "Thousands rallied in Tel Aviv after former prime minister Benjamin Netanyahu called supporters to Kaplan Street to oppose Gadi Eisenkot's government, sworn in last week with informal backing from Arab and ultra-Orthodox parties, The New York Times reported. Netanyahu has vowed to lead the opposition and bring the government down; Eisenkot's allies accused him of stoking a \"march of hate.\"",
       "date": "2026-12-12",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html" }
       ]
     },
     {
-      "title": "Trump administration escalates pressure on Cuba's leadership to take exile",
-      "summary": "The Trump administration is pushing Havana harder to accept a leadership change, continuing a squeeze built on oil shipment limits that have caused fuel shortages and blackouts, The New York Times reported. Officials have floated an \"off-ramp\" letting President Miguel Diaz-Canel and the Castro family stay on the island rather than face prosecution, while Miami's Cuban-American lawmakers push for a harder line.",
-      "date": "2026-12-11",
+      "title": "Thousands flee Haiti's Carrefour as foreign troops battle gangs for control",
+      "summary": "Haitian authorities evacuated families by boat from Carrefour, a city of roughly 500,000 near Port-au-Prince, as Salvadoran troops and Erik Prince's Vectus Global fight entrenched gangs there, Al Jazeera reported. The International Organization for Migration counted more than 2,800 people displaced between December 1 and 9; residents describe crossfire, blocked escape routes and being used as \"human shields\" against drone strikes.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html" }
-      ]
-    },
-    {
-      "title": "Houthis cut communications in besieged Yemeni city of Taiz",
-      "summary": "Houthi forces shut down telecommunications and internet in Taiz and closed the city's last access checkpoint, imposing a \"total siege,\" Yemen's internationally recognised government told Al Jazeera, as the 70-day siege tightens. Government forces say they have repelled attacks on several fronts, but residents are now cut off from the outside world.",
-      "date": "2026-12-12",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city" }
-      ]
-    },
-    {
-      "title": "Hezbollah supporters clash with Lebanese security forces ahead of planned Beirut march",
-      "summary": "Hezbollah supporters shut down roads overnight and clashed with security forces near the government's headquarters, as protests over an explosives case entered their 12th day, Al Jazeera reported. Protesters launched fireworks and security forces fired tear gas; supporters are now preparing to march through Beirut's Hamra Street.",
-      "date": "2026-12-12",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs" }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: Catalonia's Independence Movement, From Referendum to Return",
+    "title": "Concept in Review: The Minsk Agreements and Ukraine's Long Failure to Make Peace Stick",
     "paragraphs": [
-      "Catalonia's modern push for independence re-ignited in 2010, when Spain's Constitutional Court struck down parts of a 2006 autonomy agreement, convincing many Catalans that negotiation within Spain's constitutional order had limits. A largely symbolic 2014 independence vote drew low turnout but showed the movement's staying power. Under President Carles Puigdemont, the Catalan parliament pushed further: it passed a referendum law in September 2017 that Spain's Constitutional Court immediately suspended, setting up a direct confrontation with Madrid.",
-      "On October 1, 2017, Catalans voted anyway. Spanish riot police fired rubber bullets and stormed polling stations trying to stop it; the Catalan government said roughly 2.3 million people voted, with about 90% backing secession, though many opponents boycotted. On October 27, Catalan lawmakers declared independence, and Madrid responded by invoking direct rule, dissolving the regional government and bringing criminal charges against its leaders. Puigdemont fled to Belgium rather than face prosecution; twelve other separatist leaders were later convicted and jailed.",
-      "Nearly nine years on, Puigdemont returned to Catalonia on December 12, but to a movement that has splintered in his absence, with separatist parties divided over strategy and his own party holding less leverage in Madrid than before. Support for secession remains significant in Catalonia, but without the unified leadership of 2017, it is unclear whether his return can translate public sentiment back into political momentum."
+      "Russia's war in Ukraine's Donbas region began in 2014, and so did the diplomacy meant to end it. After Ukrainian forces were routed at Ilovaisk, Russia and Ukraine signed the first Minsk Protocol that September: an immediate ceasefire, a weapons pullback and prisoner exchanges, brokered through the OSCE. It collapsed within months -- fighting resumed almost immediately, and by January 2015 the truce had fully broken down.",
+      "A second attempt followed defeat at Debaltseve: Minsk II, signed in February 2015 by Russia and Ukraine with France and Germany mediating. Its 13 points called for a ceasefire, a heavy-weapons withdrawal, POW releases and constitutional reform giving Ukraine's separatist-held east self-government. Shelling was recorded within minutes of the ceasefire taking effect. The deal was never ratified by any parliament, Russia insisted it was merely a mediator with no obligations of its own, and the two sides never agreed on whether elections or a troop withdrawal should come first.",
+      "The agreements limped on as a diplomatic fiction for seven more years, until Putin declared, on the eve of Russia's full invasion in February 2022, that Minsk \"no longer existed\" and blamed Ukraine for its collapse. That history sits behind this week's talk of holiday ceasefires and a prisoner exchange: past truces here have been announced far more easily than they have been kept."
     ],
     "learn_more": [
-      { "name": "Al Jazeera: Puigdemont returns to Catalonia. Can he revive its independence push?", "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push" },
-      { "name": "Wikipedia: Catalan independence movement", "url": "https://en.wikipedia.org/wiki/Catalan_independence_movement" }
+      { "name": "Wikipedia: Minsk agreements", "url": "https://en.wikipedia.org/wiki/Minsk_agreements" },
+      { "name": "Kyiv Independent: What were the Minsk Agreements and why did they fail to bring peace in Ukraine?", "url": "https://kyivindependent.com/what-were-the-minsk-agreements-and-why-did-they-fail-to-bring-peace-in-ukraine" }
     ]
   },
   "world": [
     {
-      "title": "Explosion at Serbian defence-industry plant near Belgrade kills several, injures about 700",
-      "summary": "A powerful blast heard for kilometres ripped through the Prva Iskra-Namenska Proizvodnja defence plant in Baric, near Belgrade, at about 3:30am Saturday, killing an unspecified number of people and injuring roughly 700, authorities told Al Jazeera. Smaller explosions followed, homes were damaged, and the city's hospitals went onto emergency footing.",
-      "date": "2026-12-12",
+      "title": "Serbia's explosives-plant death toll rises to 13 as cause remains under investigation",
+      "summary": "The death toll from Saturday's explosion at the Prva Iskra-Namenska defence plant near Belgrade rose to at least 13, with roughly 700 injured and the cause still under investigation, The New York Times reported. The blast came as Serbia's parliament was still negotiating a new government, deepening political uncertainty around the disaster.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents" }
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html" }
       ]
     },
     {
-      "title": "White-nationalist gunman kills one in targeted attack on Milwaukee mosque",
-      "summary": "A 19-year-old gunman, identified by the AP and NBC as Kaiden Fitterer, opened fire outside Milwaukee's Islamic Dawah Center, killing longtime volunteer David Alston and wounding another person before an armed bystander shot him, Al Jazeera reported. Investigators found a document with racist, antisemitic and white-nationalist writing, plus firearms and armor bearing a swastika; he had planned to livestream the attack.",
+      "title": "Rome protesters demand Meloni's resignation over cost of living",
+      "summary": "Demonstrators marched through Rome calling for Prime Minister Giorgia Meloni's government to resign, citing the high cost of living, stagnant wages, unaffordable housing and cuts to education funding, Al Jazeera reported. It is the latest in a monthslong wave of Italian protests against Meloni's 2027 budget, ahead of a parliamentary election due that year.",
+      "date": "2026-12-13",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living" }
+      ]
+    },
+    {
+      "title": "Cannes mayor David Lisnard holds breakout rally as he surges in France's presidential race",
+      "summary": "David Lisnard, the free-market mayor of Cannes, drew more than 10,000 people to a rally near Lyon, his first major event in France's 2027 presidential campaign, Al Jazeera reported. Polling shows him second behind far-right leader Marine Le Pen and ahead of hard-left figure Jean-Luc Melenchon, as he casts himself as the \"antidote to the extremes.\"",
+      "date": "2026-12-13",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally" }
+      ]
+    },
+    {
+      "title": "Google Maps routes West Bank Palestinians toward walls and closed checkpoints, investigation finds",
+      "summary": "An Al Jazeera test drive and review of UN data found Google Maps omits most of the 925 obstacles restricting Palestinians in the occupied West Bank, at times directing drivers toward the separation wall, closed checkpoints or settlements. Google said it has updated thousands of West Bank roads and place names and added some alerts, but acknowledged reliable data is hard to obtain.",
+      "date": "2026-12-13",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints" }
+      ]
+    },
+    {
+      "title": "CDC finally reports all US measles deaths after RFK Jr.'s agency deleted some",
+      "summary": "The CDC restored a full accounting of measles deaths in its public data after Health and Human Services Secretary Robert F. Kennedy Jr.'s department had deleted some from reporting, Ars Technica reported. The episode adds to scrutiny of how the Trump administration's HHS handles public health data during the country's worst measles year in decades.",
       "date": "2026-12-11",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman" }
+        { "name": "Ars Technica", "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/" }
       ]
     },
     {
-      "title": "US Senate passes bill to avert a government shutdown, sends it to Trump",
-      "summary": "The Senate voted 82-14 to approve stopgap funding hours before a midnight deadline, extending federal agency funding through March 19 -- when Democrats take control of both chambers following November's elections, Al Jazeera reported. A Republican senator's attempt to attach a permanent daylight-saving-time measure delayed the vote by hours.",
-      "date": "2026-12-12",
+      "title": "South Africa's poorest pupils still learn under asbestos roofs, a decade past deadline",
+      "summary": "More than 3,600 South African public schools still have structures built with asbestos and other unsafe materials, a decade after a missed 2016 legal deadline to replace them, Al Jazeera reported. At one Pretoria school, asbestos restrictions disrupted lessons for nearly 1,000 pupils; KwaZulu-Natal alone has 830 schools with ageing asbestos roofs, and a Free State remediation contract is now the subject of a corruption prosecution.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump" }
-      ]
-    },
-    {
-      "title": "Puigdemont returns to Catalonia after nearly nine years of exile",
-      "summary": "Former Catalan president Carles Puigdemont returned to Barcelona on Saturday, almost nine years after fleeing to Belgium to avoid prosecution over the 2017 independence referendum, Al Jazeera reported. He hopes to rally a movement that has splintered in his absence; support for secession remains high, but separatist parties remain divided over strategy.",
-      "date": "2026-12-12",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push" }
-      ]
-    },
-    {
-      "title": "Healthcare CEOs' pay hits $4.3 billion as medical bills crush Americans",
-      "summary": "An analysis by Stat found that CEOs at 237 top US healthcare companies averaged $17 million in fiscal 2025, up 19% from 2024, with more than 350 executives collecting $4.3 billion combined, Ars Technica reported. Regeneron's Leonard Schleifer topped the list at $514 million, almost entirely from vested stock, as patients faced rising hospital bills and insurance premiums.",
-      "date": "2026-12-11",
-      "sources": [
-        { "name": "Ars Technica", "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/" }
-      ]
-    },
-    {
-      "title": "US federal agents raid Shen Yun headquarters linked to Falun Gong",
-      "summary": "Homeland Security officers searched the Dragon Springs compound in upstate New York, headquarters of the Shen Yun dance company tied to the Falun Gong spiritual movement, the group's lawyer told the AP, according to Al Jazeera. The reason for the raid was not disclosed; Falun Gong has long said it faces persecution tied to its opposition to the Chinese Communist Party.",
-      "date": "2026-12-12",
-      "sources": [
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york" }
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs" }
       ]
     }
   ],
   "india": [
     {
-      "title": "Modi opens four-nation tour with Czech strategic partnership, then pushes India-Canada reset",
-      "summary": "PM Modi and Czech PM Andrej Babis elevated ties to a strategic partnership in Prague, aiming to double trade and deepen defence, aerospace and drone cooperation. In Toronto, Modi urged India and Canada to \"dream together, deliver together,\" praising PM Mark Carney as ties recover from the 2023 rupture over Hardeep Singh Nijjar's killing, Indian Express reported.",
-      "date": "2026-12-12",
+      "title": "India and Canada sign $48 billion trade pact as Modi begins four-nation tour",
+      "summary": "India and Canada concluded CEPA trade talks after nine months, with Modi calling the pact a \"historic milestone\" in Ottawa, Indian Express reported. The deal, alongside a separate Cameco-India uranium supply agreement, comes as both sides work to fully repair ties strained since 2023 over the killing of Sikh separatist Hardeep Singh Nijjar.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/pm-narendra-modi-toronto-speech-india-canada-relations-mike-carney-11002452/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/" }
       ]
     },
     {
-      "title": "Assam's eviction drive back in focus after mob attack on police in Morigaon",
-      "summary": "Assam Police detained more than 50 people, including a panchayat member, over a December 8 mob attack on officers during a land-acquisition meeting for a proposed defence park in Morigaon's Nellie cluster, Indian Express reported. Police are examining a possible role for the Tablighi Jamaat, reviving scrutiny of the state's broader eviction campaign.",
-      "date": "2026-12-11",
+      "title": "Nearly 1,000 stranded travelers rescued from Zoji La in -25 degrees Celsius",
+      "summary": "Jammu and Kashmir police and the army rescued about 1,000 people stranded overnight at the Zoji La pass in temperatures of -25 degrees Celsius, in a roughly 10-hour operation, Indian Express reported. The high-altitude pass connecting Kashmir with Ladakh is prone to sudden snowstorms that strand travelers most winters.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/assam-morigaon-violence-eviction-drive-11002114/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/zoji-la-1000-people-stranded-rescue-jammu-and-kashmir-police-11003721/" }
       ]
     },
     {
-      "title": "Chhattisgarh drug ring supplied 20,000 people in the US for over a decade",
-      "summary": "India's Narcotics Control Bureau, working with the US DEA, arrested five people running an international pharmacy-drug smuggling operation from Chhattisgarh, led by a B.Tech graduate, that used the dark web and social media to supply roughly 20,000 US customers, accepting payment via hawala and cryptocurrency, Indian Express reported.",
-      "date": "2026-12-11",
+      "title": "India invites Sri Lanka's president as 2027 Republic Day chief guest",
+      "summary": "India invited Sri Lankan President Anura Kumara Dissanayake to be chief guest at the 2027 Republic Day parade, Indian Express reported -- a diplomatic gesture underscoring warmer ties between the two neighbors under Dissanayake's leftist government.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/chhattisgarh-us-drug-smuggling-racket-narcotics-control-bureau-11002130/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/sri-lankan-president-anura-kumara-dissanayake-invited-as-republic-day-chief-guest-11003676/" }
       ]
     },
     {
-      "title": "Haryana steps up Nipah surveillance after deaths linked to Telangana outbreak",
-      "summary": "Haryana issued a health advisory and increased monitoring after deaths among Sirsa residents who had recently returned from Telangana, where a Nipah virus outbreak tied to palm toddy consumption has been under investigation, The Hindu reported, extending a public-health scare beyond its original state.",
-      "date": "2026-12-12",
+      "title": "Norway sees stronger investment under India's $100 billion TEPA pact",
+      "summary": "Norway's ambassador said the Trade and Economic Partnership Agreement between India and four European nations is already drawing stronger maritime and energy investment, Indian Express reported, as India pursues parallel trade pacts with Canada, Norway's EFTA bloc and others this week.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-norway-green-strategic-partnership-investment-ambassador-may-elin-stener-11003325/" }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Chennai's escaped tiger still evades capture after first successful tranquilliser hit",
-      "body": "The tiger that escaped Tamil Nadu's Vandalur Zoo over a week ago remains free after forest officials finally landed a tranquilliser dart on Friday, with no apparent ill effects, Indian Express reported. The search entered its eighth day Saturday; officials believe the tiger is exhibiting cage-aversion behaviour, and the zoo has lost an estimated Rs 35 lakh in revenue.",
-      "date": "2026-12-12",
+      "headline": "Escaped Vandalur zoo tiger recaptured alive after eight-day hunt",
+      "body": "The tiger that escaped Chennai's Vandalur Zoo over a week ago was recaptured alive on Sunday, ending an eight-day search that cost the zoo an estimated Rs 35 lakh in lost revenue, Indian Express reported. Forest officials had struggled for days to tranquillize the animal, which showed signs of cage-aversion behavior.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-evades-capture-rs-35-lakh-loss-11002591/" }
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-recaptured-11003336/" }
       ]
     },
     {
-      "headline": "Ethel Caterham, world's oldest person, dies at 117",
-      "body": "Ethel Caterham, a British great-grandmother born August 21, 1909 who became the world's oldest living person in April 2025, has died at 117, The New York Times reported. She lived in a Surrey care home and had publicly credited her longevity to never arguing with anyone.",
-      "date": "2026-12-12",
+      "headline": "West Bengal's assembly votes to rename the state \"Paschim Banga\"",
+      "body": "West Bengal's legislative assembly passed a resolution to rename the state \"Paschim Banga\" in English and Hindi, following Kerala's rename to \"Keralam\" in August, The Hindu reported. The change still needs Parliament's approval under Article 3 of the constitution before it takes legal effect.",
+      "date": "2026-12-13",
       "sources": [
-        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html" }
+        { "name": "The Hindu", "url": "https://www.thehindu.com/elections/west-bengal-assembly/west-bengal-to-paschim-banga-new-name-old-politics/article71807592.ece" }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Today's border-systems story found that passport data for world leaders in six countries sat exposed for years because of basic, well-known web bugs -- no secret exploit, just nobody checking. Today's AI reading finds a similar pattern one level up: the AI industry's own safety body, the Frontier Model Forum, is writing the rules its members will be judged against, and even its best scorers hit only 35% on an independent safety tracker. Do you think self-policing by an industry (whether border agencies or AI labs) is a reasonable stopgap while better oversight gets built, or is it structurally doomed to under-catch exactly the failures that matter most? What would you need to see to trust either one more?",
+    "connection_question": "Today's AI reading describes platforms outsourcing content moderation to a handful of AI vendors built on the same few frontier models, with limited transparency into how decisions get made. Today's paper argues that the standard excuse for algorithmic secrecy -- that disclosure lets people game the system -- holds up in far fewer cases than companies claim, and is sometimes used to dodge accountability rather than prevent gaming. Where do you come down: is withholding how an AI moderation or decision system works ever a legitimate protection, or is it usually a shield? What would change your mind?",
     "connection_basis": [
-      { "title": "The passport data of world leaders was exposed by flaws in border systems", "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/" },
-      { "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?", "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work" }
+      { "title": "Can AI Make The Internet Safer? Vendors Think So. Human Rights Questions Remain", "url": "https://www.techpolicy.press/can-ai-make-the-internet-safer-vendors-think-so-human-rights-questions-remain/" },
+      { "title": "Strategic Games and Algorithmic Secrecy", "url": "https://arxiv.org/abs/2612.16831" }
     ],
-    "tags": ["ai-governance", "cybersecurity", "self-regulation", "trust"]
+    "tags": ["ai-governance", "algorithmic-accountability", "transparency", "content-moderation"]
   }
 }
