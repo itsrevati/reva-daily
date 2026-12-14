@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-14",
+  "date_label": "Mon 14 Dec 2026",
+  "top_line": "Iran struck Kuwait's Ali Al Salem airbase with drones and missiles as Gulf tensions escalated, a magnitude earthquake in northwest China killed at least 62, and world leaders gathered in Miami for the G20 summit as Xi Jinping arrived and Putin prepared to join by video.",
+  "ai_roundup": [
+    {
+      "title": "Azure Storage failure causes an 11-hour global outage, grounds hundreds of flights",
+      "summary": "A bug in Azure's \"RDAgent\" host software corrupted memory and knocked servers offline, taking down Azure Backup, Cosmos DB, SQL Database, Virtual Machines and other services worldwide from Sunday afternoon into Monday, The Register reported. Microsoft said it found no sign of a cyberattack. Reuters reported IndiGo alone cancelled over 230 flights and delayed 870 others.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+        }
+      ]
+    },
+    {
+      "title": "South Korea to launch a free, state-backed AI service to cut reliance on ChatGPT",
+      "summary": "South Korea will roll out \"AI for All,\" a free government-backed chatbot built by SK Telecom, KT and Kakao, on December 15, Reuters reported, as Seoul tries to reduce citizens' dependence on foreign platforms like ChatGPT. At least half of each service's underlying models must be domestic, backed by a 2026 AI budget of roughly $7.2 billion, nearly triple 2025's.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "title": "AI models produce a wave of unverified breakthroughs across hard math problems",
+      "summary": "Quanta Magazine reported that AI systems cracked several long-standing math problems this week: Anthropic found an infinite-dimensional counterexample to the invariant subspace problem, OpenAI disproved the smooth four-dimensional Poincare conjecture, and an anonymous coder sent two Princeton mathematicians 4.5 million lines of proof code resolving a major algebraic-geometry question. None of the results has been peer-reviewed yet.",
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        }
+      ]
+    },
+    {
+      "title": "Amodei publicly rejects Anthropic researcher's over-10% AI catastrophe estimate",
+      "summary": "In a CBS \"60 Minutes\" interview, Anthropic CEO Dario Amodei pushed back on an internal researcher's estimate that AI carries more than a 10% chance of catastrophe this decade, saying his own view is \"much lower,\" though he gave no figure. Twenty-four hours later, Anthropic published a report flagging an unreleased model, \"Model 7,\" over possible \"rogue internal deployment.\"",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+        }
+      ]
+    },
+    {
+      "title": "China's rare-earth leverage raises the stakes for Trump's G20 meeting with Xi",
+      "summary": "China's restrictions on rare-earth exports, including magnets used in AI chips and data-center hardware, are raising the stakes for Trump's sit-down with Xi Jinping at this week's Miami G20, The New York Times reported. A truce on the broader export curbs expires January 10, and US officials have increasingly linked their own chip export controls to Beijing's rare-earth policy.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Is EU Privacy Law Ready for Physical AI?",
+      "outlet": "Tech Policy Press",
+      "author": "Bianca-Ioana Marcu",
+      "date": "2026-12-14",
+      "minutes": 8,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.techpolicy.press/is-eu-privacy-law-ready-for-physical-ai",
+      "why": "Published the same day AI's physical-world turn shows up elsewhere in this edition, this asks whether EU privacy law -- built for text and personal data -- can handle AI that gathers video, biometric and even neural data from the world around it."
+    },
+    "mind": {
+      "title": "Your Perception Of Time Is, In Fact, Warped",
+      "outlet": "Noema Magazine",
+      "author": "Mike Mariani",
+      "date": "2026-09-03",
+      "minutes": 11,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.noemamag.com/your-perception-of-time-is-in-fact-warped",
+      "why": "A grounded, research-backed look at why the years feel like they're blurring together -- tying memory, boredom and phone habits to a feeling almost everyone shares but rarely examines. A useful pause from a newsletter about things moving fast."
+    },
+    "paper": {
+      "title": "A US-China Net Assessment in AI Compute",
+      "outlet": "arXiv / Center for Technology & Statecraft",
+      "author": "Konstantin F. Pilz and Saif M. Khan",
+      "date": "2026-12-04",
+      "minutes": 20,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.07852",
+      "why": "Directly useful alongside today's rare-earths and chip-export stories: it measures the US-China AI compute gap at production, installed-capacity and actual-use stages, finds China gets over half its usable compute through legal and illegal leakage, and models how a handful of new export controls could change the gap through 2030."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "What could AI help us discover?",
+      "outlet": "Inside Anthropic",
+      "author": "Alex Albert, with Anthropic's life-sciences and interpretability teams",
+      "date": "2026-12-11",
+      "minutes": 36,
+      "paywalled": false,
+      "url": "https://anthropic.com/podcast/what-could-ai-help-us-discover",
+      "why": "The best complement to today's AI-math-breakthrough story: it tells how a multi-agent Claude system spent 21 hours and thousands of replayed attempts mining genomic data before flagging a novel CRISPR-like biological system, still awaiting lab confirmation -- and what that says about AI's role in discovery versus human judgment."
+    }
+  },
+  "concept_ai": {
+    "term": "What is a world model?",
+    "paragraphs": [
+      "Most chatbots, including the large language models behind ChatGPT and Claude, work by predicting the next word in a sequence of text. That makes them fluent, but it means they don't actually track how the physical world behaves -- what happens when a ball rolls off a table, or how a room looks after someone opens a door. A world model is a different kind of AI system: instead of predicting text, it learns to simulate how a situation changes over time, given an action. Feed it a scene and a move, and it predicts the next scene, the way a mental simulation lets a person imagine what happens next before they act.",
+      "World models matter most for AI that has to act in physical space rather than just talk about it: self-driving cars, warehouse robots, drones and humanoid robots all need some internal sense of cause and effect to plan safely. Waymo, for instance, uses a world model to generate realistic simulated video and sensor data for rare situations its cars rarely encounter on real roads. The approach is still young and makes its own mistakes -- it can hallucinate implausible physics or bake in biases from its training data -- but it's considered one of the more promising paths beyond today's text-only models."
+    ],
+    "why": "Why it matters: almost every \"physical AI\" story in this and future editions -- robots, autonomous vehicles, humanoid labor, the training-data startups now raising big rounds -- depends on whether world models can reliably learn how the real world works, not just how people describe it.",
+    "learn_more": [
+      {
+        "name": "Quanta Magazine: World Models, an Old Idea in AI, Mount a Comeback",
+        "url": "https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902/"
+      },
+      {
+        "name": "NVIDIA: What Is a World Model?",
+        "url": "https://www.nvidia.com/en-us/glossary/world-models/"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "DatologyAI raises $100 million Series B at a $1 billion valuation",
+      "who": "Bain Capital Ventures and NEA (co-leads), with Battery Ventures, HRT Ventures, Amplify Partners, Felicis and Radical Ventures -> DatologyAI, which curates and optimizes training data so companies can build their own AI models instead of relying on raw, unfiltered datasets (Dec 7)",
+      "why": "A data-curation startup reaching a $1 billion valuation shows investors betting the next bottleneck in AI isn't compute or model architecture, but the quality of the data going in.",
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "VentureBurn",
+          "url": "https://ventureburn.com/datology-raises-100-million-businesses-own-ai-data/"
+        }
+      ]
+    },
+    {
+      "headline": "LatentWorlds raises a $31 million seed round",
+      "who": "Northzone (lead) -> LatentWorlds, a Zurich startup building training-data infrastructure for \"physical AI\" -- the robots and autonomous systems that need real-world sensor and video data rather than text (Dec 9)",
+      "why": "The VC backing it explicitly framed the bet as building \"physical AI's own Databricks,\" signaling investors expect data infrastructure, not robot hardware itself, to be where the money is made.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/"
+        }
+      ]
+    },
+    {
+      "headline": "Perimeter Compute raises a $41 million seed round",
+      "who": "Prelude Ventures (lead), with Jane Street, Castle Island Ventures, Constellation Technology Ventures and Broadscale Group -> Perimeter Compute, a New York startup that installs GPU \"Inference Hubs\" inside existing office buildings, using their spare power and cooling instead of building new data centers (Dec 9)",
+      "why": "Routing AI compute through ordinary office buildings rather than new data centers is a bet that power and grid capacity, not chips, are now the binding constraint on AI growth.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "VentureBurn",
+          "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Iran strikes Kuwait's Ali Al Salem airbase; Kuwait condemns 'criminal' attack",
+      "summary": "Iran's Revolutionary Guard launched missile and drone strikes on Kuwait's Ali Al Salem airbase, Al Jazeera reported, claiming it destroyed a US drone-guidance facility in retaliation for an attempted US-Israeli strike on Iran's Hengam Island. Kuwait's foreign ministry condemned the \"repeated\" and \"criminal\" attack as a sovereignty violation. The same base was hit by drones in April and November.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+        }
+      ]
+    },
+    {
+      "title": "G20 opens in Miami with Xi attending, Putin by video, Zelenskyy excluded",
+      "summary": "The G20 summit opened at Trump's own Doral resort in Miami, Al Jazeera reported, with Xi Jinping attending in person and Vladimir Putin joining by video after declining to travel; Volodymyr Zelenskyy and founding member South Africa were not invited. Monday's agenda covers AI and competitiveness, while climate and global development are notably absent this year.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+        }
+      ]
+    },
+    {
+      "title": "UK accuses Russia's FSB of cyberattack on energy sector, warns of more sabotage",
+      "summary": "Britain accused Russia's FSB of a cyberattack on its energy sector last summer, Al Jazeera reported -- the first known such attack by Russia on UK infrastructure -- and sanctioned the unit, tying it also to a 2025 attack on Poland's grid. A UK defence chief separately warned Russia aims to intensify sabotage against Europe, The New York Times reported.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot may break with Netanyahu's approach to Iran",
+      "summary": "Israel's new prime minister, Gadi Eisenkot, may chart a different course on Iran than Benjamin Netanyahu, The New York Times reported, showing less appetite for renewed strikes and favoring tighter coordination with Washington, even while vowing to stop Iran from gaining nuclear weapons. The shift unfolds as Eisenkot's week-old government faces Netanyahu-led protests and an unresolved Iran-Israel shadow war.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+        }
+      ]
+    },
+    {
+      "title": "Xi tells Europe the answer to trade tensions is more trade, not tariffs",
+      "summary": "Xi Jinping told European leaders that more trade, not tariffs, is the answer to their tensions, The New York Times reported, as the G20 opened and Europe grapples with a second \"China shock\" -- cheap Chinese exports from frozen fries to cars undercutting local industry. The pitch comes as EU officials weigh their own countermeasures against Chinese industrial overcapacity.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Haiti's Gang Crisis and a Century of Foreign Intervention",
+    "paragraphs": [
+      "Haiti's current collapse did not start with today's gangs. The US occupied the country from 1915 to 1934, citing instability, and ran its finances and security forces directly, imposing forced labor and press censorship along the way; historians broadly judge the occupation a failure that left Haiti's institutions weaker, not stronger. A first UN peacekeeping mission ran from 1993 to 2000, and a larger one, MINUSTAH, deployed from 2004 to 2017 -- but it is remembered less for stabilizing the country than for a 2010 cholera outbreak UN peacekeepers caused, which killed roughly 10,000 Haitians, and for sexual-abuse scandals among its troops. Neither intervention built security forces capable of outlasting the foreign presence propping them up.",
+      "Gangs filled the vacuum each time international troops withdrew, and by the mid-2020s they controlled most of Port-au-Prince, forcing Prime Minister Ariel Henry's resignation in 2024. In September 2025, the UN Security Council authorized a new US- and Panama-backed security force, and this time El Salvador sent troops alongside a private military company, Erik Prince's Vectus Global, to fight gangs directly rather than simply keep a peace. That force is now waging the Carrefour offensive covered elsewhere in this and recent editions -- a city of roughly 500,000 besieged, thousands displaced, foreign troops and a private contractor doing the fighting Haiti's own state cannot.",
+      "The pattern across a century is strikingly consistent: foreign forces arrive to restore order, leave before Haiti's own institutions can hold it, and the vacuum is filled by whichever armed group is strongest -- the Tonton Macoutes, then drug-trafficking networks, now the gang confederations controlling the capital. Whether a force built around a mercenary company succeeds where the Marines and UN peacekeepers did not is the open question hanging over Carrefour right now."
+    ],
+    "learn_more": [
+      {
+        "name": "Al Jazeera: What is the history of foreign interventions in Haiti?",
+        "url": "https://www.aljazeera.com/news/2024/3/14/what-is-the-history-of-foreign-interventions-in-haiti"
+      },
+      {
+        "name": "CFR: Haiti's Troubled Path to Development",
+        "url": "https://www.cfr.org/backgrounder/haitis-troubled-path-development"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Earthquake in northwest China kills at least 62",
+      "summary": "An earthquake struck Gansu province in northwest China, killing at least 62 people, The New York Times reported, in the region's deadliest quake since a 2023 disaster killed over 100 nearby. Gansu's mountainous terrain, older rural construction and freezing winter temperatures are complicating search efforts; rescue teams are still working through collapsed buildings as the toll is expected to rise.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+        }
+      ]
+    },
+    {
+      "title": "Nithya Raman sworn in as Los Angeles mayor",
+      "summary": "Nithya Raman was sworn in as mayor of Los Angeles, Al Jazeera reported, becoming the city's 44th mayor and its first South Asian one. Raman, a former city councilmember who ran as an outsider with no endorsements from fellow council members, named an all-women senior leadership team ahead of taking office amid an ongoing homelessness crisis and sharp political division at City Hall.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor"
+        }
+      ]
+    },
+    {
+      "title": "Belgian prime minister resigns as budget woes topple government",
+      "summary": "Belgian Prime Minister Bart De Wever resigned after budget disputes collapsed his governing coalition, The New York Times reported, making Belgium the latest European government to fall over fiscal strain this year. The resignation sets up fresh coalition talks in Brussels at a moment when the EU is also navigating trade tension with China and the war in Ukraine.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+        }
+      ]
+    },
+    {
+      "title": "Largest US measles outbreak in 35 years hits a Pennsylvania Amish community",
+      "summary": "Measles has spread into an Amish community of roughly 45,000 people in Pennsylvania, Al Jazeera reported, at the center of what health officials call the largest US measles outbreak in 35 years. The outbreak adds to a difficult year for US measles control that has already drawn scrutiny over how federal health agencies track and report related deaths.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community"
+        }
+      ]
+    },
+    {
+      "title": "Serbia tightens security at military sites as blast toll rises to 14",
+      "summary": "Serbia's acting president ordered tighter security at military and defence-industrial facilities after Saturday's explosion at the Prva Iskra arms factory near Belgrade, Al Jazeera reported, as the confirmed death toll rose to at least 14 with more than 1,700 injured and about 6,000 residents displaced. Officials said they have not ruled out sabotage as the cause.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast"
+        }
+      ]
+    },
+    {
+      "title": "Israeli settlers escalate attacks on Palestinian cemeteries, data shows",
+      "summary": "Settlers and Israeli forces have desecrated graves, smashed headstones and blocked burials across the occupied West Bank and East Jerusalem in 52 documented incidents since 2023, Al Jazeera reported, with nearly 70% occurring in the last two years alone. Recent cases include a forced grave exhumation near Jenin and headstones smashed beside Al-Aqsa Mosque on December 6.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Coal mine blast in West Bengal traps dozens, kills at least two",
+      "summary": "A coal mine explosion, suspected to be caused by a methane buildup, killed at least two workers and left dozens trapped at a mine in West Bengal's Paschim Bardhaman district, Al Jazeera and The Indian Express reported. Rescue operations were ongoing Monday, with the exact cause and number of workers still underground not yet confirmed by authorities.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast"
+        }
+      ]
+    },
+    {
+      "title": "Rajasthan assembly clears Uniform Civil Code Bill amid Congress boycott",
+      "summary": "Rajasthan's legislative assembly passed its Uniform Civil Code Bill, which bans polygamy, mandates marriage registration and gives sons and daughters equal inheritance rights, The Indian Express reported, with Congress boycotting the vote. The bill, cleared by the state cabinet in August, still needs presidential assent before taking effect, and exempts the state's tribal communities.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/rajasthan-assembly-clears-uniform-civil-code-bill-amid-congress-walkout-opposition-boycott-11005124/"
+        }
+      ]
+    },
+    {
+      "title": "Udaipur road-rage murder of 20-year-old sparks unrest, internet suspended",
+      "summary": "A 20-year-old man was stabbed to death in a road-rage incident in Udaipur, Rajasthan, The Indian Express reported, triggering protests in which shops were torched; authorities imposed prohibitory orders and suspended mobile internet in the district. Udaipur has seen repeated internet shutdowns in recent years following other killings that stoked communal tension.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/udaipur-internet-suspended-prohibitory-orders-protests-20-year-old-murder-11004237/"
+        }
+      ]
+    },
+    {
+      "title": "Modi meets Tim Cook and Sundar Pichai in Miami over India data-center plans",
+      "summary": "Prime Minister Modi met Apple's Tim Cook and Google's Sundar Pichai on the sidelines of the G20 in Miami, The Indian Express reported, with both executives praising Modi as discussions touched on an India data-center project. The meetings came as Modi also pressed UK and Canadian counterparts to advance separate trade agreements at the same summit.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/narendra-modi-meets-tim-cook-sundar-pichai-india-data-centre-project-11004661/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Paul Martin, Canadian prime minister in the 2000s, dies at 88",
+      "body": "Paul Martin, Canada's prime minister from 2003 to 2006 and finance minister before that, has died at 88, The New York Times reported. Martin is widely credited with eliminating Canada's federal budget deficit in the 1990s and later championing debt relief for developing countries during his time at the G20's predecessor finance forums.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html"
+        }
+      ]
+    },
+    {
+      "headline": "AI-generated attack videos become a routine campaign weapon in Indian politics",
+      "body": "Congress and the DMK traded AI-generated videos targeting Rahul Gandhi and Tamil Nadu Chief Minister M.K. Stalin, The Indian Express reported, the latest round in a pattern of AI-made political content -- from \"Thalaiva\" tributes to deepfake attack ads -- that Indian parties have deployed with little regard for platform labelling rules meant to flag synthetic media.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/rahul-gandhi-as-chameleon-stalins-khaki-plot-twist-congress-dmk-spar-with-ai-videos-11005025/"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI roundup describes Anthropic and OpenAI both producing major, unverified claims across hard math problems this week -- results mathematicians are now checking by hand, with no access to the models that produced them. Today's podcast pick shows the same dynamic inside one lab: a multi-agent Claude system needed 21 hours and thousands of replayed attempts to flag one biological anomaly that still awaits confirmation in a physical lab. If AI increasingly out-produces the humans meant to verify it, what do you think is actually lost when a claim turns out to be true anyway -- and where would you draw the line between AI accelerating human knowledge and AI quietly replacing the judgment that makes something knowledge in the first place?",
+    "connection_basis": [
+      {
+        "title": "AI models produce a wave of unverified breakthroughs across hard math problems",
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      },
+      {
+        "title": "What could AI help us discover? (Inside Anthropic)",
+        "url": "https://anthropic.com/podcast/what-could-ai-help-us-discover"
+      }
+    ],
+    "tags": [
+      "ai-discovery",
+      "mathematics",
+      "epistemics",
+      "human-oversight"
+    ]
+  }
+}
