@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-15",
+  "date_label": "Tue 15 Dec 2026",
+  "top_line": "World leaders wrapped the G20 summit in Miami with Trump and Xi holding talks as AI regulation dominated the final day, Qatar reported a third tanker hit in the Strait of Hormuz in weeks, India and the US announced a 'substantially concluded' trade deal, and rescuers in West Bengal raced to reach over 50 miners trapped 36 hours after a coal-mine blast.",
+  "ai_roundup": [
+    {
+      "title": "OpenAI launches Skydive, a faster ChatGPT computer-use agent",
+      "summary": "OpenAI rolled out Skydive, a speed upgrade to ChatGPT's computer-use agent on macOS, The Verge reported. Built on a new GPT-6.1 Terra model, it clicks through apps, edits files and browses the web 17 times faster than OpenAI's earlier computer-use tool, finishing tasks in a fraction of the time a human would take. Anthropic, Google and Microsoft offer similar agents.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ]
+    },
+    {
+      "title": "Google launches a free Gemini Agent, its third try at an AI assistant",
+      "summary": "Google began rolling out the Gemini Agent, a free, proactive assistant working across Gmail, Drive, Calendar and other apps in one continuous chat, Ars Technica reported. It launched Monday in the US, Canada, Australia and South Korea -- Google's third attempt at an agent product, after Spark flopped earlier this year and was folded into a \"Tasks\" feature in November.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ]
+    },
+    {
+      "title": "White House aides helped Trump publicly back Nvidia's Jensen Huang amid scrutiny",
+      "summary": "The New York Times reported that two White House aides played a role in helping Trump publicly reassure Nvidia about CEO Jensen Huang, as the company faces congressional scrutiny over chip-export and smuggling controls. Trump personally pushed Nvidia's board to reinstate Huang in November, calling him \"too big to fail\" for the US economy, after an earlier ouster attempt.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+        }
+      ]
+    },
+    {
+      "title": "Staying private lets OpenAI and insiders capture AI-boom wealth; few others can",
+      "summary": "Staying private as its valuation nears $500 billion lets OpenAI and a small circle of VCs and insiders capture AI-boom gains through secondary share sales, The New York Times reported, while ordinary investors are shut out until an eventual IPO. Sam Altman has said he will only take OpenAI public once he is confident in its safety decisions.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html"
+        }
+      ]
+    },
+    {
+      "title": "AI tops the agenda as G20's final day brings Trump-Xi talks and warnings of \"AI catastrophe\"",
+      "summary": "AI dominated the closing day of the G20 summit in Miami, where Trump and Xi Jinping held trade talks expected to touch on it, Al Jazeera reported, citing AP and Reuters. Trump pushed members to embrace \"superintelligence,\" Finland's Stubb warned of \"an AI catastrophe,\" and Canada's Carney called AI cyberattacks a \"crisis,\" proposing a global stability board.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
+      "outlet": "Tech Policy Press",
+      "author": "Justin Hendrix",
+      "date": "2026-12-13",
+      "minutes": 7,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
+      "why": "Lands the same week AI regulation was on the G20 agenda: lays out Senator Elissa Slotkin's push for a joint House-Senate AI committee and the early turf fights over who in Congress gets to write AI's rules."
+    },
+    "mind": {
+      "title": "Could AI Have Consciousness That Isn't Human-Like?",
+      "outlet": "Nautilus",
+      "author": "Kristen French, interviewing philosopher Peter Godfrey-Smith",
+      "date": "2026-09-21",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://nautil.us/could-ai-have-consciousness-that-isnt-human-like-1285156/",
+      "why": "A philosopher argues consciousness is tied to biological nervous systems, so today's language models almost certainly aren't conscious no matter how fluent they sound -- a useful, non-news counterweight to this week's AI-agent and AI-personhood stories."
+    },
+    "paper": {
+      "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+      "outlet": "arXiv",
+      "author": "Erik Hoel and Anthony Aguirre",
+      "date": "2026-11-30",
+      "minutes": 18,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.00121",
+      "why": "Directly useful alongside this week's agent launches: argues giving AI systems legal personhood or rights would create a \"rights monster\" that disempowers humans, and proposes mandatory human control and registration instead."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "AI researchers debate what we should do next -- Daniel Kokotajlo and Ege Erdil",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel, with Daniel Kokotajlo and Ege Erdil",
+      "date": "2026-11-27",
+      "minutes": 96,
+      "paywalled": false,
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "why": "Two serious AI forecasters -- one giving over 50% odds of human-level AI by 2029, the other 20% -- disagree hard on timelines but converge on needing real US-China coordination regardless, a good gut-check on how fast the field is actually moving."
+    }
+  },
+  "concept_ai": {
+    "term": "What is an AI agent (agentic AI)?",
+    "paragraphs": [
+      "Most AI people use day to day, like a chatbot answering a question, is \"generative\": it takes a prompt and produces an answer, then stops. An AI agent is built to keep going. Instead of a single response, it breaks a goal into steps, decides what to do next based on what just happened, and uses tools -- a web browser, a file system, a calendar, another piece of software -- to actually carry out those steps, checking its own progress along the way with only light human supervision.",
+      "That shift from talking to doing is why it matters right now: OpenAI's new Skydive and Google's new Gemini Agent, both in today's AI round-up, don't just describe how to book a flight or clean up a spreadsheet -- they click through the apps and do it. The catch is that autonomy compounds risk: a chatbot's mistake is a wrong sentence, but an agent's mistake can be a wrong email sent, a wrong purchase made, or a wrong file deleted, which is also why a market for agent-governance tools, like today's Runlayer funding round, is emerging almost as fast as the agents themselves."
+    ],
+    "why": "Why it matters: nearly every \"the AI did something for me\" story from here on, good or bad, will turn on how well an agent's autonomy was scoped and supervised, not on how fluent its writing sounds.",
+    "learn_more": [
+      {
+        "name": "IBM: What is agentic AI?",
+        "url": "https://www.ibm.com/think/topics/agentic-ai"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Discovery Loop raises a $1.2 billion seed round",
+      "who": "Radical Ventures and Khosla Ventures (co-leads), with Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and 200+ individual investors -> Discovery Loop, a public-benefit startup founded by ex-Google AI leaders Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le to automate scientific and engineering research (Dec 2)",
+      "why": "A startup with no product yet drawing $1.2 billion in its first round shows investors betting that AI-accelerated science, not another chatbot, is the next place to put outsized money.",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        }
+      ]
+    },
+    {
+      "headline": "ZaiNar raises $190 million at a $3.5 billion valuation",
+      "who": "Steve Jurvetson and IfMagic Ventures (co-leads), with Open Doors, General Innovation, Alpana and Wisdom Ventures -> ZaiNar, which turns existing 5G and Wi-Fi networks into centimeter-accurate location sensors for robots and equipment (Dec 10)",
+      "why": "A tripling of valuation in under a year shows investors betting physical AI needs shared location infrastructure as much as it needs better robots.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/"
+        }
+      ]
+    },
+    {
+      "headline": "Runlayer raises a $90 million Series B",
+      "who": "ICONIQ Capital (lead), with Headline, Khosla Ventures, Felicis, and personal checks from Microsoft's Satya Nadella and Mustafa Suleyman -> Runlayer, which sells software that governs what AI agents can access and do inside a company (Dec 10)",
+      "why": "As agentic AI goes mainstream -- see today's Skydive and Gemini Agent launches -- governing what those agents can touch is becoming a business of its own, with some of tech's biggest names personally betting on it.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Putin tells G20 by video that Russia \"was not invading\" Ukraine",
+      "summary": "Vladimir Putin told G20 leaders by video from Russia that \"this is not a matter of Russian troops invading Ukraine,\" invoking Ukrainians' right to self-determination under the UN Charter, Al Jazeera reported. He also said Western sanctions have caused \"deindustrialisation\" in Europe and claimed Russia's economy has grown 11.4 percent since 2022.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion"
+        }
+      ]
+    },
+    {
+      "title": "Qatari gas carrier hit by \"unidentified object\" in Strait of Hormuz, third incident in weeks",
+      "summary": "A Qatari liquefied-gas carrier, the Al Kharsaah, was struck by an unidentified object while transiting the Strait of Hormuz on Monday, Al Jazeera reported, citing operator Nakilat. No crew were injured. It is the third such incident involving a Qatari gas carrier in recent weeks, after an attack on the Umm Salal that Doha called a \"flagrant violation of international law.\"",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        }
+      ]
+    },
+    {
+      "title": "Israel launches Oct. 7 inquiry that could implicate Netanyahu",
+      "summary": "Israel's new government began a state inquiry into the October 7, 2023 attack, covering a decade of failures beforehand and the war's conduct, including former prime minister Benjamin Netanyahu's actions, The New York Times reported. Israel's Supreme Court will pick the panel, which is due to deliver an interim report within a year.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+        }
+      ]
+    },
+    {
+      "title": "Sudan's army claims about 150 RSF fighters killed in Nyala strike, unverified",
+      "summary": "Sudan's army struck a Rapid Support Forces training camp in Nyala, Darfur, late Monday; a senior army source told Al Jazeera at least 150 RSF fighters were killed, a claim the outlet said is unverified and which the RSF had not addressed. Eight Arab and Islamic states separately voiced \"deep concern\" over escalating fighting in Sudan's Blue Nile region.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+        }
+      ]
+    },
+    {
+      "title": "Colombia formally severs diplomatic ties with Cuba and Nicaragua",
+      "summary": "Colombian President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua, Al Jazeera reported, fulfilling a campaign pledge and marking a shift toward closer ties with Washington and away from governments he calls \"authoritarian.\" The move follows Ecuador and Costa Rica, which cut ties with Cuba earlier this year.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: The Strait of Hormuz as a Geopolitical Chokepoint",
+    "paragraphs": [
+      "The Strait of Hormuz is barely 21 nautical miles wide at its narrowest point, with shipping lanes just two miles wide in each direction, yet roughly a fifth to a third of the world's seaborne oil passes through it. Iran has threatened to close it on and off since the 1980s, when Iraqi and Iranian attacks on Gulf shipping during the Iran-Iraq War's \"Tanker War\" drew the US Navy into escorting Kuwaiti tankers. Despite the threats, Iran has never actually shut the strait for long: Iran's own oil exports depend on it too, and closing it would be a near-guaranteed trigger for direct US military retaliation.",
+      "This year's direct conflict between Iran, Israel and the US pushed the strait closer to that edge than it had been in decades -- shipping through it reportedly fell by as much as 90 percent at the fighting's peak, according to tracking firm Kpler. Open war has since cooled, but Iran has kept up a lower-grade campaign of harassment that lets it signal resolve without inviting a full response: suspected drone, mine or \"unidentified object\" strikes on tankers, including today's hit on a Qatari gas carrier, the third such incident in weeks, plus repeated strikes on Kuwait's Ali Al Salem airbase and a 24-month ban on ships that have visited Israeli ports.",
+      "The underlying vulnerability is structural, not just political: Saudi Arabia and the UAE built pipelines decades ago that let their oil bypass the strait entirely, but Qatar, Kuwait, Bahrain and Iraq have no such alternative, so a fight that is really between Iran, Israel and the US keeps landing on tankers and infrastructure belonging to Gulf states that are trying hard not to take sides."
+    ],
+    "learn_more": [
+      {
+        "name": "CFR: Strait of Hormuz: A U.S.-Iran Maritime Flash Point",
+        "url": "https://www.cfr.org/in-brief/strait-hormuz-us-iran-maritime-flash-point"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "G20 wraps with Trump-Xi talks as AI dominates summit's final day",
+      "summary": "The G20 summit's closing day at Trump's Doral resort featured a Trump-Xi meeting on trade expected to touch on AI, Al Jazeera reported, citing AP and Reuters. Trump pushed members to boost adoption of \"superintelligence,\" while UK Prime Minister Andy Burnham warned that losing public trust in AI is a risk and Finland's Stubb warned of \"an AI catastrophe.\"",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+        }
+      ]
+    },
+    {
+      "title": "China earthquake toll holds at 62 as thousands face freezing displacement",
+      "summary": "The death toll from northwest China's earthquake held at 62, Al Jazeera reported, as search-and-rescue work largely finished and the response shifted to relief. More than 7,000 people displaced by the quake in Gansu province are facing temperatures as low as -15 Celsius, with more snow forecast over the next three days.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
+        }
+      ]
+    },
+    {
+      "title": "Venezuela frees over 1,000 political prisoners in mass pardon",
+      "summary": "Interim President Delcy Rodriguez announced pardons covering more than 1,000 people, including over 300 who were in custody, Al Jazeera reported, with emotional reunions as political detainees were freed. The move comes amid continuing US-Venezuela tensions over the country's leadership.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon"
+        }
+      ]
+    },
+    {
+      "title": "Cuba's agriculture collapses as US sanctions cripple farms",
+      "summary": "The New York Times reported that Cuba's farm sector is collapsing under US sanctions and a fuel blockade, forcing farmers back to oxen and manual labor as tractors sit idle for lack of parts and fuel. Other reporting shows Cuba's vegetable production fell roughly 30 percent in a single year, with the country now importing about 70 percent of its food.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+        }
+      ]
+    },
+    {
+      "title": "Netanyahu mobilizes supporters against Israel's new Eisenkot government",
+      "summary": "Former prime minister Benjamin Netanyahu is urging right-wing Israelis to protest against Gadi Eisenkot's new government, Al Jazeera reported; weekend demonstrations in Tel Aviv turned violent, with more than 40 arrests and a mob surrounding an Arab party leader's home. Netanyahu reportedly told Eisenkot during the handover, \"we will set the streets on fire.\"",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "A second \"China shock\" -- fries, coffins, cars -- alarms Europe",
+      "summary": "Cheap Chinese exports, from frozen fries and coffins to electric cars, are triggering a second \"China shock\" across Europe, The New York Times reported, as EU officials weigh countermeasures against Chinese industrial overcapacity. The alarm formed the backdrop for this week's G20 talks, where Xi Jinping urged European leaders to answer trade tensions with more trade, not tariffs.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Coal mine blast in West Bengal: at least 50 miners trapped 36 hours on",
+      "summary": "A methane explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, killed at least three people and left roughly 50 miners trapped some 36 hours later, Al Jazeera reported. Rescuers have advanced only 1,190 of the roughly 3,000 metres needed to reach them, slowed by toxic gas, heat and debris, and have yet to make contact with those still underground.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+        }
+      ]
+    },
+    {
+      "title": "India and US announce \"substantial conclusion\" of trade deal, but text remains unsigned",
+      "summary": "Trump and Modi announced in Florida that India and the US had reached a \"substantial conclusion\" on an interim trade deal, The Hindu reported, but Indian Express reported the legal text is still unsigned, with finalisation tied to an ongoing US Section 301 investigation. Congress's Rahul Gandhi called the announcement \"trading India's future for a photo-op.\"",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/"
+        }
+      ]
+    },
+    {
+      "title": "India and EU to formally sign \"mother of all\" free-trade deal in Brussels",
+      "summary": "India and the European Union are set to formally sign their free-trade agreement in Brussels on Wednesday, Indian Express reported, nearly a year after the two sides concluded negotiations in New Delhi. Billed as the \"mother of all deals\" and covering a market of roughly 2 billion people, the pact still needs ratification from EU member states and the European Parliament.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/"
+        }
+      ]
+    },
+    {
+      "title": "Andhra man dies on Russian military deployment after being sent out with a fever",
+      "summary": "An Andhra Pradesh man died while serving with Russia's military after being sent on patrol despite having a fever, Indian Express reported, spotlighting the risks facing Indians recruited into Russia's armed forces. Similar recruitment and casualty cases involving Indian nationals have surfaced periodically since the war in Ukraine began.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/andhra-man-dies-on-russian-frontline-after-being-sent-on-patrol-despite-fever-11006385/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Warren Buffett's will reveals $100m for his wife, most of his fortune to philanthropy",
+      "body": "Buffett, who died December 1 at 96 with an estimated $160 billion fortune mostly in Berkshire Hathaway shares, left $100 million to his wife Astrid, $20 million each to his three children, and the bulk of his estate to the new Buffett Family Foundation and the Susan Thompson Buffett Foundation, Al Jazeera reported. He also left $25 million to a muscular-dystrophy charity and $100,000 to each long-tenured Berkshire headquarters employee.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed"
+        }
+      ]
+    },
+    {
+      "headline": "Raoni Metuktire, Amazonian chief who fought to protect Indigenous land, dies at 94",
+      "body": "The Kayapo leader, who had been receiving palliative care since a cancer diagnosis in September, has died, The New York Times reported. Brazilian President Lula visited him in November as the government recognized his people's ancestral land as Indigenous territory, a decision his grandson called one of Raoni's final wishes.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI round-up covers OpenAI's Skydive and Google's Gemini Agent, both pushing AI from chatting to directly acting on your computer and your accounts with only light supervision. Today's paper pick argues that giving any such AI system legal personhood would create a 'rights monster' that could shield its operators from accountability, precisely because the system itself can't bear responsibility the way a person can. If agentic AI keeps taking more autonomous, consequential actions on people's behalf, who do you think should bear legal responsibility when it goes wrong -- and does the law already have a good answer, or are we flying blind?",
+    "connection_basis": [
+      {
+        "title": "OpenAI launches Skydive, a faster ChatGPT computer-use agent",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      },
+      {
+        "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+        "url": "https://arxiv.org/abs/2612.00121"
+      }
+    ],
+    "tags": [
+      "ai-agents",
+      "ai-personhood",
+      "accountability",
+      "ai-governance"
+    ]
+  }
+}
