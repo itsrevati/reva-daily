@@ -1,157 +1,137 @@
 {
-  "date": "2026-12-15",
-  "date_label": "Tue 15 Dec 2026",
-  "top_line": "World leaders wrapped the G20 summit in Miami with Trump and Xi holding talks as AI regulation dominated the final day, Qatar reported a third tanker hit in the Strait of Hormuz in weeks, India and the US announced a 'substantially concluded' trade deal, and rescuers in West Bengal raced to reach over 50 miners trapped 36 hours after a coal-mine blast.",
+  "date": "2026-12-16",
+  "date_label": "Wed 16 Dec 2026",
+  "top_line": "The G20 summit in Miami ended with Trump excluding and criticizing Zelenskyy while quietly dining with Xi, Russia and Ukraine carried out the war's largest prisoner swap, and West Bengal's coal mine blast toll rose to at least 18 in India's worst mining disaster in decades.",
   "ai_roundup": [
     {
-      "title": "OpenAI launches Skydive, a faster ChatGPT computer-use agent",
-      "summary": "OpenAI rolled out Skydive, a speed upgrade to ChatGPT's computer-use agent on macOS, The Verge reported. Built on a new GPT-6.1 Terra model, it clicks through apps, edits files and browses the web 17 times faster than OpenAI's earlier computer-use tool, finishing tasks in a fraction of the time a human would take. Anthropic, Google and Microsoft offer similar agents.",
-      "date": "2026-12-14",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-        }
-      ]
-    },
-    {
-      "title": "Google launches a free Gemini Agent, its third try at an AI assistant",
-      "summary": "Google began rolling out the Gemini Agent, a free, proactive assistant working across Gmail, Drive, Calendar and other apps in one continuous chat, Ars Technica reported. It launched Monday in the US, Canada, Australia and South Korea -- Google's third attempt at an agent product, after Spark flopped earlier this year and was folded into a \"Tasks\" feature in November.",
-      "date": "2026-12-14",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
-        }
-      ]
-    },
-    {
-      "title": "White House aides helped Trump publicly back Nvidia's Jensen Huang amid scrutiny",
-      "summary": "The New York Times reported that two White House aides played a role in helping Trump publicly reassure Nvidia about CEO Jensen Huang, as the company faces congressional scrutiny over chip-export and smuggling controls. Trump personally pushed Nvidia's board to reinstate Huang in November, calling him \"too big to fail\" for the US economy, after an earlier ouster attempt.",
-      "date": "2026-12-14",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
-        }
-      ]
-    },
-    {
-      "title": "Staying private lets OpenAI and insiders capture AI-boom wealth; few others can",
-      "summary": "Staying private as its valuation nears $500 billion lets OpenAI and a small circle of VCs and insiders capture AI-boom gains through secondary share sales, The New York Times reported, while ordinary investors are shut out until an eventual IPO. Sam Altman has said he will only take OpenAI public once he is confident in its safety decisions.",
-      "date": "2026-12-14",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html"
-        }
-      ]
-    },
-    {
-      "title": "AI tops the agenda as G20's final day brings Trump-Xi talks and warnings of \"AI catastrophe\"",
-      "summary": "AI dominated the closing day of the G20 summit in Miami, where Trump and Xi Jinping held trade talks expected to touch on it, Al Jazeera reported, citing AP and Reuters. Trump pushed members to embrace \"superintelligence,\" Finland's Stubb warned of \"an AI catastrophe,\" and Canada's Carney called AI cyberattacks a \"crisis,\" proposing a global stability board.",
+      "title": "The New York Times signs expanded AI licensing deal with Google",
+      "summary": "The Times signed an expanded multiyear licensing deal with Google on Tuesday, letting Gemini show summaries and excerpts of its reporting and, per people familiar with the talks, train on its content, The Verge reported. It builds on a 2023 pact and follows the Times' 2025 Amazon deal, even as it keeps suing OpenAI and Microsoft over alleged unauthorized use.",
       "date": "2026-12-15",
       "sources": [
         {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ]
+    },
+    {
+      "title": "Argentina's Milei rejects AI regulation at G20, backs Trump's hands-off approach",
+      "summary": "Argentina's President Javier Milei rejected calls for AI regulation at the G20 summit in Miami, aligning with the Trump administration's push for a light-touch approach, Al Jazeera reported. Milei has pitched Argentina as a deregulated AI investment hub, while other G20 leaders pressed for stricter guardrails -- underscoring sharp divisions over who gets to set the rules for AI's growth.",
+      "date": "2026-12-16",
+      "sources": [
+        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance"
+        }
+      ]
+    },
+    {
+      "title": "Australia links AI to surging cyberattacks, presses tech CEOs for help",
+      "summary": "Australian PM Anthony Albanese said cyberattacks are now attempted every six minutes as AI-enabled hacking tools spread, pressing OpenAI, Anthropic and Google executives for closer cooperation with Australian security agencies, SCMP and Al Jazeera reported. Woolworths, Bunnings and David Jones were among those hit; Albanese plans to legislate AI standards requiring human control in 2027.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+          "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+        }
+      ]
+    },
+    {
+      "title": "Wikipedia's hardware bill triples to $13 million as AI strains its servers",
+      "summary": "The Wikimedia Foundation's hardware costs have tripled over the past year to roughly $13 million, driven by a global shortage of memory chips and processors that AI data centers are soaking up, alongside heavy AI-scraper traffic, Ars Technica reported. The nonprofit warned the jump carries \"far-reaching implications\" for its budget, though it hasn't said which projects could be cut.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+        }
+      ]
+    },
+    {
+      "title": "Mathematicians independently confirm Claude-assisted Riemann Hypothesis proof compiles",
+      "summary": "Anthropic mathematician Levent Alpoge's claim that he and Claude proved the generalized Riemann Hypothesis -- posted November 20 as Lean-verified code -- has held up under outside scrutiny: MIT's Andrew Sutherland independently compiled the proof and confirmed it matches the intended theorems, Scientific American reported. Full human understanding will take longer; mathematicians call it potentially transformative if it holds.",
+      "date": "2026-11-21",
+      "sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
         }
       ]
     }
   ],
   "reading": {
     "ai": {
-      "title": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
-      "outlet": "Tech Policy Press",
-      "author": "Justin Hendrix",
-      "date": "2026-12-13",
-      "minutes": 7,
+      "title": "The most misunderstood graph in AI just got a major update",
+      "outlet": "MIT Technology Review",
+      "author": "Grace Huckins",
+      "date": "2026-11-20",
+      "minutes": 9,
       "paywalled": false,
       "substack": false,
-      "url": "https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
-      "why": "Lands the same week AI regulation was on the G20 agenda: lays out Senator Elissa Slotkin's push for a joint House-Senate AI committee and the early turf fights over who in Congress gets to write AI's rules."
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-AI-just-got-a-major-update/",
+      "why": "METR's widely-shared \"time horizon\" graph showed AI capability doubling every four months; this update adds judgment-heavy, open-ended tasks and finds AI still lags humans at them even as it crushes conventional coding benchmarks -- sharp context for today's Odd Lots debate over whether AI capability is actually translating into economic results yet."
     },
     "mind": {
-      "title": "Could AI Have Consciousness That Isn't Human-Like?",
-      "outlet": "Nautilus",
-      "author": "Kristen French, interviewing philosopher Peter Godfrey-Smith",
-      "date": "2026-09-21",
-      "minutes": 10,
+      "title": "A Wikipedia of Alternative Facts?",
+      "outlet": "Noema Magazine",
+      "author": "Claire Wilmot",
+      "date": "2026-12-02",
+      "minutes": 14,
       "paywalled": false,
       "substack": false,
-      "url": "https://nautil.us/could-ai-have-consciousness-that-isnt-human-like-1285156/",
-      "why": "A philosopher argues consciousness is tied to biological nervous systems, so today's language models almost certainly aren't conscious no matter how fluent they sound -- a useful, non-news counterweight to this week's AI-agent and AI-personhood stories."
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts/",
+      "why": "A deeply reported look at the fight over Wikipedia's neutrality -- from its contested \"Gaza genocide\" page to Musk's Grokipedia and Larry Sanger's push for rival \"epistemic frameworks\" -- that asks whether the shared factual baseline the internet was built on can survive a politicized assault on who gets to verify truth."
     },
     "paper": {
-      "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
-      "outlet": "arXiv",
-      "author": "Erik Hoel and Anthony Aguirre",
-      "date": "2026-11-30",
-      "minutes": 18,
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "outlet": "Stanford Digital Economy Lab",
+      "author": "Erik Brynjolfsson, Bharat Chandar and Ruyu Chen",
+      "date": "2026-08-12",
+      "minutes": 15,
       "paywalled": false,
       "substack": false,
-      "url": "https://arxiv.org/abs/2612.00121",
-      "why": "Directly useful alongside this week's agent launches: argues giving AI systems legal personhood or rights would create a \"rights monster\" that disempowers humans, and proposes mandatory human control and registration instead."
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+      "why": "Using payroll data on millions of US workers, this finds no broad AI-driven job losses but a growing 19% employment gap for 22-25-year-olds in AI-exposed occupations, concentrated in roles where AI automates rather than complements tasks -- a concrete, plain-English counterpoint to today's Odd Lots debate about whether AI is actually changing the economy yet."
     },
     "media": {
       "kind": "Podcast",
-      "title": "AI researchers debate what we should do next -- Daniel Kokotajlo and Ege Erdil",
-      "outlet": "Dwarkesh Podcast",
-      "author": "Dwarkesh Patel, with Daniel Kokotajlo and Ege Erdil",
-      "date": "2026-11-27",
-      "minutes": 96,
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "outlet": "Odd Lots (Bloomberg)",
+      "author": "Ezra Klein, with hosts Joe Weisenthal and Tracy Alloway",
+      "date": "2026-12-03",
+      "minutes": 45,
       "paywalled": false,
-      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "why": "Two serious AI forecasters -- one giving over 50% odds of human-level AI by 2029, the other 20% -- disagree hard on timelines but converge on needing real US-China coordination regardless, a good gut-check on how fast the field is actually moving."
+      "url": "https://247wallst.com/cards/the-bull-case-for-ai-capex-assumes-capability-converts-into-nvda-podcast-episode-01m8xnqad5mddj0h45zn2gmy2g",
+      "why": "Klein argues AI capability doesn't automatically become economic productivity -- a model could solve the Riemann Hypothesis and it would barely register -- because progress depends on changing the slow-moving physical and regulatory world, pointing to AlphaFold's still-empty drug pipeline. Essential friction for the AI-capex boom running through today's edition."
     }
   },
   "concept_ai": {
-    "term": "What is an AI agent (agentic AI)?",
+    "term": "What is an embedding?",
     "paragraphs": [
-      "Most AI people use day to day, like a chatbot answering a question, is \"generative\": it takes a prompt and produces an answer, then stops. An AI agent is built to keep going. Instead of a single response, it breaks a goal into steps, decides what to do next based on what just happened, and uses tools -- a web browser, a file system, a calendar, another piece of software -- to actually carry out those steps, checking its own progress along the way with only light human supervision.",
-      "That shift from talking to doing is why it matters right now: OpenAI's new Skydive and Google's new Gemini Agent, both in today's AI round-up, don't just describe how to book a flight or clean up a spreadsheet -- they click through the apps and do it. The catch is that autonomy compounds risk: a chatbot's mistake is a wrong sentence, but an agent's mistake can be a wrong email sent, a wrong purchase made, or a wrong file deleted, which is also why a market for agent-governance tools, like today's Runlayer funding round, is emerging almost as fast as the agents themselves."
+      "When an AI model works with words, images or sounds, it first has to turn them into numbers -- that's what an embedding is. An embedding is a long list of numbers (a \"vector\") that represents the meaning of something in a way a computer can do math on. Crucially, the model learns to place similar things near each other in this numerical space: the embeddings for \"dog\" and \"puppy\" end up close together, while \"dog\" and \"umbrella\" end up far apart. The same trick works across whole sentences, documents or images, not just single words.",
+      "Embeddings are the quiet workhorse behind most modern AI products. A search engine or chatbot that \"remembers\" earlier context, a recommendation system that finds songs similar to ones you like, or a fraud-detection tool spotting an unusual transaction are all, under the hood, comparing embeddings to find what's nearby in that numerical space. Large language models convert every word of a prompt into an embedding before doing anything else with it. But embeddings aren't fact-checkers -- two pieces of text can sit close together numerically while disagreeing about an important detail, which is one reason AI search tools can sound confident while still getting things wrong."
     ],
-    "why": "Why it matters: nearly every \"the AI did something for me\" story from here on, good or bad, will turn on how well an agent's autonomy was scoped and supervised, not on how fluent its writing sounds.",
+    "why": "Why it matters: embeddings are the basic unit nearly every other AI concept in this newsletter builds on -- from how chatbots retrieve information to how recommendation and fraud-detection systems work -- so understanding them makes the rest of the AI stack easier to follow.",
     "learn_more": [
       {
-        "name": "IBM: What is agentic AI?",
-        "url": "https://www.ibm.com/think/topics/agentic-ai"
+        "name": "IBM: What is embedding?",
+        "url": "https://www.ibm.com/topics/embedding"
+      },
+      {
+        "name": "AWS: What are Embeddings in Machine Learning?",
+        "url": "https://aws.amazon.com/what-is/embeddings/"
       }
     ]
   },
   "big_moves": [
     {
-      "headline": "Discovery Loop raises a $1.2 billion seed round",
-      "who": "Radical Ventures and Khosla Ventures (co-leads), with Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and 200+ individual investors -> Discovery Loop, a public-benefit startup founded by ex-Google AI leaders Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le to automate scientific and engineering research (Dec 2)",
-      "why": "A startup with no product yet drawing $1.2 billion in its first round shows investors betting that AI-accelerated science, not another chatbot, is the next place to put outsized money.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-        }
-      ]
-    },
-    {
-      "headline": "ZaiNar raises $190 million at a $3.5 billion valuation",
-      "who": "Steve Jurvetson and IfMagic Ventures (co-leads), with Open Doors, General Innovation, Alpana and Wisdom Ventures -> ZaiNar, which turns existing 5G and Wi-Fi networks into centimeter-accurate location sensors for robots and equipment (Dec 10)",
-      "why": "A tripling of valuation in under a year shows investors betting physical AI needs shared location infrastructure as much as it needs better robots.",
-      "date": "2026-12-10",
-      "sources": [
-        {
-          "name": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/"
-        }
-      ]
-    },
-    {
-      "headline": "Runlayer raises a $90 million Series B",
-      "who": "ICONIQ Capital (lead), with Headline, Khosla Ventures, Felicis, and personal checks from Microsoft's Satya Nadella and Mustafa Suleyman -> Runlayer, which sells software that governs what AI agents can access and do inside a company (Dec 10)",
-      "why": "As agentic AI goes mainstream -- see today's Skydive and Gemini Agent launches -- governing what those agents can touch is becoming a business of its own, with some of tech's biggest names personally betting on it.",
+      "headline": "Runlayer raises $90 million Series B, with Satya Nadella and Mustafa Suleyman investing personally",
+      "who": "ICONIQ (lead), with Satya Nadella, Mustafa Suleyman and Jeff Weiner investing personally, plus Headline, Khosla Ventures and Felicis -> Runlayer, a startup that helps enterprises govern and secure autonomous AI agents (Dec 10)",
+      "why": "Microsoft's own CEO and AI chief personally backing a rival to Microsoft's in-house Agent 365 product signals how seriously insiders take the risk of ungoverned AI agents inside companies -- even when it means hedging against their employer's own offering.",
       "date": "2026-12-10",
       "sources": [
         {
@@ -159,242 +139,257 @@
           "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
         }
       ]
+    },
+    {
+      "headline": "World Mechanics launches with $30 million to make robot AI interpretable",
+      "who": "Andreessen Horowitz (lead), with Radical Ventures and Laude Ventures -> World Mechanics, a new AI research lab applying interpretability techniques to the neural networks that control robots and other physical systems (Dec 9)",
+      "why": "As robots and self-driving systems move from labs into daily life, investors are betting that understanding why a physical-AI system makes a decision -- not just that it works -- will matter as much as raw capability once something goes wrong.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/world-mechanics-raises-30m-pre-seed-for-physical-ai-interpretability/"
+        }
+      ]
     }
   ],
   "geo_roundup": [
     {
-      "title": "Putin tells G20 by video that Russia \"was not invading\" Ukraine",
-      "summary": "Vladimir Putin told G20 leaders by video from Russia that \"this is not a matter of Russian troops invading Ukraine,\" invoking Ukrainians' right to self-determination under the UN Charter, Al Jazeera reported. He also said Western sanctions have caused \"deindustrialisation\" in Europe and claimed Russia's economy has grown 11.4 percent since 2022.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion"
-        }
-      ]
-    },
-    {
-      "title": "Qatari gas carrier hit by \"unidentified object\" in Strait of Hormuz, third incident in weeks",
-      "summary": "A Qatari liquefied-gas carrier, the Al Kharsaah, was struck by an unidentified object while transiting the Strait of Hormuz on Monday, Al Jazeera reported, citing operator Nakilat. No crew were injured. It is the third such incident involving a Qatari gas carrier in recent weeks, after an attack on the Umm Salal that Doha called a \"flagrant violation of international law.\"",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
-        }
-      ]
-    },
-    {
-      "title": "Israel launches Oct. 7 inquiry that could implicate Netanyahu",
-      "summary": "Israel's new government began a state inquiry into the October 7, 2023 attack, covering a decade of failures beforehand and the war's conduct, including former prime minister Benjamin Netanyahu's actions, The New York Times reported. Israel's Supreme Court will pick the panel, which is due to deliver an interim report within a year.",
-      "date": "2026-12-14",
+      "title": "G20 summit ends in Miami with low-key Trump-Xi dinner, Zelenskyy excluded",
+      "summary": "The G20 summit at Trump's Doral resort wrapped up with a low-key Trump-Xi dinner reciprocating last month's Shenzhen meeting; officials played down expectations and no major deals were announced, The New York Times reported. Volodymyr Zelenskyy was again excluded -- Trump said Ukraine \"is not a member of the G20\" -- as the war's fate overshadowed the gathering.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
         }
       ]
     },
     {
-      "title": "Sudan's army claims about 150 RSF fighters killed in Nyala strike, unverified",
-      "summary": "Sudan's army struck a Rapid Support Forces training camp in Nyala, Darfur, late Monday; a senior army source told Al Jazeera at least 150 RSF fighters were killed, a claim the outlet said is unverified and which the RSF had not addressed. Eight Arab and Islamic states separately voiced \"deep concern\" over escalating fighting in Sudan's Blue Nile region.",
-      "date": "2026-12-15",
+      "title": "Russia and Ukraine carry out the war's largest prisoner swap",
+      "summary": "Russia and Ukraine each freed 500 prisoners of war on the swap's first day, with a total of 3,404 people -- 1,702 from each side -- expected home by Wednesday in the war's largest exchange yet, Al Jazeera reported. The deal, brokered during US-mediated talks in Abu Dhabi, proceeded even as Russia kept striking Ukrainian infrastructure.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
         }
       ]
     },
     {
-      "title": "Colombia formally severs diplomatic ties with Cuba and Nicaragua",
-      "summary": "Colombian President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua, Al Jazeera reported, fulfilling a campaign pledge and marking a shift toward closer ties with Washington and away from governments he calls \"authoritarian.\" The move follows Ecuador and Costa Rica, which cut ties with Cuba earlier this year.",
-      "date": "2026-12-15",
+      "title": "Igor Dodik, 37, becomes youngest-ever PM of Bosnia's Republika Srpska",
+      "summary": "Bosnian Serb lawmakers elected Igor Dodik, 37, prime minister of Republika Srpska on Tuesday, the entity's youngest-ever premier, two months after his father Milorad Dodik was barred from office under a 2025 court ruling, Al Jazeera reported. Milorad, who led RS politics for nearly 20 years and still heads the ruling SNSD party, watched the vote from the front row.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua"
+          "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster"
+        }
+      ]
+    },
+    {
+      "title": "US tightens economic squeeze on Cuba as agriculture collapses",
+      "summary": "Washington's push for what Trump has called a \"friendly takeover\" of Cuba is deepening, with US sanctions and an oil embargo driving the island's worst economic crisis in decades, The New York Times reported. Cuban agriculture output has fallen by more than half since 2018, economists say, as food shortages mount and Havana faces growing pressure to cede economic ground.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html"
+        }
+      ]
+    },
+    {
+      "title": "Three Salvadoran soldiers killed in Haiti's anti-gang offensive",
+      "summary": "Three Salvadoran soldiers were killed in Haiti amid the ongoing offensive against gangs controlling much of Port-au-Prince, Al Jazeera reported -- the first such losses since El Salvador deployed troops alongside Erik Prince's Vectus Global and a US-backed security force. The deaths mark a costly turn in the Carrefour campaign, which has already displaced tens of thousands of residents.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
         }
       ]
     }
   ],
   "geo_concept": {
-    "title": "Concept in Review: The Strait of Hormuz as a Geopolitical Chokepoint",
+    "title": "Concept in Review: The Dayton Accords and Bosnia's Frozen Ethnic Partition",
     "paragraphs": [
-      "The Strait of Hormuz is barely 21 nautical miles wide at its narrowest point, with shipping lanes just two miles wide in each direction, yet roughly a fifth to a third of the world's seaborne oil passes through it. Iran has threatened to close it on and off since the 1980s, when Iraqi and Iranian attacks on Gulf shipping during the Iran-Iraq War's \"Tanker War\" drew the US Navy into escorting Kuwaiti tankers. Despite the threats, Iran has never actually shut the strait for long: Iran's own oil exports depend on it too, and closing it would be a near-guaranteed trigger for direct US military retaliation.",
-      "This year's direct conflict between Iran, Israel and the US pushed the strait closer to that edge than it had been in decades -- shipping through it reportedly fell by as much as 90 percent at the fighting's peak, according to tracking firm Kpler. Open war has since cooled, but Iran has kept up a lower-grade campaign of harassment that lets it signal resolve without inviting a full response: suspected drone, mine or \"unidentified object\" strikes on tankers, including today's hit on a Qatari gas carrier, the third such incident in weeks, plus repeated strikes on Kuwait's Ali Al Salem airbase and a 24-month ban on ships that have visited Israeli ports.",
-      "The underlying vulnerability is structural, not just political: Saudi Arabia and the UAE built pipelines decades ago that let their oil bypass the strait entirely, but Qatar, Kuwait, Bahrain and Iraq have no such alternative, so a fight that is really between Iran, Israel and the US keeps landing on tankers and infrastructure belonging to Gulf states that are trying hard not to take sides."
+      "Today's news that Igor Dodik became the youngest-ever prime minister of Republika Srpska traces back to a peace deal struck 31 years ago this week. After nearly four years of war marked by the siege of Sarajevo and the Srebrenica genocide, US-brokered talks at Wright-Patterson Air Force Base produced the Dayton Agreement, initialed in November 1995 and signed in Paris on December 14, 1995. To end the fighting, Dayton split Bosnia and Herzegovina into two largely self-governing entities along the lines each side already held: the Federation of Bosnia and Herzegovina (roughly 51% of the territory, mostly Bosniaks and Croats) and Republika Srpska (49%, mostly Bosnian Serbs), loosely bound by a weak central state.",
+      "Critics have argued almost since the ink dried that Dayton's territorial logic rewarded wartime conquest -- Republika Srpska's borders roughly match the areas ethnically cleansed of Bosniaks during the war -- and that dividing the country to stop the killing also froze ethnic division into its constitution. An internationally appointed High Representative was given sweeping powers to override local officials, which Bosnian Serb leaders have long resented as a check on RS's autonomy. Milorad Dodik, RS president and prime minister across three decades, built his career on testing those limits, repeatedly threatening referendums on secession before a 2025 court ruling and international sanctions curtailed his own political career.",
+      "Igor Dodik's rise -- at 37, with a cabinet averaging 45 -- is widely read as the family's way of staying in power despite that ruling, not a generational break from it: his father watched the confirmation vote from the front row and called it \"my pride and my victory.\" Three decades on, Dayton's basic trade-off is unresolved: the deal that stopped a war by dividing a country along ethnic lines is the same deal many Bosnians say has prevented that country from ever fully becoming one."
     ],
     "learn_more": [
       {
-        "name": "CFR: Strait of Hormuz: A U.S.-Iran Maritime Flash Point",
-        "url": "https://www.cfr.org/in-brief/strait-hormuz-us-iran-maritime-flash-point"
+        "name": "Al Jazeera: Bosnia: 25 years since Dayton Accords, divisive politics live on",
+        "url": "https://www.aljazeera.com/news/2020/11/20/dayton-25-years"
+      },
+      {
+        "name": "Office of the High Representative: The Dayton Peace Agreement",
+        "url": "https://www.ohr.int/dayton-peace-agreement/"
       }
     ]
   },
   "world": [
     {
-      "title": "G20 wraps with Trump-Xi talks as AI dominates summit's final day",
-      "summary": "The G20 summit's closing day at Trump's Doral resort featured a Trump-Xi meeting on trade expected to touch on AI, Al Jazeera reported, citing AP and Reuters. Trump pushed members to boost adoption of \"superintelligence,\" while UK Prime Minister Andy Burnham warned that losing public trust in AI is a risk and Finland's Stubb warned of \"an AI catastrophe.\"",
-      "date": "2026-12-15",
+      "title": "Thousands attend funeral rites for Thailand's Queen Mother Sirikit",
+      "summary": "Thousands gathered in Bangkok for the cremation rites of Queen Mother Sirikit, Al Jazeera reported, closing a mourning period for the widow of the late King Bhumibol Adulyadej. Sirikit was a revered figure in Thai public life for more than six decades, and her death marks the end of a major chapter in the modern Thai monarchy's history.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+          "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites"
         }
       ]
     },
     {
-      "title": "China earthquake toll holds at 62 as thousands face freezing displacement",
-      "summary": "The death toll from northwest China's earthquake held at 62, Al Jazeera reported, as search-and-rescue work largely finished and the response shifted to relief. More than 7,000 people displaced by the quake in Gansu province are facing temperatures as low as -15 Celsius, with more snow forecast over the next three days.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
-        }
-      ]
-    },
-    {
-      "title": "Venezuela frees over 1,000 political prisoners in mass pardon",
-      "summary": "Interim President Delcy Rodriguez announced pardons covering more than 1,000 people, including over 300 who were in custody, Al Jazeera reported, with emotional reunions as political detainees were freed. The move comes amid continuing US-Venezuela tensions over the country's leadership.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon"
-        }
-      ]
-    },
-    {
-      "title": "Cuba's agriculture collapses as US sanctions cripple farms",
-      "summary": "The New York Times reported that Cuba's farm sector is collapsing under US sanctions and a fuel blockade, forcing farmers back to oxen and manual labor as tractors sit idle for lack of parts and fuel. Other reporting shows Cuba's vegetable production fell roughly 30 percent in a single year, with the country now importing about 70 percent of its food.",
-      "date": "2026-12-15",
+      "title": "European countries move to keep children off social media",
+      "summary": "A growing number of European countries, including Italy, are moving to restrict children's access to social media, following Australia's lead in setting age limits, The New York Times reported. The push reflects mounting concern among parents and lawmakers over mental-health harms linked to heavy platform use, even as tech companies and free-speech advocates push back against the restrictions.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
         }
       ]
     },
     {
-      "title": "Netanyahu mobilizes supporters against Israel's new Eisenkot government",
-      "summary": "Former prime minister Benjamin Netanyahu is urging right-wing Israelis to protest against Gadi Eisenkot's new government, Al Jazeera reported; weekend demonstrations in Tel Aviv turned violent, with more than 40 arrests and a mob surrounding an Arab party leader's home. Netanyahu reportedly told Eisenkot during the handover, \"we will set the streets on fire.\"",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "title": "A second \"China shock\" -- fries, coffins, cars -- alarms Europe",
-      "summary": "Cheap Chinese exports, from frozen fries and coffins to electric cars, are triggering a second \"China shock\" across Europe, The New York Times reported, as EU officials weigh countermeasures against Chinese industrial overcapacity. The alarm formed the backdrop for this week's G20 talks, where Xi Jinping urged European leaders to answer trade tensions with more trade, not tariffs.",
-      "date": "2026-12-14",
+      "title": "Gas-rich Iran faces a deepening winter energy crisis",
+      "summary": "Despite holding some of the world's largest natural gas reserves, Iran is heading into winter short of power, The New York Times reported, as years of sanctions, underinvestment and mismanagement leave homes and factories facing shortages. The crunch adds economic strain to a country already isolated diplomatically and weighing how to respond to recent confrontations with Israel and the US.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+        }
+      ]
+    },
+    {
+      "title": "24 states sue Trump administration over sports betting on prediction markets",
+      "summary": "Twenty-four US states sued the Trump administration, challenging what they call an unlawful attempt to let sports gambling operate nationwide through federally regulated prediction markets that bypass state gaming laws, Ars Technica reported. The states argue the administration is using commodities-law loopholes to preempt their own gambling regulations, in a fight that could reshape how online betting is policed nationwide.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+        }
+      ]
+    },
+    {
+      "title": "West Bengal coal mine blast toll rises to 18 in India's worst mining disaster in decades",
+      "summary": "At least 18 people are confirmed dead after Sunday's explosion at the Chinakuri No. 3 mine near Asansol, West Bengal, Al Jazeera reported, with roughly 50 workers initially trapped and rescuers still recovering bodies. Toxic gas and poor ventilation are slowing the operation, which officials say is shaping up to be India's worst coal-mining tragedy in two decades.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+        }
+      ]
+    },
+    {
+      "title": "FDA approves unproven multi-cancer blood test, drawing expert skepticism",
+      "summary": "The FDA approved a blood test marketed to screen for multiple cancer types at once, despite experts warning the evidence behind it remains thin, Ars Technica reported. Critics say early approval risks false positives and unnecessary follow-up procedures for healthy patients, reviving a long-running debate over how much proof regulators should require before clearing early-cancer-detection tests.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
         }
       ]
     }
   ],
   "india": [
     {
-      "title": "Coal mine blast in West Bengal: at least 50 miners trapped 36 hours on",
-      "summary": "A methane explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, killed at least three people and left roughly 50 miners trapped some 36 hours later, Al Jazeera reported. Rescuers have advanced only 1,190 of the roughly 3,000 metres needed to reach them, slowed by toxic gas, heat and debris, and have yet to make contact with those still underground.",
-      "date": "2026-12-15",
+      "title": "Tribal protesters storm Chhattisgarh assembly demanding land and jobs",
+      "summary": "Thousands of tribal protesters stormed the Chhattisgarh state assembly complex, forcing the evacuation of the chief minister and other ministers and vandalizing the building, Al Jazeera and The Indian Express reported. Demonstrators were demanding land rights and government jobs; Chief Minister Vishnu Deo Sai blamed \"Dimagi Naxals\" for instigating unrest that continued into a second day.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
-        }
-      ]
-    },
-    {
-      "title": "India and US announce \"substantial conclusion\" of trade deal, but text remains unsigned",
-      "summary": "Trump and Modi announced in Florida that India and the US had reached a \"substantial conclusion\" on an interim trade deal, The Hindu reported, but Indian Express reported the legal text is still unsigned, with finalisation tied to an ongoing US Section 301 investigation. Congress's Rahul Gandhi called the announcement \"trading India's future for a photo-op.\"",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament"
         },
         {
           "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/"
+          "url": "https://indianexpress.com/article/india/tribal-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-11006895/"
         }
       ]
     },
     {
-      "title": "India and EU to formally sign \"mother of all\" free-trade deal in Brussels",
-      "summary": "India and the European Union are set to formally sign their free-trade agreement in Brussels on Wednesday, Indian Express reported, nearly a year after the two sides concluded negotiations in New Delhi. Billed as the \"mother of all deals\" and covering a market of roughly 2 billion people, the pact still needs ratification from EU member states and the European Parliament.",
-      "date": "2026-12-15",
+      "title": "Modi arrives in Brussels as EU and India move toward signing trade deal",
+      "summary": "Prime Minister Modi arrived in Brussels on the final leg of his four-nation tour, with the EU and India expected to advance their long-negotiated free-trade agreement, The Hindu and Al Jazeera reported. The deal, provisionally agreed in January, still needs European Parliament ratification; Modi has also been pressing the UK and Canada to finalize separate trade pacts during the same trip.",
+      "date": "2026-12-16",
       "sources": [
         {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
         }
       ]
     },
     {
-      "title": "Andhra man dies on Russian military deployment after being sent out with a fever",
-      "summary": "An Andhra Pradesh man died while serving with Russia's military after being sent on patrol despite having a fever, Indian Express reported, spotlighting the risks facing Indians recruited into Russia's armed forces. Similar recruitment and casualty cases involving Indian nationals have surfaced periodically since the war in Ukraine began.",
-      "date": "2026-12-15",
+      "title": "J&K Lt Governor's assembly nominations spark \"undemocratic\" protest from NC",
+      "summary": "Jammu and Kashmir's Lieutenant Governor Manoj Sinha nominated five members to the assembly, including children of Kashmiri Pandits killed during the insurgency, pushing the house's strength to 95, The Hindu and The Indian Express reported. Chief Minister Omar Abdullah's National Conference called the move an attempt to \"distort the structure\" of the J&K assembly, reigniting a dispute over the LG's powers.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/lieutenant-governor-five-members-to-jk-house-undemocratic-deeply-unethical-national-conference-legislative-assembly-rechata-tickoo-rajinder-koul-premi-11007321/"
+        }
+      ]
+    },
+    {
+      "title": "Infosys tells employees 3.5 hours isn't enough, mandates six hours in office",
+      "summary": "Infosys raised its minimum in-office requirement to six hours a day starting January 1, 2027, The Indian Express reported, after finding many employees were logging only about 3.5 hours despite swiping in. The tightened rule is the latest move among Indian IT majors to claw back flexibility granted during the pandemic-era shift to remote work.",
+      "date": "2026-12-16",
       "sources": [
         {
           "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/andhra-man-dies-on-russian-frontline-after-being-sent-on-patrol-despite-fever-11006385/"
+          "url": "https://indianexpress.com/article/india/infosys-raises-minimum-office-hours-six-from-january-1-2027-11007901/"
         }
       ]
     }
   ],
   "know": [
     {
-      "headline": "Warren Buffett's will reveals $100m for his wife, most of his fortune to philanthropy",
-      "body": "Buffett, who died December 1 at 96 with an estimated $160 billion fortune mostly in Berkshire Hathaway shares, left $100 million to his wife Astrid, $20 million each to his three children, and the bulk of his estate to the new Buffett Family Foundation and the Susan Thompson Buffett Foundation, Al Jazeera reported. He also left $25 million to a muscular-dystrophy charity and $100,000 to each long-tenured Berkshire headquarters employee.",
+      "headline": "Bluesky adds a long-requested edit button",
+      "body": "Bluesky rolled out an edit button for posts, The Verge reported, a feature users have requested since the platform split off from X. The move narrows one of the remaining gaps between Bluesky and its larger rivals as the decentralized platform keeps courting users unhappy with X and Meta's Threads.",
       "date": "2026-12-15",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
         }
       ]
     },
     {
-      "headline": "Raoni Metuktire, Amazonian chief who fought to protect Indigenous land, dies at 94",
-      "body": "The Kayapo leader, who had been receiving palliative care since a cancer diagnosis in September, has died, The New York Times reported. Brazilian President Lula visited him in November as the government recognized his people's ancestral land as Indigenous territory, a decision his grandson called one of Raoni's final wishes.",
-      "date": "2026-12-14",
+      "headline": "Japan's yen nears the level that triggered intervention",
+      "body": "The yen continued sliding toward 160 per dollar, Al Jazeera reported, approaching the threshold that prompted a coordinated US-Japan intervention over the summer. Traders are watching for signs Tokyo will step in again, since a weak yen raises import costs for energy and food even as it helps Japanese exporters.",
+      "date": "2026-12-16",
       "sources": [
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
         }
       ]
     }
   ],
   "writing": {
-    "connection_question": "Today's AI round-up covers OpenAI's Skydive and Google's Gemini Agent, both pushing AI from chatting to directly acting on your computer and your accounts with only light supervision. Today's paper pick argues that giving any such AI system legal personhood would create a 'rights monster' that could shield its operators from accountability, precisely because the system itself can't bear responsibility the way a person can. If agentic AI keeps taking more autonomous, consequential actions on people's behalf, who do you think should bear legal responsibility when it goes wrong -- and does the law already have a good answer, or are we flying blind?",
+    "connection_question": "Today's Odd Lots podcast pick argues that AI capability doesn't automatically show up as economic productivity -- a model could solve the Riemann Hypothesis, Klein says, and it would barely register, because real-world change is bottlenecked by physics and regulation, not software. But today's Stanford \"Canaries in the Coal Mine\" paper shows hiring of young workers in AI-exposed jobs is already down 19% compared to their peers, even without any big productivity gain showing up in the data yet. If the productivity payoff is still years away but the labor-market pain is already visible, what do you think that gap means: are employers making a costly bet on capability that hasn't arrived, or is \"productivity\" simply the wrong thing to be measuring? Where do you come down, and what evidence would change your mind?",
     "connection_basis": [
       {
-        "title": "OpenAI launches Skydive, a faster ChatGPT computer-use agent",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        "title": "Ezra Klein on Bottlenecks and the AI Boom",
+        "url": "https://247wallst.com/cards/the-bull-case-for-ai-capex-assumes-capability-converts-into-nvda-podcast-episode-01m8xnqad5mddj0h45zn2gmy2g"
       },
       {
-        "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
-        "url": "https://arxiv.org/abs/2612.00121"
+        "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+        "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
       }
     ],
-    "tags": [
-      "ai-agents",
-      "ai-personhood",
-      "accountability",
-      "ai-governance"
-    ]
+    "tags": ["ai-economics", "labor-market", "productivity", "ai-adoption"]
   }
 }

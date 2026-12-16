@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-16",
+  "date_label": "Wed 16 Dec 2026",
+  "top_line": "The G20 summit in Miami ended with Trump excluding and criticizing Zelenskyy while quietly dining with Xi, Russia and Ukraine carried out the war's largest prisoner swap, and West Bengal's coal mine blast toll rose to at least 18 in India's worst mining disaster in decades.",
+  "ai_roundup": [
+    {
+      "title": "The New York Times signs expanded AI licensing deal with Google",
+      "summary": "The Times signed an expanded multiyear licensing deal with Google on Tuesday, letting Gemini show summaries and excerpts of its reporting and, per people familiar with the talks, train on its content, The Verge reported. It builds on a 2023 pact and follows the Times' 2025 Amazon deal, even as it keeps suing OpenAI and Microsoft over alleged unauthorized use.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ]
+    },
+    {
+      "title": "Argentina's Milei rejects AI regulation at G20, backs Trump's hands-off approach",
+      "summary": "Argentina's President Javier Milei rejected calls for AI regulation at the G20 summit in Miami, aligning with the Trump administration's push for a light-touch approach, Al Jazeera reported. Milei has pitched Argentina as a deregulated AI investment hub, while other G20 leaders pressed for stricter guardrails -- underscoring sharp divisions over who gets to set the rules for AI's growth.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance"
+        }
+      ]
+    },
+    {
+      "title": "Australia links AI to surging cyberattacks, presses tech CEOs for help",
+      "summary": "Australian PM Anthony Albanese said cyberattacks are now attempted every six minutes as AI-enabled hacking tools spread, pressing OpenAI, Anthropic and Google executives for closer cooperation with Australian security agencies, SCMP and Al Jazeera reported. Woolworths, Bunnings and David Jones were among those hit; Albanese plans to legislate AI standards requiring human control in 2027.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+        }
+      ]
+    },
+    {
+      "title": "Wikipedia's hardware bill triples to $13 million as AI strains its servers",
+      "summary": "The Wikimedia Foundation's hardware costs have tripled over the past year to roughly $13 million, driven by a global shortage of memory chips and processors that AI data centers are soaking up, alongside heavy AI-scraper traffic, Ars Technica reported. The nonprofit warned the jump carries \"far-reaching implications\" for its budget, though it hasn't said which projects could be cut.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+        }
+      ]
+    },
+    {
+      "title": "Mathematicians independently confirm Claude-assisted Riemann Hypothesis proof compiles",
+      "summary": "Anthropic mathematician Levent Alpoge's claim that he and Claude proved the generalized Riemann Hypothesis -- posted November 20 as Lean-verified code -- has held up under outside scrutiny: MIT's Andrew Sutherland independently compiled the proof and confirmed it matches the intended theorems, Scientific American reported. Full human understanding will take longer; mathematicians call it potentially transformative if it holds.",
+      "date": "2026-11-21",
+      "sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "The most misunderstood graph in AI just got a major update",
+      "outlet": "MIT Technology Review",
+      "author": "Grace Huckins",
+      "date": "2026-11-20",
+      "minutes": 9,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-AI-just-got-a-major-update/",
+      "why": "METR's widely-shared \"time horizon\" graph showed AI capability doubling every four months; this update adds judgment-heavy, open-ended tasks and finds AI still lags humans at them even as it crushes conventional coding benchmarks -- sharp context for today's Odd Lots debate over whether AI capability is actually translating into economic results yet."
+    },
+    "mind": {
+      "title": "A Wikipedia of Alternative Facts?",
+      "outlet": "Noema Magazine",
+      "author": "Claire Wilmot",
+      "date": "2026-12-02",
+      "minutes": 14,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts/",
+      "why": "A deeply reported look at the fight over Wikipedia's neutrality -- from its contested \"Gaza genocide\" page to Musk's Grokipedia and Larry Sanger's push for rival \"epistemic frameworks\" -- that asks whether the shared factual baseline the internet was built on can survive a politicized assault on who gets to verify truth."
+    },
+    "paper": {
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "outlet": "Stanford Digital Economy Lab",
+      "author": "Erik Brynjolfsson, Bharat Chandar and Ruyu Chen",
+      "date": "2026-08-12",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+      "why": "Using payroll data on millions of US workers, this finds no broad AI-driven job losses but a growing 19% employment gap for 22-25-year-olds in AI-exposed occupations, concentrated in roles where AI automates rather than complements tasks -- a concrete, plain-English counterpoint to today's Odd Lots debate about whether AI is actually changing the economy yet."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "outlet": "Odd Lots (Bloomberg)",
+      "author": "Ezra Klein, with hosts Joe Weisenthal and Tracy Alloway",
+      "date": "2026-12-03",
+      "minutes": 45,
+      "paywalled": false,
+      "url": "https://247wallst.com/cards/the-bull-case-for-ai-capex-assumes-capability-converts-into-nvda-podcast-episode-01m8xnqad5mddj0h45zn2gmy2g",
+      "why": "Klein argues AI capability doesn't automatically become economic productivity -- a model could solve the Riemann Hypothesis and it would barely register -- because progress depends on changing the slow-moving physical and regulatory world, pointing to AlphaFold's still-empty drug pipeline. Essential friction for the AI-capex boom running through today's edition."
+    }
+  },
+  "concept_ai": {
+    "term": "What is an embedding?",
+    "paragraphs": [
+      "When an AI model works with words, images or sounds, it first has to turn them into numbers -- that's what an embedding is. An embedding is a long list of numbers (a \"vector\") that represents the meaning of something in a way a computer can do math on. Crucially, the model learns to place similar things near each other in this numerical space: the embeddings for \"dog\" and \"puppy\" end up close together, while \"dog\" and \"umbrella\" end up far apart. The same trick works across whole sentences, documents or images, not just single words.",
+      "Embeddings are the quiet workhorse behind most modern AI products. A search engine or chatbot that \"remembers\" earlier context, a recommendation system that finds songs similar to ones you like, or a fraud-detection tool spotting an unusual transaction are all, under the hood, comparing embeddings to find what's nearby in that numerical space. Large language models convert every word of a prompt into an embedding before doing anything else with it. But embeddings aren't fact-checkers -- two pieces of text can sit close together numerically while disagreeing about an important detail, which is one reason AI search tools can sound confident while still getting things wrong."
+    ],
+    "why": "Why it matters: embeddings are the basic unit nearly every other AI concept in this newsletter builds on -- from how chatbots retrieve information to how recommendation and fraud-detection systems work -- so understanding them makes the rest of the AI stack easier to follow.",
+    "learn_more": [
+      {
+        "name": "IBM: What is embedding?",
+        "url": "https://www.ibm.com/topics/embedding"
+      },
+      {
+        "name": "AWS: What are Embeddings in Machine Learning?",
+        "url": "https://aws.amazon.com/what-is/embeddings/"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Runlayer raises $90 million Series B, with Satya Nadella and Mustafa Suleyman investing personally",
+      "who": "ICONIQ (lead), with Satya Nadella, Mustafa Suleyman and Jeff Weiner investing personally, plus Headline, Khosla Ventures and Felicis -> Runlayer, a startup that helps enterprises govern and secure autonomous AI agents (Dec 10)",
+      "why": "Microsoft's own CEO and AI chief personally backing a rival to Microsoft's in-house Agent 365 product signals how seriously insiders take the risk of ungoverned AI agents inside companies -- even when it means hedging against their employer's own offering.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        }
+      ]
+    },
+    {
+      "headline": "World Mechanics launches with $30 million to make robot AI interpretable",
+      "who": "Andreessen Horowitz (lead), with Radical Ventures and Laude Ventures -> World Mechanics, a new AI research lab applying interpretability techniques to the neural networks that control robots and other physical systems (Dec 9)",
+      "why": "As robots and self-driving systems move from labs into daily life, investors are betting that understanding why a physical-AI system makes a decision -- not just that it works -- will matter as much as raw capability once something goes wrong.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/world-mechanics-raises-30m-pre-seed-for-physical-ai-interpretability/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "G20 summit ends in Miami with low-key Trump-Xi dinner, Zelenskyy excluded",
+      "summary": "The G20 summit at Trump's Doral resort wrapped up with a low-key Trump-Xi dinner reciprocating last month's Shenzhen meeting; officials played down expectations and no major deals were announced, The New York Times reported. Volodymyr Zelenskyy was again excluded -- Trump said Ukraine \"is not a member of the G20\" -- as the war's fate overshadowed the gathering.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Ukraine carry out the war's largest prisoner swap",
+      "summary": "Russia and Ukraine each freed 500 prisoners of war on the swap's first day, with a total of 3,404 people -- 1,702 from each side -- expected home by Wednesday in the war's largest exchange yet, Al Jazeera reported. The deal, brokered during US-mediated talks in Abu Dhabi, proceeded even as Russia kept striking Ukrainian infrastructure.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    {
+      "title": "Igor Dodik, 37, becomes youngest-ever PM of Bosnia's Republika Srpska",
+      "summary": "Bosnian Serb lawmakers elected Igor Dodik, 37, prime minister of Republika Srpska on Tuesday, the entity's youngest-ever premier, two months after his father Milorad Dodik was barred from office under a 2025 court ruling, Al Jazeera reported. Milorad, who led RS politics for nearly 20 years and still heads the ruling SNSD party, watched the vote from the front row.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster"
+        }
+      ]
+    },
+    {
+      "title": "US tightens economic squeeze on Cuba as agriculture collapses",
+      "summary": "Washington's push for what Trump has called a \"friendly takeover\" of Cuba is deepening, with US sanctions and an oil embargo driving the island's worst economic crisis in decades, The New York Times reported. Cuban agriculture output has fallen by more than half since 2018, economists say, as food shortages mount and Havana faces growing pressure to cede economic ground.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html"
+        }
+      ]
+    },
+    {
+      "title": "Three Salvadoran soldiers killed in Haiti's anti-gang offensive",
+      "summary": "Three Salvadoran soldiers were killed in Haiti amid the ongoing offensive against gangs controlling much of Port-au-Prince, Al Jazeera reported -- the first such losses since El Salvador deployed troops alongside Erik Prince's Vectus Global and a US-backed security force. The deaths mark a costly turn in the Carrefour campaign, which has already displaced tens of thousands of residents.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: The Dayton Accords and Bosnia's Frozen Ethnic Partition",
+    "paragraphs": [
+      "Today's news that Igor Dodik became the youngest-ever prime minister of Republika Srpska traces back to a peace deal struck 31 years ago this week. After nearly four years of war marked by the siege of Sarajevo and the Srebrenica genocide, US-brokered talks at Wright-Patterson Air Force Base produced the Dayton Agreement, initialed in November 1995 and signed in Paris on December 14, 1995. To end the fighting, Dayton split Bosnia and Herzegovina into two largely self-governing entities along the lines each side already held: the Federation of Bosnia and Herzegovina (roughly 51% of the territory, mostly Bosniaks and Croats) and Republika Srpska (49%, mostly Bosnian Serbs), loosely bound by a weak central state.",
+      "Critics have argued almost since the ink dried that Dayton's territorial logic rewarded wartime conquest -- Republika Srpska's borders roughly match the areas ethnically cleansed of Bosniaks during the war -- and that dividing the country to stop the killing also froze ethnic division into its constitution. An internationally appointed High Representative was given sweeping powers to override local officials, which Bosnian Serb leaders have long resented as a check on RS's autonomy. Milorad Dodik, RS president and prime minister across three decades, built his career on testing those limits, repeatedly threatening referendums on secession before a 2025 court ruling and international sanctions curtailed his own political career.",
+      "Igor Dodik's rise -- at 37, with a cabinet averaging 45 -- is widely read as the family's way of staying in power despite that ruling, not a generational break from it: his father watched the confirmation vote from the front row and called it \"my pride and my victory.\" Three decades on, Dayton's basic trade-off is unresolved: the deal that stopped a war by dividing a country along ethnic lines is the same deal many Bosnians say has prevented that country from ever fully becoming one."
+    ],
+    "learn_more": [
+      {
+        "name": "Al Jazeera: Bosnia: 25 years since Dayton Accords, divisive politics live on",
+        "url": "https://www.aljazeera.com/news/2020/11/20/dayton-25-years"
+      },
+      {
+        "name": "Office of the High Representative: The Dayton Peace Agreement",
+        "url": "https://www.ohr.int/dayton-peace-agreement/"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Thousands attend funeral rites for Thailand's Queen Mother Sirikit",
+      "summary": "Thousands gathered in Bangkok for the cremation rites of Queen Mother Sirikit, Al Jazeera reported, closing a mourning period for the widow of the late King Bhumibol Adulyadej. Sirikit was a revered figure in Thai public life for more than six decades, and her death marks the end of a major chapter in the modern Thai monarchy's history.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites"
+        }
+      ]
+    },
+    {
+      "title": "European countries move to keep children off social media",
+      "summary": "A growing number of European countries, including Italy, are moving to restrict children's access to social media, following Australia's lead in setting age limits, The New York Times reported. The push reflects mounting concern among parents and lawmakers over mental-health harms linked to heavy platform use, even as tech companies and free-speech advocates push back against the restrictions.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+        }
+      ]
+    },
+    {
+      "title": "Gas-rich Iran faces a deepening winter energy crisis",
+      "summary": "Despite holding some of the world's largest natural gas reserves, Iran is heading into winter short of power, The New York Times reported, as years of sanctions, underinvestment and mismanagement leave homes and factories facing shortages. The crunch adds economic strain to a country already isolated diplomatically and weighing how to respond to recent confrontations with Israel and the US.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+        }
+      ]
+    },
+    {
+      "title": "24 states sue Trump administration over sports betting on prediction markets",
+      "summary": "Twenty-four US states sued the Trump administration, challenging what they call an unlawful attempt to let sports gambling operate nationwide through federally regulated prediction markets that bypass state gaming laws, Ars Technica reported. The states argue the administration is using commodities-law loopholes to preempt their own gambling regulations, in a fight that could reshape how online betting is policed nationwide.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+        }
+      ]
+    },
+    {
+      "title": "West Bengal coal mine blast toll rises to 18 in India's worst mining disaster in decades",
+      "summary": "At least 18 people are confirmed dead after Sunday's explosion at the Chinakuri No. 3 mine near Asansol, West Bengal, Al Jazeera reported, with roughly 50 workers initially trapped and rescuers still recovering bodies. Toxic gas and poor ventilation are slowing the operation, which officials say is shaping up to be India's worst coal-mining tragedy in two decades.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+        }
+      ]
+    },
+    {
+      "title": "FDA approves unproven multi-cancer blood test, drawing expert skepticism",
+      "summary": "The FDA approved a blood test marketed to screen for multiple cancer types at once, despite experts warning the evidence behind it remains thin, Ars Technica reported. Critics say early approval risks false positives and unnecessary follow-up procedures for healthy patients, reviving a long-running debate over how much proof regulators should require before clearing early-cancer-detection tests.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Tribal protesters storm Chhattisgarh assembly demanding land and jobs",
+      "summary": "Thousands of tribal protesters stormed the Chhattisgarh state assembly complex, forcing the evacuation of the chief minister and other ministers and vandalizing the building, Al Jazeera and The Indian Express reported. Demonstrators were demanding land rights and government jobs; Chief Minister Vishnu Deo Sai blamed \"Dimagi Naxals\" for instigating unrest that continued into a second day.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/tribal-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-11006895/"
+        }
+      ]
+    },
+    {
+      "title": "Modi arrives in Brussels as EU and India move toward signing trade deal",
+      "summary": "Prime Minister Modi arrived in Brussels on the final leg of his four-nation tour, with the EU and India expected to advance their long-negotiated free-trade agreement, The Hindu and Al Jazeera reported. The deal, provisionally agreed in January, still needs European Parliament ratification; Modi has also been pressing the UK and Canada to finalize separate trade pacts during the same trip.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
+        }
+      ]
+    },
+    {
+      "title": "J&K Lt Governor's assembly nominations spark \"undemocratic\" protest from NC",
+      "summary": "Jammu and Kashmir's Lieutenant Governor Manoj Sinha nominated five members to the assembly, including children of Kashmiri Pandits killed during the insurgency, pushing the house's strength to 95, The Hindu and The Indian Express reported. Chief Minister Omar Abdullah's National Conference called the move an attempt to \"distort the structure\" of the J&K assembly, reigniting a dispute over the LG's powers.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/lieutenant-governor-five-members-to-jk-house-undemocratic-deeply-unethical-national-conference-legislative-assembly-rechata-tickoo-rajinder-koul-premi-11007321/"
+        }
+      ]
+    },
+    {
+      "title": "Infosys tells employees 3.5 hours isn't enough, mandates six hours in office",
+      "summary": "Infosys raised its minimum in-office requirement to six hours a day starting January 1, 2027, The Indian Express reported, after finding many employees were logging only about 3.5 hours despite swiping in. The tightened rule is the latest move among Indian IT majors to claw back flexibility granted during the pandemic-era shift to remote work.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/infosys-raises-minimum-office-hours-six-from-january-1-2027-11007901/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Bluesky adds a long-requested edit button",
+      "body": "Bluesky rolled out an edit button for posts, The Verge reported, a feature users have requested since the platform split off from X. The move narrows one of the remaining gaps between Bluesky and its larger rivals as the decentralized platform keeps courting users unhappy with X and Meta's Threads.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
+        }
+      ]
+    },
+    {
+      "headline": "Japan's yen nears the level that triggered intervention",
+      "body": "The yen continued sliding toward 160 per dollar, Al Jazeera reported, approaching the threshold that prompted a coordinated US-Japan intervention over the summer. Traders are watching for signs Tokyo will step in again, since a weak yen raises import costs for energy and food even as it helps Japanese exporters.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's Odd Lots podcast pick argues that AI capability doesn't automatically show up as economic productivity -- a model could solve the Riemann Hypothesis, Klein says, and it would barely register, because real-world change is bottlenecked by physics and regulation, not software. But today's Stanford \"Canaries in the Coal Mine\" paper shows hiring of young workers in AI-exposed jobs is already down 19% compared to their peers, even without any big productivity gain showing up in the data yet. If the productivity payoff is still years away but the labor-market pain is already visible, what do you think that gap means: are employers making a costly bet on capability that hasn't arrived, or is \"productivity\" simply the wrong thing to be measuring? Where do you come down, and what evidence would change your mind?",
+    "connection_basis": [
+      {
+        "title": "Ezra Klein on Bottlenecks and the AI Boom",
+        "url": "https://247wallst.com/cards/the-bull-case-for-ai-capex-assumes-capability-converts-into-nvda-podcast-episode-01m8xnqad5mddj0h45zn2gmy2g"
+      },
+      {
+        "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+        "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+      }
+    ],
+    "tags": ["ai-economics", "labor-market", "productivity", "ai-adoption"]
+  }
+}
