@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-17",
+  "date_label": "Thu 17 Dec 2026",
+  "top_line": "The Philippine Senate convicted and removed Vice President Sara Duterte over unexplained wealth, India's West Bengal coal mine disaster death toll jumped to 33, and Commerce Secretary Lutnick faced a Senate grilling over Nvidia's Jensen Huang as his China-linked affair is tied to a broader lobbying campaign that reshaped US chip-export rules.",
+  "ai_roundup": [
+    {
+      "title": "Russia used Anthropic, OpenAI and Meta's AI tools to recruit foreign fighters for Ukraine",
+      "summary": "A Moscow front company called SKALA Technologies used Claude, ChatGPT, Grok and other AI tools to write recruitment scripts, translate messages and plan travel routes for a scheme luring job seekers in Zimbabwe, the DRC and other countries into Russian military service, Anthropic, OpenAI and Meta disclosed, Ars Technica reported. At least 15 recruits reached Russia; the companies have since banned the accounts.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+        }
+      ]
+    },
+    {
+      "title": "States led by New Mexico sue OpenAI, Anthropic and others, calling AI \"ultrahazardous\"",
+      "summary": "A coalition of states led by New Mexico asked a federal court to force OpenAI, Anthropic and other AI developers to build their technology more safely, comparing it to nuclear weapons and other ultrahazardous activities, The New York Times reported. The suit marks a new legal theory beyond the child-safety and consumer-protection claims other states have already filed against AI chatbot makers this year.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+        }
+      ]
+    },
+    {
+      "title": "Lutnick faces Senate grilling on Nvidia as Huang's China-linked affair fuels export-rule scrutiny",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate on chip sales to China and his handling of Nvidia, after reports that CEO Jensen Huang's affair with a Chinese businesswoman tied to Beijing's intelligence service was part of a wider Nvidia lobbying campaign that shifted Trump administration export-control policy, The New York Times and Al Jazeera reported. Huang says he didn't know of her alleged ties.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+        }
+      ]
+    },
+    {
+      "title": "Google to pay $1 billion, let students opt out of AI search after FTC settlement",
+      "summary": "Google agreed to pay $1 billion and let parents and schools disable AI Mode in its search tools, settling FTC claims that it deceptively rolled out Gemini to children under 13 and improperly collected their data, Ars Technica and The Verge reported. The FTC called it the largest-ever penalty for a children's privacy (COPPA) violation, after parents, employees and lawmakers pushed back on Google's school AI rollout.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's 2027 plan: make AI agents radically simpler, product chief says",
+      "summary": "OpenAI's head of core products, Thibault Sottiaux, told The Verge the company's 2027 focus is streamlining agentic AI into one interface rather than adding features, following 2026's merger of ChatGPT and ChatGPT Work. He framed this year as AI starting to \"innovate\" on its own -- citing unverified claims models cracked a Millennium Prize problem -- as OpenAI leans further into enterprise ahead of a reported early-2027 IPO.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "outlet": "The New York Times",
+      "author": "NYT Science desk",
+      "date": "2026-12-17",
+      "minutes": 10,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "why": "A look inside two robotics labs taking opposite bets on how physical AI should learn -- one betting on reams of real-world sensor data, the other on training largely inside AI simulations -- a fundamental and unresolved design question as humanoid and robotics funding keeps accelerating."
+    },
+    "mind": {
+      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
+      "outlet": "The New York Times Magazine",
+      "author": "NYT Magazine",
+      "date": "2026-12-11",
+      "minutes": 12,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "why": "A sharp cultural read on how film and TV have swapped the visionary tech founder for an evil-genius archetype driven by greed -- a useful lens for a day when AI wealth, lobbying and scandal (Nvidia, OpenAI's IPO track, a $4.5B philanthropy bet on an \"AI windfall\") all made news at once."
+    },
+    "paper": {
+      "title": "U.S. Export Controls and China: Advanced Semiconductors",
+      "outlet": "Congressional Research Service",
+      "author": "Karen M. Sutter",
+      "date": "2026-12-11",
+      "minutes": 20,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.everycrsreport.com/reports/R48642.html",
+      "why": "A non-partisan, plain-English rundown of how chip-export policy has swung between tightening and loosening since 2018, the smuggling and data-center loopholes still open, and the Nvidia-Megaspeed diversion concerns now driving Congress's questions for Lutnick -- essential context for today's biggest AI-policy story."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "The Chips at the Heart of the Nvidia Scandal",
+      "outlet": "FP Live (Foreign Policy)",
+      "author": "Ravi Agrawal, with Ben Buchanan",
+      "date": "2026-12-09",
+      "minutes": 35,
+      "paywalled": false,
+      "url": "https://foreignpolicy.com/podcasts/foreign-policy-live/the-chips-at-the-heart-of-the-nvidia-scandal/",
+      "why": "Ben Buchanan, who designed the Biden-era chip export controls, debates whether his approach or Jensen Huang's push to keep selling to China was right -- framing today's Lutnick hearing and the Huang affair scandal as fundamentally a fight over US-China tech competition, not just a personal scandal."
+    }
+  },
+  "concept_ai": {
+    "term": "What is test-time compute?",
+    "paragraphs": [
+      "Most of the effort in building an AI model happens before you ever use it, during training, when it learns patterns from huge amounts of data. Test-time compute is different: it's the extra computation a model spends while answering your specific question, after training is done. Instead of blurting out the first response it generates, a model given more test-time compute can draft an answer, check it, try another approach, and compare results -- effectively \"thinking longer\" before replying. This is the idea behind reasoning models like OpenAI's o-series: rather than only getting smarter by growing bigger during training, they get smarter by spending more time and computation at the moment you ask.",
+      "This matters because it opened a second dial for improving AI, alongside the old one of building ever-larger models. Research has found that a smaller model given more time to reason can sometimes outperform a model many times its size on a hard problem. The catch is that test-time compute mainly helps on tasks where an answer can be checked -- math, code, logic puzzles -- and helps much less on open-ended tasks like writing a persuasive essay, where there's no clean way to verify a \"better\" answer. It also costs real money and time: every extra round of \"thinking\" means a slower, pricier response, which is why not every AI product uses it by default."
+    ],
+    "why": "Why it matters: test-time compute is reshaping how AI labs compete -- not just racing to build the biggest model, but racing to make models reason better in the moment -- and it's a big part of why today's frontier chatbots feel slower but sharper on hard problems than they did two years ago.",
+    "learn_more": [
+      {
+        "name": "Hugging Face: What is test-time compute and how to scale it?",
+        "url": "https://huggingface.co/blog/Kseniase/testtimecompute"
+      },
+      {
+        "name": "Wikipedia: Reasoning model",
+        "url": "https://en.wikipedia.org/wiki/Reasoning_model"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Coefficient Giving and Good Ventures pledge additional $3.5 billion to GiveWell through 2028",
+      "who": "Coefficient Giving (formerly Open Philanthropy) and Good Ventures (Dustin Moskovitz and Cari Tuna) -> GiveWell, including a malaria-focused partnership with the Global Fund (Nov 30)",
+      "why": "The pledge -- $1.5B for GiveWell's core 2027 grantmaking plus $2B for malaria through 2028, bringing total commitments to $4.5B through 2028 -- is explicitly timed to a possible AI-driven wealth boom, with leaders estimating OpenAI and Anthropic IPOs alone could unlock tens of billions more in philanthropic giving.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Chronicle of Philanthropy",
+          "url": "https://www.philanthropy.com/news/coefficient-giving-boosts-pledge-to-1-billion-banking-on-an-ai-windfall/"
+        }
+      ]
+    },
+    {
+      "headline": "Goodfire raises $200 million Series C to build AI interpretability tools",
+      "who": "NEA (lead), with Juniper Ventures, Battery Ventures, Sound Ventures and Zanbato -> Goodfire, an AI interpretability lab (Dec 15)",
+      "why": "Interpretability -- understanding what's actually happening inside a neural network -- has gone from a niche safety research interest to a startup category raising hundreds of millions, as labs and investors bet that being able to explain frontier models' internals will become a requirement, not a nice-to-have.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/"
+        }
+      ]
+    },
+    {
+      "headline": "Tera AI raises $16 million Series A for GPS-free navigation",
+      "who": "Tamarack and King River (co-leads), with Felicis returning -> Tera AI, which builds camera-based navigation software for drones, ships and vehicles when GPS is unavailable or jammed (Dec 16)",
+      "why": "As GPS jamming and spoofing become routine in conflict zones, investors are backing infrastructure that lets autonomous systems navigate without satellites at all -- a quieter but increasingly important layer under the AI-and-defense boom.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Philippine Senate convicts and removes VP Sara Duterte, ending her 2028 presidential bid",
+      "summary": "The Philippine Senate voted 15-4, with one abstention, to convict Vice President Sara Duterte on an unexplained-wealth charge involving roughly $13 million in undisclosed assets, removing her from office, Al Jazeera and The New York Times reported. Duterte, a scion of a powerful political family and a 2028 presidential front-runner, denies wrongdoing and calls the trial political persecution; the conviction likely bars her from future office.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+        }
+      ]
+    },
+    {
+      "title": "Israeli artillery kills four UN peacekeepers in southern Syria",
+      "summary": "The Israeli military said it inadvertently fired an artillery shell at a UN facility in the Golan Heights buffer zone, killing four peacekeepers, The New York Times reported. Israel's new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation; Nepal, a major troop contributor to the decades-old UN mission, demanded a full probe, Al Jazeera reported.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+        }
+      ]
+    },
+    {
+      "title": "Iran leans harder on gold to evade sanctions as tracking tools fall short",
+      "summary": "Iran's central bank, military financiers and companies tied to the supreme leader are importing gold in bulk to prop up the economy and move money around US sanctions, The New York Times reported in a joint investigation. Post-9/11 financial surveillance tools were built to flag suspicious wire transfers, not gold bars, leaving a gap that Iran, Hezbollah and other sanctioned actors have exploited for years.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
+        }
+      ]
+    },
+    {
+      "title": "Yemeni forces and Houthis clash in Taiz as missiles are downed over Saudi Arabia",
+      "summary": "Fighting between Yemeni government forces and Houthi fighters intensified around the besieged city of Taiz, with missiles intercepted over Saudi Arabia, Al Jazeera reported. Civilians, especially young children, have borne the brunt of the escalating violence, adding a new flashpoint to Yemen's long war even as attention stays fixed on Gaza and Iran.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "title": "Haiti's Carrefour anti-gang offensive unravels, thousands flee by sea",
+      "summary": "A massive offensive against gangs in Haiti's Carrefour district, backed by El Salvadoran troops and Erik Prince's Vectus Global, has failed to protect the area's roughly half a million civilians, many of whom are now fleeing by sea, The New York Times reported. El Salvador's deployment has made President Bukele a hero to some at home even as it has displaced at least 16,000 Haitians.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: The US-Cuba Embargo and Washington's New \"Maximum Pressure\"",
+    "paragraphs": [
+      "The US trade embargo on Cuba, in place since 1960, is the longest-running sanctions regime in American history, imposed after Fidel Castro's revolution nationalized US-owned businesses and aligned Havana with the Soviet Union. It survived the Cuban Missile Crisis, the collapse of the USSR, and a brief thaw: in 1996 Congress passed the Helms-Burton Act, which took control of the embargo away from the White House and tied any lifting of sanctions to Cuba holding free elections -- a bar Havana's one-party Communist government has never cleared. President Obama moved to normalize relations in 2014-15, restoring diplomatic ties and easing travel and trade; President Trump reversed much of that during his first term and has gone further still since returning to office in 2025.",
+      "The current escalation traces directly to January 2026, when a US military operation removed Venezuela's Nicolás Maduro. Venezuela had been Cuba's main oil lifeline, and the cutoff deepened an already severe energy crisis -- the shortages making today's headlines about schools and factories shutting down. Trump followed with an executive order declaring Cuba an \"unusual and extraordinary threat\" to US national security, tariffs on any country supplying Cuba with oil, and expanded sanctions on Cuban military-run businesses, chiefly the conglomerate GAESA that dominates the island's economy. Officials have floated the possible removal of President Miguel Díaz-Canel, and Trump has described the goal as a \"friendly takeover.\"",
+      "Most analysts doubt sudden regime change is likely; a more probable outcome, experts say, is a reshuffling within the existing system, with Cuba's military playing a larger role. Cuba says it is in early, low-level talks with Washington, while publicly ruling out political change. Regionally, the pressure campaign has drawn criticism as an extraterritorial overreach, while Russia and China have offered rhetorical support without committing to fill Venezuela's old role as an economic lifeline -- leaving Cuba's immediate future tied less to ideology than to how long its economy can keep absorbing the squeeze."
+    ],
+    "learn_more": [
+      {
+        "name": "CFR: Trump's Maximum Pressure Campaign on Cuba, Explained",
+        "url": "https://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained"
+      },
+      {
+        "name": "The New York Times: US Tightens Economic Squeeze on Cuba as Agriculture Collapses",
+        "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Trump vetoes bill mandating release of more Epstein files",
+      "summary": "President Trump vetoed legislation that would have compelled the release of additional Jeffrey Epstein investigation files, Al Jazeera reported. Congress can still override the veto with a two-thirds vote in both chambers; if it does, the bill becomes law without Trump's signature, setting up a fresh political fight over what else the files might contain.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
+        }
+      ]
+    },
+    {
+      "title": "US House rejects $1.15 trillion defense bill for a third time",
+      "summary": "The US House of Representatives rejected the annual $1.15 trillion defense authorization bill for the third time, Al Jazeera reported, with a dispute over funding tied to the Iran war threatening to hold up passage for the first time in 65 years. The impasse leaves a major piece of national-security legislation stuck as the year closes.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+        }
+      ]
+    },
+    {
+      "title": "Ebola nears Kinshasa as DR Congo's outbreak response falters",
+      "summary": "Health officials are racing to stop Ebola from traveling down the Congo River toward Kinshasa, a city of about 17 million people, The New York Times reported. The response has been faltering in towns like Bafwasende, where a nurse was killed and a new treatment center firebombed, driving away aid workers and medical staff just as the outbreak threatens to reach a megacity.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html"
+        }
+      ]
+    },
+    {
+      "title": "France's far right joins Holocaust survivor's memorial, sparking furor",
+      "summary": "France's far-right National Rally party attended a memorial for Holocaust survivor Ginette Kolinka despite her family's request that it stay away, The New York Times reported. The party's refusal to withdraw has ignited a painful national debate over antisemitism and the far right's attempts to rehabilitate its image ahead of upcoming elections.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html"
+        }
+      ]
+    },
+    {
+      "title": "West Bengal coal mine blast toll rises to 33 as mine manager arrested",
+      "summary": "The death toll from last Sunday's explosion at the Chinakuri No. 3 mine near Asansol rose to 33 after 15 more bodies were located, with rescue efforts still underway, Al Jazeera and The Hindu reported. Police arrested mine manager Rakesh Garai, and Prime Minister Modi announced compensation of ₹2 lakh for victims' families, as the disaster becomes one of India's worst mining tragedies in decades.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
+        }
+      ]
+    },
+    {
+      "title": "Brazil's Supreme Court reverses course, ends its expanded fight against online \"fake news\"",
+      "summary": "Brazil's Supreme Court rolled back the expanded powers it had claimed to fight online disinformation and far-right attacks, The New York Times reported, after the push became entangled in scandal. The reversal marks a significant retreat for a court that had positioned itself as a bulwark for Brazilian democracy against online extremism.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Modi meets Zelenskyy in Brussels, focuses on ending the Russia-Ukraine war",
+      "summary": "Prime Minister Modi held talks with Ukrainian President Volodymyr Zelenskyy in Brussels, part of renewed diplomatic efforts to end the Russia-Ukraine war, The Hindu reported. The meeting came on the final leg of Modi's four-nation tour, during which India also concluded trade agreements with the US, Canada and the EU.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece"
+        }
+      ]
+    },
+    {
+      "title": "Anger in Kashmir as India appoints five unelected members to regional assembly",
+      "summary": "Jammu and Kashmir's Lieutenant Governor nominated five members to the assembly, pushing its strength to 95, which critics say is an attempt to blunt the lawmaking power of Muslim-majority elected legislators, Al Jazeera reported. Chief Minister Omar Abdullah's National Conference called the move an attempt to distort the structure of the house and has pledged to challenge it in the Supreme Court.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly"
+        }
+      ]
+    },
+    {
+      "title": "Chhattisgarh assembly storming: FIR invokes charges of endangering India's sovereignty",
+      "summary": "Police booked tribal protesters who stormed the Chhattisgarh assembly under sections covering endangering India's sovereignty, attempted murder and dacoity, The Indian Express reported. A panel will probe why a 15-day advance warning of a planned gherao from the Sarva Adivasi Samaj was not acted on, pointing to a security and intelligence lapse ahead of the unrest.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-vandalism-tribal-protestors-booked-for-murder-bid-dacoity-11009455/"
+        }
+      ]
+    },
+    {
+      "title": "India concludes three major trade agreements -- with the US, Canada and EU -- in six days",
+      "summary": "Commerce Minister Piyush Goyal said India concluded trade agreements with the United States, Canada and the European Union within six days, The Hindu reported. Goyal said the deals are expected to boost India's trade and economic ties with key markets and open new opportunities for exporters, capping a diplomatically heavy week for Modi's four-nation tour.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "\"Have I Been Pwned\" creator Troy Hunt says he's been pwned 35 times",
+      "body": "Troy Hunt, who built the breach-tracking site Have I Been Pwned, said he has personally been caught up in 35 separate data breaches, The New York Times reported, as rolling AI-accelerated cyberattacks disrupt life in Australia. Hunt argues that in an age of mass digitization and AI-assisted hacking, breaches are now essentially inevitable, even for the person who built the tool for tracking them.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html"
+        }
+      ]
+    },
+    {
+      "headline": "California police recover $200 million in stolen Nvidia chips after high-speed chase",
+      "body": "Police in California recovered more than $200 million worth of stolen Nvidia chips following a high-speed chase, Al Jazeera reported. The seizure underscores how valuable -- and target-rich -- advanced AI chips have become amid export restrictions and global shortages.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips"
+        }
+      ]
+    },
+    {
+      "headline": "Asian markets rally on renewed faith in the AI boom",
+      "body": "Asian stock markets climbed, led by Taiwan, as investor confidence in the AI boom rebounded following gains on Wall Street, Al Jazeera reported. The rally comes despite a week dominated by Nvidia-related controversy, suggesting investors are separating the chipmaker's governance troubles from the broader AI trade.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's CRS paper traces how US chip-export policy to China has swung between tightening and loosening since 2018, shaped partly by industry lobbying. Today's FP Live podcast pick frames the Jensen Huang scandal -- an affair with a woman US intelligence suspects of ties to Chinese intelligence, used to push Nvidia toward looser export rules -- as, underneath the tabloid details, a genuine policy argument: does restricting China's chip access actually slow it down, or does it just accelerate China's push for self-sufficiency while costing US companies revenue and leverage? With Lutnick now testifying before Congress under that cloud, where do you come down? Is tighter control, even if imperfectly enforced, worth the cost of ceding chip revenue and Chinese market share -- or has the embargo-era logic already failed, the way Cuba's 60-year embargo failed to produce the regime change it was built for? What evidence from this week would change your mind?",
+    "connection_basis": [
+      {
+        "title": "U.S. Export Controls and China: Advanced Semiconductors",
+        "url": "https://www.everycrsreport.com/reports/R48642.html"
+      },
+      {
+        "title": "The Chips at the Heart of the Nvidia Scandal",
+        "url": "https://foreignpolicy.com/podcasts/foreign-policy-live/the-chips-at-the-heart-of-the-nvidia-scandal/"
+      }
+    ],
+    "tags": ["ai-chips", "export-controls", "us-china", "sanctions"]
+  }
+}
