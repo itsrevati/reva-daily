@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-18",
+  "date_label": "Fri 18 Dec 2026",
+  "top_line": "Commerce Secretary Lutnick told senators he expects an indictment of accused Nvidia-chip smuggler Alice Huang \"very soon,\" the EU fined TikTok a record $2 billion over \"addictive design,\" and West Bengal's coal mine disaster death toll climbed past 40 in India's worst mining tragedy in decades.",
+  "ai_roundup": [
+    {
+      "title": "Lutnick tells Senate he expects Nvidia-China smuggling indictment \"very soon\"",
+      "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang, the Singapore-based executive US officials suspect of diverting Nvidia chips to China, and an associate to be indicted \"very soon\" -- an unusual pre-charge disclosure that broke with normal DOJ protocol, CNBC and NBC News reported. Lutnick also tried to shift blame for the delayed export crackdown onto Treasury Secretary Scott Bessent as senators pressed him on Nvidia's board oversight.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        }
+      ]
+    },
+    {
+      "title": "EU fines TikTok a record $2 billion over \"addictive design\"",
+      "summary": "The European Commission fined TikTok 1.91 billion euros (about $2 billion), the largest penalty yet under the EU's Digital Services Act, ruling that features like infinite scroll and autoplay harm users' wellbeing, especially minors, TechCrunch reported. TikTok must submit a redesign plan limiting night-time use by children by May 2027 or face further fines; the company says it will appeal to the EU courts.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+        }
+      ]
+    },
+    {
+      "title": "Apple and Micron strike $8.5 billion deal for first US-made modem memory chips",
+      "summary": "Apple will commit roughly $8.5 billion to have Micron produce LPDDR5X memory for its in-house 5G modems at a Virginia plant -- the first such chip made in the US -- 9to5Mac and other outlets reported. Micron will expand the Manassas facility, adding more than 3,100 jobs; production starts in 2028, and the deal won't ease the broader memory shortage squeezing consumer electronics prices.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
+        }
+      ]
+    },
+    {
+      "title": "China's AI firms fear becoming \"cannon fodder\" as Nvidia access narrows",
+      "summary": "Chinese AI companies are bracing for a harder cutoff from Nvidia's most advanced chips as Washington tightens enforcement against diversion schemes, worried they'll be left competing on inferior homegrown hardware while US rivals pull further ahead, The New York Times reported. The anxiety is pushing Beijing to accelerate its own chip self-sufficiency drive even as officials publicly downplay the setback.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it weighs a business pivot",
+      "summary": "OpenAI has pushed back the launch of its long-rumored smart speaker while it reconsiders selling the device to businesses rather than consumers first, Ars Technica reported. The delay underscores how unsettled OpenAI's hardware ambitions remain, including its partnership with former Apple designer Jony Ive, even as Amazon and Google push their own AI-assistant hardware.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "How Nvidia's Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "outlet": "The New York Times",
+      "author": "NYT Politics desk",
+      "date": "2026-12-17",
+      "minutes": 14,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "why": "A deep investigation into years of Nvidia lobbying, an alleged influencer campaign, and pressure on critics in Washington and think tanks -- the backstory behind this week's Lutnick hearing and the fight over chip exports to China, not just a personal scandal."
+    },
+    "mind": {
+      "title": "Inside Colossal Biosciences' Push to Revive Extinct Species",
+      "outlet": "The New York Times",
+      "author": "NYT Climate desk",
+      "date": "2026-12-18",
+      "minutes": 11,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+      "why": "A look at how little regulatory oversight exists for de-extinction science -- a genuinely strange, fast-moving corner of biotech that raises the same \"who decides, and on what evidence\" questions now dogging AI, but almost nobody is watching it."
+    },
+    "paper": {
+      "title": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+      "outlet": "Rhodium Group",
+      "author": "Rhodium Group China/trade team",
+      "date": "2026-12",
+      "minutes": 18,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/",
+      "why": "Models how enforcement gaps -- chip smuggling, remote-access loopholes, a rolled-back H200 license -- could double the US-China compute gap by 2027. Clear scenario analysis that makes sense of why this week's Lutnick hearing and the Megaspeed case matter so much."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "2026: The Most Surprising Year Ever in Tech",
+      "outlet": "Hard Fork (The New York Times)",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2026-12-18",
+      "minutes": 55,
+      "paywalled": false,
+      "url": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
+      "why": "A fresh year-in-review that lands the same day as the Lutnick fallout -- good for stepping back from any single story to see how the Nvidia scandal, the AI boom and this year's biggest tech surprises fit together."
+    }
+  },
+  "concept_ai": {
+    "term": "What are scaling laws?",
+    "paragraphs": [
+      "A scaling law is an empirical pattern researchers noticed as they built bigger AI models: if you reliably increase three things together -- the size of the model (its parameters), the amount of training data, and the computing power used to train it -- the model's performance improves in a smooth, predictable way. It isn't a law of physics; it's more like a recipe learned from experience, the AI equivalent of noticing that a cake reliably turns out better if you scale flour, sugar and oven time together in roughly fixed proportions. A particularly influential 2022 paper on a model called Chinchilla found that many earlier AI labs had been building models that were too big for the amount of data they fed them, and that a smaller, more efficiently trained model could actually outperform them.",
+      "Scaling laws are the reason AI labs spent the early 2020s racing to build ever-larger data centers: for years, predictably \"scaling up\" was the most reliable way to make models smarter, so compute itself became the scarce, fought-over resource -- which is exactly what's behind this week's chip-export fight. But scaling laws are also contested: some researchers argue the easy gains from simply adding more data and compute are running out, pushing labs toward other levers, like the \"test-time compute\" approach covered in an earlier edition, where a model gets better by thinking longer rather than by being trained bigger."
+    ],
+    "why": "Why it matters: the belief that scaling laws will keep holding is the financial bet underneath hundreds of billions of dollars in AI infrastructure spending -- and underneath the view, driving the Nvidia chip-export fight, that whoever has the most advanced chips wins the AI race.",
+    "learn_more": [
+      {
+        "name": "Wikipedia: Neural scaling law",
+        "url": "https://en.wikipedia.org/wiki/Neural_scaling_law"
+      },
+      {
+        "name": "arXiv: Training Compute-Optimal Large Language Models (the Chinchilla paper)",
+        "url": "https://arxiv.org/abs/2203.15556"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "OpenAI Foundation commits first $200 million in grants to fight TB and newborn mortality",
+      "who": "OpenAI Foundation -> University of Cape Town ($77.2M, TB vaccine research including AI-designed candidates), Northwestern University ($37.4M, AI early-warning system for high-risk newborns), Simprints ($18.6M, child health imaging dataset), and other US/UK/South Africa researchers (Dec 16)",
+      "why": "The grants launch OpenAI's new \"High-Burden Diseases\" program, part of its pledge to invest at least $1 billion in life-sciences philanthropy -- a sign AI labs are starting to treat global-health R&D, not just safety research, as a philanthropic priority as their cash piles grow.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/update-on-the-openai-foundation"
+        }
+      ]
+    },
+    {
+      "headline": "All Purpose raises $180 million to build AI \"agent swarms\"",
+      "who": "NEA (lead), with Menlo Ventures, First Round Capital and Sequoia Capital -> All Purpose, a four-month-old startup building teams of coordinated AI agents for enterprises (Dec 15)",
+      "why": "A pre-revenue, four-month-old startup clearing a $1 billion-plus valuation shows how much investor money is chasing the bet that \"multi-agent\" AI -- swarms of specialized models working together -- is the next platform shift after single chatbots.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Lebanon: Hezbollah-army clashes test government's grip as disarmament fight drags on",
+      "summary": "Nightly clashes between Hezbollah supporters and Lebanese security forces in Beirut are testing whether the group still controls the streets, as the army presses a US-backed disarmament campaign south of the Litani River, The New York Times reported. Protests demanding the campaign stop have run for weeks, with soldiers wounded and dozens arrested, reviving fears of wider unrest just as Israel keeps pressing Lebanon over Hezbollah's remaining arms.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
+        }
+      ]
+    },
+    {
+      "title": "Japan approves record $410 billion, five-year military buildup to deter China",
+      "summary": "Prime Minister Sanae Takaichi's government approved a record 66.3 trillion yen ($410 billion) five-year defense plan, roughly 50% above the current budget, putting Japan on track to become the world's third-largest military spender, the AP reported via multiple outlets. The buildup follows sharp friction with Beijing over Taiwan and marks one of the clearest breaks yet with Japan's postwar military restraint.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+        }
+      ]
+    },
+    {
+      "title": "Iran says it is breaking the US naval blockade in the Strait of Hormuz",
+      "summary": "Iran says it has begun breaking the US naval blockade that has choked its oil exports since July, mining and harassing tankers near the Strait of Hormuz, Al Jazeera reported. US Central Command says it has redirected 170 commercial vessels and insists the strait remains open, setting up a test of endurance between Washington's enforcement and Tehran's economic desperation.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+        }
+      ]
+    },
+    {
+      "title": "US strike on alleged drug boat in Caribbean kills three; campaign's toll tops 250",
+      "summary": "The US military killed three people in its fourth strike in three weeks on a boat accused of smuggling drugs in the Caribbean, bringing the campaign's death toll to at least 253 since September 2025, CBS News reported. The administration has not published evidence for its claims about the boats, and the strikes have drawn lawsuits from survivors and victims' families challenging their legality.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-military-strikes-alleged-drug-boat-caribbean-killing-3"
+        }
+      ]
+    },
+    {
+      "title": "Morocco names first-ever ambassador to Israel, upgrading ties",
+      "summary": "King Mohammed VI appointed career diplomat Zineb Bentahila as Morocco's first-ever ambassador to Israel this week, upgrading a liaison office to a full embassy six years after the countries normalized relations under the Abraham Accords, Khaleej Times reported. Pro-Palestinian groups in Morocco called for new protests, while Israeli officials welcomed the move as a sign normalization is deepening despite the Gaza war's aftermath.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/mena/morocco-appoints-first-ever-ambassador-israel"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Hezbollah's Disarmament Standoff and the Fight for Lebanon's Future",
+    "paragraphs": [
+      "Hezbollah formed in the early 1980s, during Israel's occupation of southern Lebanon, with Iranian backing and a dual identity it has never fully shed: a Shiite political party that wins seats in parliament, and an armed \"resistance\" movement with a bigger arsenal than Lebanon's own army. When the 1989 Taif Agreement ended Lebanon's 15-year civil war by disarming every other militia, Hezbollah alone was allowed to keep its weapons, justified at the time by the ongoing Israeli occupation. That exception, meant to be temporary, became close to permanent: Israel withdrew from most of the south in 2000, but Hezbollah kept building up its arsenal, fighting a month-long war with Israel in 2006 that ended with UN Security Council Resolution 1701 demanding -- again -- that all armed groups in Lebanon disarm.",
+      "For nearly two decades, almost nothing happened on that front. Hezbollah's arms were tied up in Lebanon's sectarian power-sharing system, in which no community wants to disarm while the balance of power with its rivals is unsettled, and in the group's role fighting alongside Syria's Assad government and backing Iran's regional \"axis of resistance.\" That calculus cracked after the Israel-Hamas war widened into direct Israel-Hezbollah fighting in 2023-24, which badly degraded Hezbollah's command structure and arsenal, and after Assad's fall in Syria cut off a key supply route. A US-brokered ceasefire in November 2024 explicitly required Hezbollah to disarm south of the Litani River, with the Lebanese army, not Hezbollah, policing the border zone.",
+      "Today's standoff is about what comes next: the army has had real, if partial, success pulling weapons out of the south, but Hezbollah has drawn a hard line against disarming elsewhere, especially in its Beirut strongholds, triggering the clashes making news this week. Hezbollah's leadership still frames its arms as inseparable from its identity and its community's security, while a weakened Iran and a changed regional map have left it with less leverage than at any point since the 2006 war -- making the next few months a genuine test of whether Lebanon's state can finally claim a monopoly on force, or whether the Taif-era compromise simply gets renegotiated again."
+    ],
+    "learn_more": [
+      {
+        "name": "CFR: What Is Hezbollah?",
+        "url": "https://www.cfr.org/backgrounder/what-hezbollah"
+      },
+      {
+        "name": "Atlantic Council: The History and Future of Hezbollah's Disarmament",
+        "url": "https://www.atlanticcouncil.org/blogs/menasource/history-and-future-of-hezbollah-disarmament/"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "West Bengal coal mine disaster toll climbs past 40, India's worst mining disaster in decades",
+      "summary": "The death toll from last Sunday's explosion at the Chinakuri No. 3 mine near Asansol rose to 42 as rescuers kept recovering bodies five days on, Al Jazeera reported. The government has formed a high-level panel to probe the blast, widely blamed on a methane buildup, as families of dozens still unaccounted for keep vigil at the pithead.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+        }
+      ]
+    },
+    {
+      "title": "UK PM Andy Burnham unveils plan to abolish the 700-year-old House of Lords",
+      "summary": "Prime Minister Andy Burnham announced plans to abolish Britain's unelected upper chamber and replace it with an elected \"Senate of the Nations and Regions\" of about 400 members, part of his \"Hope for Britain\" manifesto, Al Jazeera reported. The plan still needs Parliament's approval, with legislation expected in 2027; the Lords' Speaker called it a distraction that risks gridlock between two elected chambers.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria's national grid collapses again, causing a second blackout in days",
+      "summary": "Nigeria's national power grid collapsed again this week after key transmission lines tripped, dropping generation from more than 4,000 megawatts to zero and plunging much of the country into darkness, Nigerian outlets reported. It is the latest in a string of grid failures over the past year, with the Transmission Company of Nigeria yet to explain the cause or offer a restoration timeline.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/energy/again-nigerias-power-grid-collapses-causes-nationwide-blackout/"
+        }
+      ]
+    },
+    {
+      "title": "Germany moves to give intelligence agencies sweeping new powers",
+      "summary": "Germany is finalizing a law letting its intelligence agencies hack foreign systems and take down servers run by hostile state-backed hackers, with most provisions set to take effect by year's end, The New York Times reported. Critics, including the German Bar Association, warn the overhaul blurs the constitutionally mandated line between intelligence services and police.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
+        }
+      ]
+    },
+    {
+      "title": "UK and EU sanction Russia's FSB over cyberattacks on British, Polish power grids",
+      "summary": "The UK sanctioned a unit of Russia's FSB it says almost certainly carried out a cyberattack on Britain's energy sector, the first known Russian state cyber operation of its kind against the UK, in a joint sanctions package with the EU, the UK government announced. The EU and UK had already attributed a December 2025 attack on Poland's power grid, which could have cut power to 500,000 people, to the same unit.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "UK Government",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+        }
+      ]
+    },
+    {
+      "title": "Japan's central bank raises interest rates again, to highest level since 1995",
+      "summary": "Japan's central bank raised its benchmark interest rate again, extending a tightening cycle that has repeatedly pushed rates to their highest levels in three decades, Al Jazeera reported. The move reflects persistent price pressures and marks a further step away from the ultra-low-rate era that defined Japanese monetary policy for a generation.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Modi pushes three-part Ukraine peace plan in Brussels meeting with Zelenskyy",
+      "summary": "Prime Minister Modi held talks with Ukrainian President Volodymyr Zelenskyy in Brussels, pressing a three-part Indian peace proposal aimed at a Black Sea ceasefire, The Indian Express reported. The meeting capped Modi's four-nation tour, during which India also concluded trade agreements with the US, Canada and the EU.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/pm-narendra-modi-meets-volodymyr-zelenskyy-in-brussels-as-india-pushes-3-part-ukraine-peace-plan-11010061/"
+        }
+      ]
+    },
+    {
+      "title": "Assam CM's \"India was of Hindus and will remain so\" remarks stir row at World Hindu Congress",
+      "summary": "Assam Chief Minister Himanta Biswa Sarma told the World Hindu Congress that \"India was of Hindus and will remain so,\" framing it as a response to population-decline anxieties, as RSS chief Mohan Bhagwat separately warned \"demonic forces\" watching Hindu resurgence \"will meet their end,\" The Indian Express reported. The remarks drew criticism from opposition leaders as communally charged ahead of assembly elections.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/himanta-biswa-sarma-assam-hindu-population-decline-mumbai-11011507/"
+        }
+      ]
+    },
+    {
+      "title": "Chhattisgarh CM says assembly-storming protesters came from four states; Congress pushes back",
+      "summary": "Chief Minister Vishnu Deo Sai said tribal protesters who stormed the Chhattisgarh assembly had come from four states, suggesting outside coordination, while Congress demanded he answer why intelligence warnings of the planned gherao went unheeded, The Indian Express reported. The dispute follows an FIR against protesters invoking charges of endangering India's sovereignty.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/chhattisgarh-cm-vishnu-deo-sai-protesters-vandalise-assembly-came-from-4-states-11010617/"
+        }
+      ]
+    },
+    {
+      "title": "Jharkhand minister Deepak Birua dies at 58 after being airlifted for treatment",
+      "summary": "Jharkhand minister and four-time Chaibasa MLA Deepak Birua died at a Mumbai hospital after being airlifted from Ranchi as his health deteriorated, The Indian Express and The Hindu reported. His death leaves a vacancy in the state cabinet and a by-election looming in his constituency.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/jharkhand-minister-and-four-time-chaibasa-mla-deepak-birua-dies-at-58-in-mumbais-kokilaben-hospital-after-his-health-deteriorated-11011456/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "FIFA confirms Netflix wins US broadcasting rights for the 2030 and 2034 World Cups",
+      "body": "FIFA confirmed Netflix has won the rights to broadcast the 2030 and 2034 men's World Cups in the US, ending Fox's long run as the tournament's American broadcaster, Al Jazeera reported. The deal is one of the clearest signs yet that streaming services are displacing traditional broadcasters for the biggest live sports properties.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox"
+        }
+      ]
+    },
+    {
+      "headline": "What Colossal Biosciences' \"resurrected\" dire wolves actually are",
+      "body": "A New York Times examination found that Colossal Biosciences' celebrated \"de-extinct\" dire wolves are, scientifically, gray wolves edited with a small number of dire-wolf-associated gene variants -- not a resurrected species -- complicating the startup's marketing and the broader de-extinction debate. The piece underscores how thin regulatory oversight is for a field moving faster than the science communication around it.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI roundup has China's AI firms fearing they'll become \"cannon fodder\" once cut off from Nvidia's best chips, while today's geopolitics roundup has Japan approving a record $410 billion military buildup explicitly aimed at deterring China. Both treat advanced technology -- chips, weapons -- as something to be hoarded and denied to rivals rather than traded freely. Do you think this techno-nationalist logic is a rational response to real security threats, or a self-fulfilling prophecy that makes the US-China rivalry more dangerous than it needs to be? Pick one of the two stories and say what evidence in it moved you, and forecast: in five years, does the world look more fragmented along these lines, or does economic interdependence win out anyway?",
+    "connection_basis": [
+      {
+        "title": "China's AI firms fear becoming \"cannon fodder\" as Nvidia access narrows",
+        "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+      },
+      {
+        "title": "Japan approves record $410 billion, five-year military buildup to deter China",
+        "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+      }
+    ],
+    "tags": [
+      "us-china",
+      "tech-nationalism",
+      "defense-spending",
+      "ai-policy"
+    ]
+  }
+}
