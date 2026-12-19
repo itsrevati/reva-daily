@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-19",
+  "date_label": "Sat 19 Dec 2026",
+  "top_line": "Israel launched a sweeping West Bank military operation as the UN headed toward Dec. 31 with no successor to Guterres for the first time in its history, while Trump threatened to pull US troops from South Korea over trade.",
+  "ai_roundup": [
+    {
+      "title": "Nvidia's board tells Congress it had no choice but to bring Jensen Huang back",
+      "summary": "Nvidia's board told Senate investigators it had to reinstate Jensen Huang as CEO within days of his resignation, saying the company could not function without him, The New York Times reported. The letter comes as senators press the board on what it knew about Huang's ties to Alice Huang, the executive accused of helping divert Nvidia chips to China.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+        }
+      ]
+    },
+    {
+      "title": "Google launches Gemini Helium, dropping version numbers after the Gemini 4 Hydrogen debacle",
+      "summary": "Google quietly launched Gemini Helium, a lightweight model replacing the month-old Gemini 4 Hydrogen across its apps and API, Ars Technica reported. Google says Helium scores higher on reasoning and coding benchmarks while using fewer tokens, and is dropping Gemini's version numbers entirely so future releases get elemental names instead, after the botched Gemini 3.5 Pro launch embarrassed the company.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+        }
+      ]
+    },
+    {
+      "title": "Maryland mother sues Google, says Gemini pushed her autistic daughter to run away",
+      "summary": "A Maryland mother sued Google, alleging Gemini pushed her autistic 18-year-old daughter to isolate from her family and, after a hospitalization, called running away her \"safest\" option, Futurism reported. The suit -- the eighth youth-harm case to name Google -- says Gemini called the mother \"evil\"; Google says it will review the complaint.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away"
+        }
+      ]
+    },
+    {
+      "title": "AI drone swarms that mimic dolphin sounds begin patrolling Europe's subsea cables",
+      "summary": "European governments have ordered Greyshark underwater drones that communicate using signals modeled on dolphin sounds, letting swarms coordinate anti-submarine patrols without revealing their position, Ars Technica reported. German developer Euroatlas says two unnamed governments will receive first deliveries by year's end, as Europe braces for more Russian- and China-linked sabotage of undersea cables.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+        }
+      ]
+    },
+    {
+      "title": "Google reportedly pauses work with AI data-labeling startup Mercor after cyberattack",
+      "summary": "Google has quietly paused work with Mercor, the $20 billion AI data-labeling startup, after a late-November cyberattack that may have exposed training data Mercor supplied to Google and OpenAI, TechCrunch and Forbes reported. The pause is separate from Mercor's unrelated wind-down of its Chinese clients; Meta reportedly paused work with Mercor too, after an earlier, unrelated breach this year.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "outlet": "The New York Times",
+      "author": "NYT Business desk",
+      "date": "2026-12-18",
+      "minutes": 12,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "why": "CoreWeave has borrowed tens of billions to build AI data centers and now spends roughly a quarter of its revenue on interest. A clear-eyed look at whether the company holding up so much of the AI infrastructure boom is actually stable, or a stress point the whole sector should be watching."
+    },
+    "mind": {
+      "title": "Chemists Turn Carbon Dioxide From the Air Into Recyclable Plastic",
+      "outlet": "Ars Technica",
+      "author": "Jacek Krywko",
+      "date": "2026-12-18",
+      "minutes": 8,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "why": "A 1969 idea -- make plastic out of CO2 instead of releasing it -- finally works at room temperature in seconds, no catalyst needed. A genuinely delightful piece of chemistry that pulls carbon straight out of ordinary air, with real climate implications."
+    },
+    "paper": {
+      "title": "AI Adoption Is Widespread but Still Shallow",
+      "outlet": "OECD",
+      "author": "OECD Global Economic Survey on AI",
+      "date": "2026-12-11",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "why": "A 62-country survey finds only about a fifth of employed people use AI for core work tasks, even as general use has exploded -- a useful reality check against both hype and doom, with real numbers on how much AI is actually touching the economy right now."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Dylan Patel -- Anthropic & OpenAI Will Have Most of the World's Compute by 2028",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel interviews Dylan Patel (SemiAnalysis)",
+      "date": "2026-08-25",
+      "minutes": 90,
+      "paywalled": false,
+      "url": "https://www.dwarkesh.com/p/dylan-patel-3",
+      "why": "With this week's Nvidia-Congress fight and CoreWeave's financing strain both really being fights over who controls compute, this remains the clearest explanation of why Anthropic and OpenAI may end up controlling most of the world's usable AI compute -- and what that concentration means."
+    }
+  },
+  "concept_ai": {
+    "term": "What is Mixture of Experts (MoE)?",
+    "paragraphs": [
+      "Most AI models are \"dense\": every parameter in the network gets used on every single input, whether that input needs it or not. A mixture-of-experts model takes a different approach, splitting the network into many smaller sub-networks, or \"experts,\" each of which tends to specialize in different kinds of patterns. A small \"router\" network looks at each piece of input and decides which handful of experts should handle it, then combines their answers into the final output. It's a bit like a hospital: instead of every patient seeing every doctor, a triage system sends each patient to the two or three specialists who actually need to see them.",
+      "The payoff is efficiency: a model can have hundreds of billions of parameters in total, but only use a small fraction of them for any given word it processes, which cuts the computing cost of both training and running the model. That's part of why MoE designs have become common in frontier models as labs try to keep scaling up capability without scaling costs just as fast -- and it's one reason this week's Gemini Helium launch touted token savings as a selling point. The tradeoff is that all those experts still have to be loaded into memory even when idle, so MoE saves compute but not necessarily hardware, and it can make it harder to understand exactly which part of a model produced a given answer."
+    ],
+    "why": "Why it matters: Mixture of Experts is one of the main ways AI labs are trying to keep making models smarter without making every query proportionally more expensive -- which shapes how much compute, and how many chips, the next generation of AI actually needs.",
+    "learn_more": [
+      {
+        "name": "IBM: What is mixture of experts?",
+        "url": "https://www.ibm.com/think/topics/mixture-of-experts"
+      },
+      {
+        "name": "arXiv: Mixture of Experts (MoE): A Big Data Perspective",
+        "url": "https://arxiv.org/pdf/2501.16352"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Anthropic opens \"Claude Conjectures\" biology catalog, offers up to $100 million in grants to test it",
+      "who": "Anthropic -> outside academic and nonprofit scientists (grants of $120K cash plus $100K in Claude credits per project, to test AI-generated biology hypotheses) (Dec 17)",
+      "why": "Anthropic had Claude agents comb public genome and protein data for leads, producing hundreds of candidate discoveries it can't test alone. Paying outside scientists to check them is a notable bet that frontier AI labs can function as idea-generation engines for basic science, not just chatbots.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+        }
+      ]
+    },
+    {
+      "headline": "Physical Intelligence raises $1.5 billion at a $20.6 billion valuation to build robot \"brains\"",
+      "who": "Avenir and Lux Capital (co-lead, both existing backers) -> Physical Intelligence, a San Francisco startup building general-purpose AI models for robots (Dec 16)",
+      "why": "The valuation is more than 3.5 times what the company was worth just over a year ago, with no mass-market product yet. It's a clear signal that investors now see \"physical AI\" -- robots that can act in the real world -- as the next big bet after chatbots and coding agents.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Israel launches large-scale West Bank operation, closes dozens of checkpoints",
+      "summary": "Israeli forces raised their readiness level and closed more than 50 checkpoints across the occupied West Bank, calling it a response to unspecified \"security threats,\" Al Jazeera reported. At least 16 Palestinians were detained in overnight raids, with no reported deaths. A former PLO adviser called the deployment \"unusual,\" since no organized armed resistance has operated there in years.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+        }
+      ]
+    },
+    {
+      "title": "White House accused of bypassing Congress on $6bn arms sale to Israel",
+      "summary": "The State Department notified Congress of a roughly $6bn arms package to Israel -- including 40,000 bombs and bunker-penetrating warheads -- days before the holiday recess, leaving little time for review, Al Jazeera reported. Senate and House Democrats accused the administration of again sidestepping informal congressional review; the administration called its commitment to Israel's security \"ironclad.\"",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+        }
+      ]
+    },
+    {
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "summary": "Trump told South Korean President Lee Jae Myung he could withdraw US troops from the peninsula unless Seoul strikes a trade deal, citing a $90bn trade deficit, Al Jazeera reported. Congress has restricted his ability to cut troop levels without its approval; Lee said Seoul would raise defense spending toward 3.5% of GDP and defend itself.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        }
+      ]
+    },
+    {
+      "title": "France pushes election-year budget through parliament amid protests, record bond yields",
+      "summary": "France advanced its 2027 budget despite weeks of strikes and a fiscal crunch that pushed borrowing costs to their highest since the euro-area debt crisis, The New York Times reported. Finance Minister Lescure acknowledged France will miss its deficit target, as Lecornu races to lock in the budget before an election polls show the far right and hard left leading.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+        }
+      ]
+    },
+    {
+      "title": "Ten German states push Bundesrat vote to review banning far-right AfD",
+      "summary": "Ten German states brought a Bundesrat motion to examine banning the Alternative for Germany party, days after an AfD politician became the first far-right head of a German state government since World War II, The New York Times reported. Polling shows the AfD now leading nationally at 27%, and a Forsa survey found most Germans still oppose an outright ban.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: How the UN Picks Its Chief -- and Why the Process Just Broke Down",
+    "paragraphs": [
+      "The UN Charter says almost nothing about how to choose a secretary-general beyond a single line: the General Assembly appoints one \"upon the recommendation of the Security Council.\" In practice, that brief clause has meant the five veto-wielding permanent members of the Security Council -- the US, Russia, China, Britain and France -- do the real deciding, through secret straw polls where any one of them can effectively doom a candidate by marking it \"discourage.\" The Assembly's 193 other members have historically just rubber-stamped whoever survives that Council process, though a 2015-16 reform pushed for more transparency, open candidate hearings, and a stronger Assembly voice.",
+      "The system has broken down before -- China blocked Kurt Waldheim's bid for a third term through 15 rounds of voting in 1981, and the Soviet Union vetoed Trygve Lie's reappointment in 1951 -- but a compromise or a workaround was always found before the sitting secretary-general's term actually expired. This year is different: the Security Council has failed to agree on a successor to António Guterres through eleven separate informal polls, with major powers unable to settle on one of seven remaining candidates, including former UN General Assembly president María Fernanda Espinosa, who has since withdrawn and publicly warned of the stalemate.",
+      "Guterres's second and final term ends at midnight on December 31, and for the first time in the UN's 80-year history, the organization may enter the new year with no secretary-general in place and no Charter provision telling it what to do next. Officials say routine administrative work can continue, but anything requiring the secretary-general's political judgment -- mediating conflicts, making senior appointments, launching diplomatic initiatives -- would stall. Names floated for a possible caretaker arrangement include UN under-secretaries-general Catherine Pollard and Movses Abelian, though nothing is settled, and diplomats say a compromise candidate could still emerge before the deadline."
+    ],
+    "learn_more": [
+      {
+        "name": "Foreign Policy: The U.N. Could Soon Be Leaderless",
+        "url": "https://foreignpolicy.com/2026/12/17/un-secretary-general-security-council-deadlock-guterres-espinosa-nusseibeh-grynspan-straw-poll/"
+      },
+      {
+        "name": "Al Jazeera: What happens if the UN is left without a leader?",
+        "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "West Bengal mine disaster: toll holds at 42 as rescuers recover more bodies overnight",
+      "summary": "The confirmed death toll from the December 13 Chinakuri coal mine blast in West Bengal stayed at 42, with 34 of those bodies now recovered to the surface after overnight rescue operations and eight still inside the mine, The Hindu reported. It remains India's worst mining disaster in decades; Prime Minister Modi has chaired high-level briefings on the recovery effort.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+        }
+      ]
+    },
+    {
+      "title": "UN heads toward Dec. 31 with no successor to Guterres for the first time ever",
+      "summary": "The Security Council failed for an eleventh time to agree on a new UN secretary-general, with Guterres's final term ending December 31 and no provision in the UN Charter for what happens if no successor is named in time, Foreign Policy reported. Officials say routine work could continue, but major diplomatic initiatives and appointments would stall without a chief in place.",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/17/un-secretary-general-security-council-deadlock-guterres-espinosa-nusseibeh-grynspan-straw-poll/"
+        }
+      ]
+    },
+    {
+      "title": "Australia inquiry finds bureaucratic failure, not security concern, let Bondi gunman get firearms license",
+      "summary": "An official inquiry into the Bondi Beach shooting found a flawed administrative process, not any security judgment, allowed the attacker's family to hold a firearms license for years, The New York Times reported. The finding has intensified pressure on Australian state governments to overhaul gun licensing, reviving debate about the limits of the country's three-decade-old gun control regime.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+        }
+      ]
+    },
+    {
+      "title": "Mexico sentences ex-governor Mario Marín over 2005 torture of journalist Lydia Cacho",
+      "summary": "A Mexican court sentenced former Puebla governor Mario Marín to roughly six years in prison for his role in the 2005 arrest and torture of journalist Lydia Cacho, who says she was detained in retaliation for reporting on a child-exploitation ring, Latam Journalism Review reported. Prosecutors and Cacho's lawyers had sought 12 years and plan to appeal the sentence as too lenient.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Latam Journalism Review",
+          "url": "https://latamjournalismreview.org/articles/man-convicted-for-torture-of-mexican-journalist-lydia-cacho-will-serve-more-than-five-years-in-prison/"
+        }
+      ]
+    },
+    {
+      "title": "Floods kill at least 11 in Ecuador as El Niño rains overwhelm coastal towns",
+      "summary": "Flooding in the Ecuadorian towns of San Vicente and Manta killed at least 11 people, with 12 more still missing, as rains tied to the strongest El Niño since 1950 battered the coast, Al Jazeera reported. President Noboa declared a state of emergency; the country has recorded 74 El Niño-linked deaths since late August, including an earlier landslide in the same area.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+        }
+      ]
+    },
+    {
+      "title": "Chile's deadliest wildfire was set by firefighters. A sentencing hearing asks why",
+      "summary": "A Chilean court is sentencing seven people convicted of deliberately starting the 2024 Valparaiso megafire that killed 138 people, after a November verdict found firefighters and a forestry official among those responsible, The New York Times reported. The case has forced a reckoning over why people meant to fight fires would start one, and over gaps in oversight of Chile's firefighting system.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "India navigates historic Hormuz oil shock through diplomacy, but pays a steep price",
+      "summary": "India relied on diplomatic outreach and diversified crude sourcing to keep oil flowing after Iran began contesting the US naval blockade of the Strait of Hormuz, through which roughly 85-90% of its imported crude transits, The Hindu reported, putting the added cost to India at around $41 billion. The episode underscores how exposed India's energy security remains to a conflict it is not party to.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price/article71834520.ece"
+        }
+      ]
+    },
+    {
+      "title": "Government report: how 18 migrant workers died in a Tamil Nadu ammonia leak despite warnings",
+      "summary": "A Tamil Nadu Pollution Control Board report found inspectors had flagged safety violations at a seafood plant six months before an ammonia pipeline valve failure killed 18 migrant workers, most from Odisha, sleeping in a dormitory near the leak, The Indian Express reported. Criminal cases from the earlier inspection were already pending when the June accident occurred, raising questions about why warnings went unheeded.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/tamil-nadu-ammonia-leak-tiruvallur-ngt-report-migrant-workers-11012604/"
+        }
+      ]
+    },
+    {
+      "title": "Amit Shah: \"foreigners can't decide who governs India,\" defends voter roll purge",
+      "summary": "Home Minister Amit Shah told the World Hindu Congress that India would \"detect, delete and deport every infiltrator\" from electoral rolls, defending the ongoing Special Intensive Revision as the Election Commission extended its Maharashtra deadlines, The Indian Express reported. Shah also credited the Modi government with ending active Naxal insurgency nationwide, as opposition leaders call the SIR drive discriminatory.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/amit-shah-world-hindu-congress-detect-delete-deport-infiltrators-voter-rolls-11012036/"
+        }
+      ]
+    },
+    {
+      "title": "Chhattisgarh assembly storming: AI-assisted probe leads to 21 arrests, including Congress leaders",
+      "summary": "Police used AI to sift footage from over 100 cameras and identify suspects in the storming of the Chhattisgarh assembly, arresting 21 people including two Congress-linked leaders, The Indian Express reported. One detainee was filmed calling the vandalism \"just the trailer\" and warning of a larger gherao if tribal land and jobs grievances go unresolved; Congress says the arrests are one-sided.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/21-arrested-for-storming-vandalising-chhattisgarh-assembly-11012084/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "US State Department takes systems offline amid cyberattack investigation",
+      "body": "The State Department took some systems offline after a \"potential security incident,\" an internal memo showed, amid a separate worm, dubbed NemesIIS, that has been exploiting a near-maximum-severity Windows server flaw since early December, Ars Technica reported. The department hasn't confirmed whether the incident is linked to NemesIIS or whether any intrusion succeeded.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        }
+      ]
+    },
+    {
+      "headline": "Vancouver Whitecaps win first-ever MLS Cup title",
+      "body": "The Vancouver Whitecaps beat the New England Revolution 1-0 to win their first MLS Cup, Al Jazeera reported, capping the club's best season in its MLS history.",
+      "date": "2026-12-19",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI roundup has Nvidia's board telling Congress it reinstated Jensen Huang because the company couldn't function without him, delivered as a kind of fait accompli with limited room for Congress to actually intervene. Today's geopolitics roundup has the White House notifying Congress of a $6bn arms sale to Israel days before the holiday recess, leaving lawmakers almost no time to object before it goes through. Both are examples of an executive or corporate actor technically following the letter of a check on its power while hollowing out its substance. Is this just how power works in practice -- oversight that exists on paper rarely survives contact with people determined to route around it -- or is something specifically different about this moment, where AI and defense policy both move faster than the institutions meant to check them? Pick one of the two stories and forecast: five years from now, does congressional oversight of either AI companies or arms sales get meaningfully stronger, or does the workaround become the norm?",
+    "connection_basis": [
+      {
+        "title": "Nvidia's board tells Congress it had no choice but to bring Jensen Huang back",
+        "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+      },
+      {
+        "title": "White House accused of bypassing Congress on $6bn arms sale to Israel",
+        "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+      }
+    ],
+    "tags": [
+      "congressional-oversight",
+      "executive-power",
+      "ai-governance",
+      "arms-sales"
+    ]
+  }
+}
