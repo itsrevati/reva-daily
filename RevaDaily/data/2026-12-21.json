@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-21",
+  "date_label": "Mon 21 Dec 2026",
+  "top_line": "Iran's Revolutionary Guard reported its worst single day of Hormuz ship attacks yet as the US blockade grinds toward ten months, Timothée Chalamet's SNL plea for AI \"guardrails\" drew bipartisan Senate praise, and Malaysia's ruling coalition fractured as a key partner walked out.",
+  "ai_roundup": [
+    {
+      "title": "Timothée Chalamet's SNL plea for AI \"guardrails\" draws bipartisan Senate praise",
+      "summary": "Hosting Saturday Night Live, Chalamet closed the show by urging lawmakers to \"put some guardrails on\" AI, admitting he's \"not an expert.\" Incoming Senate Majority Leader Chuck Schumer called him \"100% correct\" and pledged AI guardrails as a top 2027 priority; Senators Warren, Kelly, Hickenlooper and Slotkin also endorsed the message on X.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716"
+        }
+      ]
+    },
+    {
+      "title": "Epic Games bars its own game content from AI training, even while \"all in on AI\"",
+      "summary": "Epic is rewriting its terms of service to bar using code or content from Fortnite, Rocket League and Fall Guys to train generative AI, effective January 21. The change is notable because CEO Tim Sweeney has repeatedly said Epic is \"all in on AI\" for building its own games faster -- just not with its intellectual property as training fuel.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "PCMag",
+          "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data"
+        }
+      ]
+    },
+    {
+      "title": "China's AI industry sinks into gloom as US chip and anti-distillation curbs bite",
+      "summary": "Shares of Chinese AI labs Z.ai and MiniMax have fallen roughly 80% from their peaks, the Financial Times reports, as US restrictions on advanced chips and on \"distillation\" -- training cheaper models by copying a rival's outputs -- widen the performance gap with American labs and dent investor confidence in China's AI champions.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd"
+        }
+      ]
+    },
+    {
+      "title": "China's Wang Yi warns US against raising a \"silicon curtain\" over AI",
+      "summary": "As the US Senate moved closer to new AI chip export controls, Chinese Foreign Minister Wang Yi warned against erecting a \"silicon curtain\" between the two countries -- among the most senior Chinese officials yet to use the phrase. The remark underscores how central chip access has become to US-China tension this year.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls"
+        }
+      ]
+    },
+    {
+      "title": "Texas AI data center developers are betting a Democratic governor won't actually stop them",
+      "summary": "Governor-elect Gina Hinojosa campaigned on an immediate moratorium on new Texas data centers, putting an estimated 13.3 gigawatts of projects at risk. But developers and analysts say sunk costs, a GOP-held state Senate and projects already under construction make a real pause unlikely, even as the AI buildout's energy demands fuel backlash.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Tech Hype and the American Dream of the Middle Class",
+      "outlet": "Tech Policy Press",
+      "author": "Michelle Venetucci",
+      "date": "2026-12-16",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.techpolicy.press/tech-hype-and-the-american-dream-of-the-middle-class/",
+      "why": "An economic anthropologist's ethnographic look at why tech hype persists: ordinary Bay Area tech workers, not just executives, have their mortgages and retirement accounts tied to continued company growth through equity pay. A sharp companion to today's stories about a rattled Chinese AI sector and a Texas political fight over the AI buildout -- it explains who else has a stake in the hype not stopping."
+    },
+    "mind": {
+      "title": "AI Engineers Are Having Their Oppenheimer \"Destroyer of Worlds\" Moment",
+      "outlet": "Nautilus",
+      "author": "Kristen French",
+      "date": "2026-09-10",
+      "minutes": 14,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://nautil.us/ai-engineers-are-having-their-oppenheimer-destroyer-of-worlds-moment-1284956/",
+      "why": "Three months old but holds up well against this week's news: a historically grounded look at frontier AI researchers -- several named, with specific probability estimates -- voicing Oppenheimer-level regret about the technology they're building, framed against the Manhattan Project scientists who tried and failed to speak up before Hiroshima."
+    },
+    "paper": {
+      "title": "How Does AI Change Labor Demand? Evidence from 41 Countries",
+      "outlet": "Stanford Digital Economy Lab / GovAI working paper",
+      "author": "Bharat Chandar and Bouke Klein Teeselink",
+      "date": "2026-11-05",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf",
+      "why": "Using 1.25 billion job postings and 154 million employment records across 41 countries, this finds AI-adopting multinationals shrink their junior workforce share while growing senior roles -- without any country yet showing an aggregate employment decline. Readable without a stats background, and a useful counterweight to both doomer and dismissive takes on AI and jobs."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "WarTalk: Colin Kahl on AI",
+      "outlet": "ChinaTalk",
+      "author": "Jordan Schneider, with Colin Kahl",
+      "date": "2026-12-14",
+      "minutes": 63,
+      "paywalled": false,
+      "url": "https://www.iheart.com/podcast/256-chinatalk-30930142/episode/wartalk-colin-kahl-on-ai-352184597/",
+      "why": "Stanford's Colin Kahl, former Pentagon policy chief, argues drones, cheap missiles and AI are making decisive wars rarer while making smaller, messier ones -- like Iran's -- harder to end, and walks through why a politically salient \"AI Chernobyl\" accident feels likely within two years. Lands hard against today's Hormuz escalation."
+    }
+  },
+  "concept_ai": {
+    "term": "What is mechanistic interpretability?",
+    "paragraphs": [
+      "A large language model is, to the people who build it, mostly a black box: billions of numbers tuned by gradient descent until the system produces useful text, with no human having written or fully inspected the \"logic\" inside. Mechanistic interpretability is the attempt to open that box -- to reverse-engineer a trained network's internal computations into human-understandable concepts and steps, the way you might reverse-engineer a compiled program back into readable code, rather than judging the model only by what it outputs.",
+      "The main obstacle is that individual neurons are usually \"polysemantic\" -- a single neuron can fire for Nubian music, tax law and golden retrievers all at once, because the model is packing more concepts than it has neurons to spare. A technique called sparse autoencoders helps by re-expanding a layer's activity into many more, sparser \"features\" that each track one coherent idea -- Anthropic's researchers, for instance, found a single feature in Claude that fires on anything related to the Golden Gate Bridge. It's slow, expensive work, done feature by feature, which is why safety researchers increasingly treat it as a bottleneck on real AI safety, not an academic curiosity."
+    ],
+    "why": "Why it matters: if nobody can see what's actually happening inside a model, both a company's safety claims and any outside audit of them are acts of faith -- the exact gap interpretability research is trying to close, and why investors just backed a dedicated interpretability startup, Goodfire, with $200 million.",
+    "learn_more": [
+      {
+        "name": "Anthropic: Towards Monosemanticity",
+        "url": "https://www.anthropic.com/news/towards-monosemanticity-decomposing-language-models-with-dictionary-learning"
+      },
+      {
+        "name": "LessWrong: A Gentle Introduction to Sparse Autoencoders",
+        "url": "https://www.lesswrong.com/posts/8YnHuN55XJTDwGPMr/a-gentle-introduction-to-sparse-autoencoders"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Ramp raises $3 billion at $78 billion valuation, nearly doubling in six months",
+      "who": "Coatue Management (lead), with Thrive Capital, Founders Fund and TPG -> Ramp, an AI-driven corporate spend and finance platform ($3 billion round, Dec 16)",
+      "why": "The valuation is up from $60 billion in October and $44 billion in June -- a near-doubling in six months -- with Ramp crediting AI tooling for the growth and projecting over $2.5 billion in annualized revenue by year's end. It's one of the clearer signs that some AI-era valuations are tracking real, fast-growing revenue rather than pure hype.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
+      ]
+    },
+    {
+      "headline": "Cyera raises $1 billion at $20 billion valuation to police AI agents",
+      "who": "Cyberstarts (lead), with Accel, Blackstone and Goldman Sachs Alternatives -> Cyera, an AI data-security startup ($1 billion round, Dec 16)",
+      "why": "The valuation is up about 67% from $12 billion in June, as Cyera pivots from classic data security toward monitoring and controlling autonomous AI agents inside companies. The round is a bet that as firms hand more work to AI agents, securing what those agents can see and do becomes its own large market.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Iran reports worst day of Hormuz ship attacks yet as US blockade grinds on",
+      "summary": "A tanker and bulk carrier caught fire after projectile strikes in the Strait of Hormuz; Iran's Revolutionary Guard said it hit at least eight vessels Thursday, the most in a single day since the war began. The US says it has redirected 174 ships and disabled seven trying to break its blockade; Iran shows no sign of yielding.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Car bomb kills Iranian company employee near Tehran in suspected assassination",
+      "summary": "A car exploded in Safadasht, 65km west of Tehran, killing a senior employee of a \"knowledge-based company\" and his driver; Iranian state media called it a targeted assassination. No one has claimed responsibility, but Iran has long blamed Israel for killing its scientists, and US officials reportedly discussed targeting Iranian leaders in November.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine hits Kerch Bridge again with homegrown missiles, severs Crimea rail link",
+      "summary": "Ukraine's military said more than 20 strikes using domestically made Flamingo and Neptune missiles damaged the Kerch Bridge's arch, pillars and rail line, halting transport to Crimea and causing blackouts, days after a Trump-brokered holiday ceasefire. Russia said it intercepted over 200 drones and missiles and vowed to rebuild the bridge \"stronger than before.\"",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Macron to visit Lebanon peacekeepers as Hezbollah-government standoff intensifies",
+      "summary": "France's president plans to visit UN peacekeepers in southern Lebanon as their nearly five-decade mission winds down by year's end. The trip comes days after a shooting at a mass Hezbollah rally against the government's US-backed disarmament push killed one person and injured 23, with Hezbollah's leader threatening further protests.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Lebanese judge issues arrest warrants for four ex-military chiefs over 2020 Beirut blast",
+      "summary": "Judge Tarek Bitar ordered the arrest of four former senior military officials, including ex-army chief Jean Kahwaji, over the 2020 port explosion that killed at least 220 people. Investigators say officials knew the stored ammonium nitrate was dangerous but failed to act; the case has faced years of political interference and legal challenges.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Yemen's Unfinished War and the Houthi-Saudi Standoff",
+    "paragraphs": [
+      "Yemen's civil war began in 2014, when the Houthi movement -- rooted in Zaydi Shia communities of the north and originally formed in the 1990s partly in reaction to Saudi-backed religious influence -- seized the capital Sanaa and pushed the internationally recognized government south. In March 2015, a Saudi-led coalition, backed at the time by the US and UK, intervened militarily to restore that government, framing the war as a front line against Iranian expansion. What followed was one of the world's worst humanitarian catastrophes: years of bombing, blockade and famine that killed hundreds of thousands of Yemenis, directly and indirectly, and displaced millions more.",
+      "Iran's exact level of control over the Houthis is genuinely disputed -- the group denies being a simple proxy and says it builds its own weapons -- but Tehran has long supplied arms, training and funding, and the Houthis have used that support to strike far beyond Yemen's borders: missiles and drones have hit Saudi oil facilities, Emirati airports, and, since late 2023, commercial shipping in the Red Sea, which the group ties to solidarity with Gaza. A UN-brokered truce in 2022 brought years of relative, if tense, calm.",
+      "That calm ended in mid-2026, when fighting resumed amid the wider US-Israel war on Iran, with the Houthis accusing Saudi Arabia of bombing Houthi-held territory and firing back. The conflict now blurs directly into the broader regional war: this week alone brought a Houthi drone strike on a Saudi gas facility, fighting in Taiz, and a Saudi-led strike setting a ship ablaze at a Yemeni port -- each a reminder that Yemen's own unfinished civil war and the region's Iran-Israel-US confrontation have become, for practical purposes, one fight."
+    ],
+    "learn_more": [
+      {
+        "name": "Al Jazeera: A simple guide to the Yemen conflict",
+        "url": "https://www.aljazeera.com/news/2026/9/21/a-brief-history-of-the-yemen-conflict"
+      },
+      {
+        "name": "CFR: Yemen Crisis",
+        "url": "https://www.cfr.org/backgrounder/yemen-crisis"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "US Senate blocks defense bill, risking first failed NDAA in six decades",
+      "summary": "The Senate again failed to advance the $1.15 trillion defense policy bill after Democrats demanded language restricting spending on the US-Israeli war on Iran. Majority Leader John Thune said bipartisan talks had failed to find compromise language, leaving the annual defense authorization act at risk of lapsing for the first time in over 60 years.",
+      "date": "2026-12-20",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+        }
+      ]
+    },
+    {
+      "title": "China confirms first MERS cases since 2015, one death, in Xinjiang",
+      "summary": "Chinese authorities confirmed three cases of Middle East respiratory syndrome in Urumqi, Xinjiang -- one fatal, one recovered, one improving -- the country's first since an imported 2015 case. Officials haven't said whether the infections were locally acquired or imported; more than 2,600 MERS cases have been confirmed worldwide since 2012, mostly in the Middle East.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+        }
+      ]
+    },
+    {
+      "title": "Malaysia's key coalition partner quits, threatening PM Anwar's government",
+      "summary": "Barisan Nasional said it will pull its ministers from Malaysia's unity government, accusing PM Anwar Ibrahim of planning to replace its leader, Ahmad Zahid Hamidi, as deputy PM. Anwar keeps a slim majority with independent support but loses the two-thirds needed for constitutional reforms; the exit follows state elections in which BN's UMNO outperformed Anwar's bloc.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Thai police rescue 240 trafficking victims held on remote islands",
+      "summary": "Two Bangladeshi men who swam ashore in Krabi province led police to a trafficking ring holding 240 people, mostly Bangladeshi and Rohingya migrants lured with promises of work in Malaysia. Victims described one meal a day, beatings for escape attempts and ransom demands of about $2,400 each; warrants have been issued for three Thai nationals.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "UK crime agency calls international drug-rape networks a \"global threat\"",
+      "summary": "Britain's National Crime Agency says it has uncovered hundreds of online networks, inspired by the Gisèle Pelicot case, dedicated to drugging and sexually assaulting women, with thousands of users worldwide. The investigation, ongoing since October 2025, has produced dozens of UK arrests and helped trigger about 30 more abroad, but officials say they don't know how many women have been victimized.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "National Crime Agency",
+          "url": "https://www.nationalcrimeagency.gov.uk/news/sexual-offending-domestic-abuse-and-online-abuse-networks-uncovered-as-law-enforcement-and-prosecutors-launch-coordinated-national-response"
+        }
+      ]
+    },
+    {
+      "title": "Iraq and Kurdish authorities strike border-security deal after court fight over oil",
+      "summary": "Baghdad and the Kurdish regional government agreed to a joint command coordinating security at the region's international borders, days after Iraq's top court ruled the federal government could deploy troops there over Kurdish objections. The deal follows a crackdown on oil smuggling and on the Iran-aligned Kataib Hezbollah militia, both tied to control of border revenue.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "West Bengal mine operator's officials denied urgent bail hearing as evidence probe continues",
+      "summary": "Calcutta High Court declined to urgently hear an anticipatory bail plea from Chinakuri-3 mine operator officials, as police continue investigating the destruction of evidence after a methane blast killed 42 miners. A workers' union says it warned regulators of dangerous methane buildup two days before the explosion, in India's worst mining disaster in decades.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-3-mine-operators-officials-move-calcutta-high-court-for-anticipatory-bail-urgent-hearing-refused/article71840687.ece"
+        }
+      ]
+    },
+    {
+      "title": "Sonia Gandhi declines comment on voter-roll FIR as Congress calls case baseless",
+      "summary": "Questioned outside Parliament about the FIR alleging her name was fraudulently added to 1980 electoral rolls before her 1983 citizenship, Sonia Gandhi said only, \"I have nothing to add.\" Congress MP Abhishek Singhvi said no forged document has been produced and accused the BJP of using the case to deflect from inflation and unemployment.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-reaction-mallikarjun-kharge-winter-session-lok-sabha-850-seats-11014753/"
+        }
+      ]
+    },
+    {
+      "title": "Meta restricted 5.4 million posts in India under fast-takedown rules, up 100-fold",
+      "summary": "Meta restricted more than 5.4 million posts and accounts in India in the first half of 2026, up from about 53,000 in 2025, after a February rule cut platforms' takedown window to three hours. Critics, including Congress, say the rules let automated enforcement selectively silence government critics; concerns about overblocking have also mounted.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
+        }
+      ]
+    },
+    {
+      "title": "Only Christian family in Jharkhand village allegedly attacked over Christmas gathering",
+      "summary": "A video surfacing 10 days later led to an FIR against a group, allegedly linked to a right-wing outfit, accused of barging into an Adivasi Christian family's home in Deepatoli village, beating guests including a pastor, and forcing deletion of video evidence. The family, Christian for over a decade, says it has faced harassment, including being denied water access, before.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/pre-christmas-dinner-christian-family-jharkhand-village-attacked-11014882/"
+        }
+      ]
+    },
+    {
+      "title": "Two tankers with 40 Indian seafarers hit in Iraq drone and Red Sea strikes",
+      "summary": "A drone attack near Iraq's Khor Al Zubair port hit a tanker carrying 21 Indian seafarers, and a projectile struck a second tanker with 19 Indian crew at Yemen's Ras Isa terminal days earlier. Shipping minister Sarbananda Sonowal said all 40 are safe, as Indian seafarers increasingly get caught in Gulf shipping-lane attacks tied to the Iran war.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Egyptian singing legend Mohamed Mounir dies at 72",
+      "body": "The Nubian-heritage singer and actor, nicknamed \"The King,\" blended traditional Nubian melodies with rock, jazz and reggae over four decades, became an anthem-writer of Egypt's 2011 revolution, and had been working to archive Nubian song before his death, Egypt's Ministry of Culture said.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Photojournalist who captured the defining image of 26/11 gunman Kasab dies at 67",
+      "body": "Sebastian D'Souza, who photographed Ajmal Kasab at Mumbai's CSMT station during the 2008 terror attacks and later identified him in court, died after a prolonged illness. His photos, taken from behind pillars with a Nikon, became key trial evidence and won a 2009 World Press Photo honour.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/photojournalist-who-captured-iconic-kasab-image-during-mumbai-2611-attacks-dies/article71840533.ece"
+        }
+      ]
+    },
+    {
+      "headline": "India's astrology app downloads have more than doubled this year, overtaking dating apps",
+      "body": "Downloads hit roughly 190 million in 2026 through November, up over 100% year-on-year, with India now accounting for 67% of global astrology-app downloads, Sensor Tower found. Five of the ten most-downloaded apps now market themselves as \"AI astrology,\" a sign of where consumer AI branding is actually finding demand.",
+      "date": "2026-12",
+      "sources": [
+        {
+          "name": "Sensor Tower",
+          "url": "https://sensortower.com/blog/india-astrology-app-market-2026"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "This week's ChinaTalk WarTalk episode with Colin Kahl argues that drones, cheap missiles and AI-assisted targeting are 'defense-favoring' technologies that make quick, decisive wars rarer -- even as they make smaller, messier, harder-to-finish conflicts like Iran's more common. Iran's Revolutionary Guard just reported its worst single day of Hormuz ship attacks yet, nearly ten months into a war neither side can finish or end. Does the Hormuz stalemate prove Kahl's thesis -- that modern weapons make decisive victory nearly impossible, locking both sides into grinding attrition -- or does it show the opposite, that a blockade and scattered strikes are just a slower, uglier path to the same old war aims? Forecast: a year from now, is the Hormuz standoff still grinding on, or does one side's economy or domestic politics break first?",
+    "connection_basis": [
+      {
+        "title": "WarTalk: Colin Kahl on AI",
+        "url": "https://www.iheart.com/podcast/256-chinatalk-30930142/episode/wartalk-colin-kahl-on-ai-352184597/"
+      },
+      {
+        "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+      }
+    ],
+    "tags": [
+      "iran-war",
+      "military-technology",
+      "strait-of-hormuz",
+      "forecasting"
+    ]
+  }
+}
