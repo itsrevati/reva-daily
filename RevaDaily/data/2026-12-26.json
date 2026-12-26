@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-26",
+  "date_label": "Sat 26 Dec 2026",
+  "top_line": "Russia pounded Kyiv within hours of the Christmas truce lapsing, Sudan accused Ethiopia-backed RSF fighters of a \"declaration of war,\" a US warship's appearance off Cuba drew a Chinese rebuke, and Boko Haram killed 56 Chadian soldiers in one of its deadliest raids in years.",
+  "ai_roundup": [
+    {
+      "title": "China's spies and smugglers are hunting Taiwan's chip secrets, not just Nvidia's",
+      "summary": "New reporting describes a parallel Chinese campaign targeting Taiwan directly: front companies, recruited engineers and smugglers trying to extract chip designs and equipment from TSMC's ecosystem, distinct from the Nvidia-chip-smuggling cases making headlines. Taiwanese and US officials say the effort has intensified alongside export controls, treating Taiwan's fabs as a target as valuable as finished chips.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+        }
+      ]
+    },
+    {
+      "title": "King Charles uses Christmas address to warn of AI dangers",
+      "summary": "In his Christmas Day broadcast, King Charles III warned that humanity has \"little time to lose\" in setting guardrails on artificial intelligence, extending warnings he gave tech executives at Buckingham Palace earlier this month. The address paired AI risk with his usual themes of service and compassion, an unusual venue for a head of state's most pointed AI warning yet.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        }
+      ]
+    },
+    {
+      "title": "Survey: Western publics remain deeply distrustful of AI heading into 2027",
+      "summary": "A new survey roundup finds distrust of AI hardening across Western countries, with English-speaking publics consistently more negative than continental Europeans. Majorities say AI is advancing too fast and don't trust companies promoting it, even as adoption keeps rising. The gap between usage and trust is widening, not closing, despite a year of safety pledges from major labs.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX's orbital data center ambitions alarm astronomers",
+      "summary": "SpaceX and AI infrastructure firm Starmind are pitching data centers in orbit to dodge terrestrial power and land constraints, but astronomers warn swarms of reflective, heat-radiating satellites could ruin ground-based observation of the night sky, compounding complaints already lodged against Starlink's brightness. No regulatory body currently governs orbital light pollution at this scale.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang's return exposes the limits of Silicon Valley's founder myth",
+      "summary": "A Verge analysis uses Nvidia's board rehiring Jensen Huang, days after forcing him out, to question Silicon Valley's reflexive deference to founder-CEOs. It argues the episode shows boards treat founders as irreplaceable brands even amid real governance failures, a dynamic now under fresh scrutiny as Congress presses Nvidia's board to testify about what it knew.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "Angels and AI",
+      "outlet": "ChinaTalk",
+      "author": "Iris Chen",
+      "date": "2026-12-10",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": true,
+      "url": "https://www.chinatalk.media/p/angels-and-ai",
+      "why": "A Shanghai-born essayist argues Western AI discourse borrows medieval Christian angelology -- AI as angel, demon or god -- while Confucian thought's relational, change-based cosmology produces a calmer Chinese stance toward the same technology. A sharp, unusual lens on why East and West argue past each other on AI risk."
+    },
+    "mind": {
+      "title": "The great Italian wine heist: who stole 30,000 bottles from a high-end winery?",
+      "outlet": "The Guardian",
+      "author": "Guardian staff",
+      "date": "2026-12-26",
+      "minutes": 9,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "why": "A true-crime romp through Tuscany: tens of thousands of bottles vanished from the storied Marchesi Antinori estate, and investigators are still untangling how. Pure escapism with no AI or news-cycle angle -- a Boxing Day palate cleanser."
+    },
+    "paper": {
+      "title": "AI Agents Can Self-Govern",
+      "outlet": "arXiv (cs.AI)",
+      "author": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, et al.",
+      "date": "2026-12-04",
+      "minutes": 14,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.07908",
+      "why": "Using Elinor Ostrom's theory of managing shared resources, the authors show AI agents can reliably catch, retract and expel cheaters among themselves without human intervention -- but argue that power should stay narrowly limited to policing, not rule-setting. Lands right after this month's OpenAI agent-swarm mishap and Anthropic's multi-agent constitution rewrite."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "The Nvidia Scandal Spotlights China's Evasion of U.S. Chip Export Controls",
+      "outlet": "The Spillover (CFR)",
+      "author": "Rebecca Patterson, with Edward Fishman and Chris McGuire",
+      "date": "2026-11-17",
+      "minutes": 35,
+      "paywalled": false,
+      "url": "https://www.cfr.org/podcasts/spillover/the-nvidia-scandal-spotlights-chinas-evasion-of-u-s-chip-export-controls",
+      "why": "Two former US sanctions and NSC officials walk through exactly how chips keep reaching China despite controls -- essential background now that reporting has moved from Nvidia's distributors to spies targeting Taiwan's fabs directly. A month old but still the clearest explainer of the mechanics behind this week's news."
+    }
+  },
+  "concept_ai": {
+    "term": "What is fine-tuning?",
+    "paragraphs": [
+      "Training a large language model from scratch costs tens or hundreds of millions of dollars and consumes oceans of text. Most organizations that want a custom AI skip that entirely and start from a model someone else already trained -- then fine-tune it: continuing the training process on a much smaller, task-specific set of examples so the model shifts its behavior toward a particular job, tone or domain, like legal drafting, customer support in a specific industry, or a company's house style.",
+      "Fine-tuning doesn't touch everything the base model knows; it nudges the model's existing weights rather than rebuilding them. Cheaper variants, grouped under the label \"parameter-efficient fine-tuning,\" update only a small slice of the model's parameters, which is why a startup with a few thousand examples and a modest budget can meaningfully customize a frontier model. The tradeoffs are real, though: fine-tuning on narrow or biased data can make a model worse outside that narrow task, and it is a poor way to teach a model new facts -- retrieval or search is better suited to that."
+    ],
+    "why": "Why it matters: fine-tuning is the main lever companies pull to turn a generic frontier model into \"their\" AI product, which is exactly why this week's stories about data-training startups, enterprise AI deals and model customization keep circling back to it.",
+    "learn_more": [
+      {
+        "name": "IBM: What is fine-tuning?",
+        "url": "https://www.ibm.com/think/topics/fine-tuning"
+      },
+      {
+        "name": "Coursera: What Is Fine-Tuning?",
+        "url": "https://www.coursera.org/articles/what-is-fine-tuning"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Brain Co. raises $150 million Series B at a $1 billion valuation to sell AI agents to regulated industries",
+      "who": "Kleiner Perkins (lead), with Bezos Expeditions, Uncork Capital and Jared Kushner's Affinity Partners -> Brain Co., which builds AI agents for insurance underwriting, claims and permitting ($150 million Series B)",
+      "why": "Five times the size of Brain Co.'s Series A just over a year ago, the round signals investor appetite for AI that automates slow, regulated back-office work rather than chasing consumer chatbots. Affinity Partners' participation is a reminder of how tightly political and AI-investment networks have become intertwined.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Pulse2",
+          "url": "https://pulse2.com/brain-co-raises-150-million-series-b-at-1-billion-valuation-to-build-ai-first-institutions/"
+        }
+      ]
+    },
+    {
+      "headline": "Delightful AI raises $12.5 million seed to verify AI-generated science and health data",
+      "who": "Seed investors (unnamed in reporting) -> Delightful AI, a data-verification platform for AI used in science and healthcare ($12.5 million seed)",
+      "why": "The round is tiny next to this month's billion-dollar infrastructure deals, but it targets a real gap this week's news keeps surfacing: a separate story found hundreds of science papers already contain AI-fabricated data. Investors are betting verification tooling becomes necessary as AI-assisted research scales.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "The SaaS News",
+          "url": "https://www.thesaasnews.com/news/delightful-ai-raises-12-5m-seed/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Russia hammers Kyiv within hours of Christmas truce lapsing",
+      "summary": "Russian missiles struck Kyiv shortly after the 48-hour Christmas ceasefire ended, Kyiv's mayor said, ending any hope the pause might extend. The truce had largely held through Christmas Day despite scattered accusations of violations from both sides. Zelenskyy had pushed for an extension; Russia never agreed, and the strikes suggest Moscow intends to resume its campaign at full pace.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        }
+      ]
+    },
+    {
+      "title": "Finland says object it shot down was \"likely\" a Russian cruise missile; NATO bolsters defenses",
+      "summary": "Finnish President Alexander Stubb said the object Finnish jets fired on this week was likely a Russian cruise missile, not a drone as first suspected -- an escalation from airspace nuisance to probable weapons incursion. NATO announced it would reinforce air defenses along its eastern flank, folding the episode into the alliance's broader pattern of Russian probing.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        }
+      ]
+    },
+    {
+      "title": "Sudan calls Ethiopian \"aggression\" through RSF a declaration of war",
+      "summary": "Sudan's government escalated its rhetoric against Ethiopia, saying Addis Ababa's alleged backing of RSF paramilitary fighters along their shared border amounts to a declaration of war. Ethiopia denies supporting the RSF, says it remains neutral in Sudan's civil war, and has told RSF elements to stay clear of its territory. The exchange raises fears of a second state being drawn in.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+        }
+      ]
+    },
+    {
+      "title": "Boko Haram kills 56 Chadian soldiers in one of its deadliest attacks in years",
+      "summary": "Boko Haram fighters killed 56 Chadian soldiers in an attack Chad's military disclosed Saturday, among the group's deadliest tolls against Chad's army since a 2020 ambush killed dozens more. The attack underscores the insurgency's persistence around Lake Chad even as international attention has shifted to other African conflicts, including Sudan's civil war and tension on the Horn of Africa.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        }
+      ]
+    },
+    {
+      "title": "US warship appears off Cuba as Trump's pressure campaign escalates; China backs Havana",
+      "summary": "A US warship was spotted near Cuban waters following Trump's renewed threats against Havana, days after he said Washington could act militarily if Cuba is found manufacturing weapons. China's foreign ministry demanded the US \"stop threatening Cuba.\" The Pentagon has been updating operational plans for weeks, though officials say no decision on action has been made.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Washington and Havana's Six-Decade Standoff",
+    "paragraphs": [
+      "The US-Cuba rupture dates to 1960, when Washington imposed a trade embargo after Fidel Castro's government nationalized American property and tightened ties with Moscow. Eisenhower severed diplomatic relations in January 1961; Kennedy inherited and launched the Bay of Pigs invasion that April, a CIA-backed effort by Cuban exiles that failed within days. The botched invasion pushed Castro further toward the Soviet Union, setting up the October 1962 missile crisis, the closest the Cold War came to turning nuclear.",
+      "Kennedy then expanded the trade ban into a full economic embargo with strict travel limits, later hardened by the 1992 Cuban Democracy Act and the 1996 Helms-Burton Act, which extended penalties to foreign firms trading with Cuba. The embargo has outlasted a dozen US presidents and the Cold War itself; the one real thaw came in 2014, when Obama and Raul Castro moved to restore diplomatic ties, a reversal Trump undid in his first term.",
+      "This week's US warship sighting off Cuba and Trump's talk of military action if Havana is \"manufacturing weapons\" extend a pattern that accelerated after Washington's January seizure of Venezuela's Maduro cut off the subsidized oil Cuba had relied on. Fuel shortages have since deepened, and a 2026 executive order already labels Cuba an \"unusual and extraordinary threat.\" Havana calls the threats bluster and says any invader would face \"hell on earth\" -- but six decades of embargo show Washington's Cuba policy rarely stays static for long."
+    ],
+    "learn_more": [
+      {
+        "name": "CFR: U.S.-Cuba Relations Explained",
+        "url": "https://www.cfr.org/backgrounders/us-cuba-relations"
+      },
+      {
+        "name": "Al Jazeera: Is Trump planning to invade Cuba? What we know",
+        "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Pakistan shuts down Al Jazeera's Islamabad bureau",
+      "summary": "Pakistan ordered Al Jazeera's Islamabad bureau closed, the network reported, without detailing the government's stated reason. The closure comes amid Islamabad's intensifying border conflict with Afghanistan and heightened sensitivity to foreign media coverage of both that fight and domestic security operations, adding Pakistan to a growing list of governments restricting the network's access this year.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+        }
+      ]
+    },
+    {
+      "title": "Peru mudslide toll passes 70 as Ecuador landslides kill 17 in record El Nino",
+      "summary": "Peru's mudslide death toll climbed past 70 as rescue crews kept recovering bodies, while separate landslides in Ecuador killed at least 17 people as the same exceptional El Nino system batters the region. The UN has warned the current El Nino will peak in January and remain unusually strong, meaning the death tolls across Latin America are likely still rising.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        }
+      ]
+    },
+    {
+      "title": "At least 19 killed in Christmas Day stampede in Nigeria",
+      "summary": "A stampede during a Christmas Day charity or crowd event in Nigeria killed at least 19 people, authorities said, one of several deadly crowd-crush incidents the country has seen during holiday gatherings in recent years. Details on what triggered the crush were still emerging, with local officials promising a fuller accounting of the circumstances.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+        }
+      ]
+    },
+    {
+      "title": "At least 14 killed in retirement home fire in southern Brazil",
+      "summary": "A fire tore through a retirement home in southern Brazil, killing at least 14 residents, authorities said. Investigators are working to determine the cause and whether the facility met fire-safety requirements, a recurring question after similar deadly fires at care homes elsewhere in Latin America in recent years.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
+        }
+      ]
+    },
+    {
+      "title": "Hezbollah supporters clash with Lebanese security forces after Christmas",
+      "summary": "Hezbollah supporters clashed with Lebanese security forces in Beirut in the days after Christmas, the latest flashpoint in a three-week standoff between the group and a government pushing its disarmament under the US-backed Gaza-adjacent regional deal. The clashes suggest the stalemate is hardening rather than easing as pressure on Hezbollah mounts.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
+        }
+      ]
+    },
+    {
+      "title": "China moves to boost childcare as it confronts a looming demographic crisis",
+      "summary": "China's government announced new measures aimed at encouraging childbirth and expanding childcare support, as it confronts a population that has now declined for several consecutive years. Beijing has tried subsidies and propaganda campaigns before with limited effect; this latest push focuses on reducing the cost and burden of raising young children for working parents.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Avalanches and rockfall kill at least nine in Kashmir and Ladakh",
+      "summary": "Heavy snowfall triggered avalanches and boulder strikes across Jammu and Kashmir and Ladakh, killing at least nine people, including tourists caught on the Banihal-Bandipora route. J&K's chief minister expressed grief over the deaths, and flights from Srinagar airport were cancelled for a second day as adverse weather continued to disrupt the region.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
+        }
+      ]
+    },
+    {
+      "title": "Meghalaya rat-hole mine blast: NDRF, SDRF search for trapped workers a day later",
+      "summary": "A day after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills killed at least five people, NDRF and SDRF teams were deployed to search for others still feared trapped, with autopsies on the recovered bodies scheduled. The area remains largely cut off as officials investigate how the unlicensed mine was operating.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
+        }
+      ]
+    },
+    {
+      "title": "Sheikh Hasina to return to Bangladesh via Bengal land crossing on December 28, party says",
+      "summary": "Ousted Bangladeshi PM Sheikh Hasina will return from Indian exile through the Petrapole-Benapole land border on December 28, her Awami League party announced, as more than 100 party leaders based in Kolkata also explore crossing back. Dhaka's government has dismissed earlier return announcements as bluffs and continues to seek Hasina's extradition.",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/"
+        }
+      ]
+    },
+    {
+      "title": "Chandigarh civic poll results: BJP-SAD alliance wins 18 wards, setback for AAP",
+      "summary": "Final results from Chandigarh's municipal corporation election gave the BJP-SAD alliance 18 wards, a setback for the ruling AAP, which had hoped to consolidate its hold on the union territory. The result adds to a string of recent local polls being read as early signals ahead of broader state contests in the region.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "South African sprinter Clarence Munyai, national 200m record holder, dies at 28",
+      "body": "Clarence Munyai, who holds South Africa's national record in the men's 200 metres, has died at 28, athletics officials confirmed. Tributes from across African athletics described him as one of the continent's fastest sprinters of his generation; the cause of death was not immediately disclosed.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead"
+        }
+      ]
+    },
+    {
+      "headline": "Kim Jong Un attends North Korea's first ski resort opening with daughter in tow",
+      "body": "North Korean leader Kim Jong Un attended the opening of the country's first ski resort, bringing his daughter Kim Ju Ae along in a continued pattern of public appearances widely read as succession signaling. State media have increasingly featured Kim Ju Ae at official events over the past two years.",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "This week's arXiv paper found that AI agents, given the right tools, can police each other -- catching and expelling cheaters -- without a human in the loop, but the authors insist that power should stay narrowly limited to enforcement, never rule-setting. Iris Chen's ChinaTalk essay argues Western AI discourse keeps reaching for medieval angelology -- AI as angel, demon or god -- to process its own anxiety about losing control. Does a result like self-policing AI agents ease that anxiety, or does it feed it (an AI passing judgment on other AIs is arguably the most angelic thing an AI could do)? And where do you come down yourself: is strictly bounding AI autonomy to enforcement-only, as the paper recommends, a real technical safeguard, or just a more comfortable story we tell ourselves about control we may not actually have?",
+    "connection_basis": [
+      {
+        "title": "AI Agents Can Self-Govern",
+        "url": "https://arxiv.org/abs/2612.07908"
+      },
+      {
+        "title": "Angels and AI",
+        "url": "https://www.chinatalk.media/p/angels-and-ai"
+      }
+    ],
+    "tags": [
+      "ai-governance",
+      "multi-agent-systems",
+      "ai-culture",
+      "philosophy-of-ai"
+    ]
+  }
+}
