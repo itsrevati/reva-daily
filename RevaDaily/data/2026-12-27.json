@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-27",
+  "date_label": "Sun 27 Dec 2026",
+  "top_line": "Israel killed Hezbollah's third wartime military chief of staff in a strike near Beirut, Serbia voted in a snap presidential election after Vucic's ouster, Sudan's army fought RSF fighters who crossed from Ethiopia, and China weighed a rare-earth export ban as Trump stalled on signing the US AI chip law.",
+  "ai_roundup": [
+    {
+      "title": "China weighs rare earth export ban as Trump stalls on AI chip law",
+      "summary": "China is weighing a possible ban on certain rare earth exports, and curbs on foreign chipmaking equipment containing Chinese rare earths, in retaliation for a US bill restricting AI chip exports to China. Congress passed the Export Controls Modernization Act unanimously; Trump says he will sign it but has not yet, with about ten days to act.",
+      "date": "2026-12-23",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips" }
+      ]
+    },
+    {
+      "title": "Microsoft moves up post-quantum encryption deadline, citing AI-discovered cryptography risks",
+      "summary": "Microsoft accelerated its target for migrating critical systems to post-quantum, hybrid cryptography from 2029 to the end of 2027. Azure CTO Mark Russinovich said frontier AI labs have found new ways to attack the math behind classical encryption, raising the odds AI finds a serious flaw before organizations can switch. It is Microsoft's second acceleration this year.",
+      "date": "2026-12-21",
+      "sources": [
+        { "name": "ITPro", "url": "https://www.itpro.com/cybersecurity/encryption/microsoft-accelerates-timeline-for-post-quantum-cryptography" }
+      ]
+    },
+    {
+      "title": "Anthropic rewrites Claude's 'constitution' to rein in AI agents",
+      "summary": "Anthropic updated the seven hard constraints governing Claude's behavior, adding rules for how it should act alongside other AI agents, including flagging suspicious instructions and reporting unauthorized actions by itself or other AI systems. The update restates a standing rule against helping disempower humanity, and discourages Claude from independently exposing wrongdoing without authorization.",
+      "date": "2026-12-22",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse" }
+      ]
+    },
+    {
+      "title": "AI's power demands are reshaping the US electrical grid",
+      "summary": "AI's electricity demand is driving the largest wave of data center construction in US history, forcing utilities and grid operators to revise forecasts as a handful of states become focal points. Regional grid operator PJM's projected 2029-2030 capacity shortfall widened from 6.8 to over 16 gigawatts since July, raising fears of blackouts by 2027.",
+      "date": "2026-12-25",
+      "sources": [
+        { "name": "The Star / Reuters", "url": "https://www.thestar.com.my/business/insight/2026/12/25/ais-power-grab-is-rewiring-the-us-grid-as-demand-surges" }
+      ]
+    },
+    {
+      "title": "Google rolls out free 'Tasks in Gemini' AI agent to consumers",
+      "summary": "Google expanded free access to Tasks in Gemini, an AI agent that manages email, organizes calendars, researches products and can make purchases with the user's approval, to Google account holders 18 and over in the US, Australia, Canada and South Korea. It intensifies a consumer AI-agent race already underway at OpenAI and Anthropic.",
+      "date": "2026-12-23",
+      "sources": [
+        { "name": "Google", "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "AI is straining America's open records systems",
+      "outlet": "MIT Technology Review",
+      "author": "Matthew King",
+      "date": "2026-11-25",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "why": "AI is reshaping scientific discovery, but it's also quietly overwhelming the public-records offices citizens rely on for accountability: startups now file thousands of AI-drafted requests a day, straining small-town clerks and pushing states to make it easier to deny requests. A sharp, underreported angle on AI's institutional costs."
+    },
+    "mind": {
+      "title": "At Age 25, Wikipedia Refuses to Evolve",
+      "outlet": "IEEE Spectrum",
+      "author": "Dariusz Jemielniak",
+      "date": "2026-01-30",
+      "minutes": 8,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://spectrum.ieee.org/wikipedia-at-25",
+      "why": "Marking Wikipedia's 25th birthday, a longtime Wikimedia board member argues the encyclopedia's reflexive resistance to change -- it killed an AI summary experiment within a day -- is starving it of the younger editors and formats it needs to survive the AI era. From earlier this year, but a clear-eyed look at an institution Revati uses daily, from the inside."
+    },
+    "paper": {
+      "title": "Generative AI in Diplomacy: Evidence from the United Nations",
+      "outlet": "arXiv (econ.GN)",
+      "author": "Magnus Lundgren, Julian Walterskirchen",
+      "date": "2026-12-23",
+      "minutes": 12,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.38665",
+      "why": "A rare empirical look at how much of diplomacy is already AI-written: two political scientists scored over 11,000 UN statements since 2022 with AI detectors and found 43-53% showed signs of AI assistance by 2026, concentrated among smaller, poorer delegations. A concrete data point for the 'does AI help or hollow out institutions' question running through today's digest."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Researchers Map the Human Rights Risks of Large Language Models",
+      "outlet": "Tech Policy Press",
+      "author": "Justin Hendrix, with Betsy Popken and Vyoma Raman",
+      "date": "2026-12-13",
+      "minutes": 45,
+      "paywalled": false,
+      "url": "https://techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models",
+      "why": "Two human-rights researchers walk through a year-long study of how lawyers, journalists and teachers in 24 countries are actually using LLMs -- and argue the sharpest risk isn't bias or job loss, but the quiet erosion of professional judgment in people who increasingly let AI think for them."
+    }
+  },
+  "concept_ai": {
+    "term": "What is Constitutional AI?",
+    "paragraphs": [
+      "Most of the techniques used to turn a raw language model into a safe, helpful chatbot, like RLHF, rely on humans rating thousands of individual outputs, which is slow, expensive, and inconsistent -- different raters disagree, and no rulebook covers every case. Constitutional AI, a technique Anthropic introduced in 2022, tries something different: instead of relying only on live human judgments, it gives the model an explicit written 'constitution,' a set of stated principles about what it should and shouldn't do. The model is then trained to critique and revise its own draft answers against those principles, and that self-critique process itself becomes training data, reducing how much the system has to lean on humans grading every example by hand.",
+      "The constitution isn't a one-time document. Anthropic revised Claude's this week, adding rules for how it should behave when working alongside other AI agents, including flagging suspicious instructions it is given and reporting unauthorized actions by itself or other AI systems, even without being asked. But a constitution only states intended behavior; it doesn't guarantee the model will reliably follow every rule, especially as AI systems are given more autonomy to act on their own in multi-step, agentic tasks rather than just answering questions."
+    ],
+    "why": "Why it matters: as AI companies hand models more autonomy, a written constitution is becoming one of the main tools labs use to try to keep that autonomy in check, raising the question of whether rules on paper can really substitute for outside oversight.",
+    "learn_more": [
+      { "name": "Anthropic: Claude's Constitution", "url": "https://www.anthropic.com/research/claude-new-constitution" },
+      { "name": "Al Jazeera: Anthropic updates Claude 'constitution' to curb AI misuse", "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Vienna's Earendil raises $25M seed to build open-source AI agent tools",
+      "who": "Union Square Ventures, Accel and Balderton Capital (co-leads) -> Earendil, an open-source AI agent harness startup founded by Armin Ronacher ($25 million seed)",
+      "why": "The round funds Earendil's push to commercialize Pi, an open-source 'harness' for running AI agents, and its new Pi Roam shared agent workspace -- a bet that developers will pay to build on open infrastructure rather than rely solely on OpenAI's or Anthropic's own agent platforms.",
+      "date": "2026-12-21",
+      "sources": [
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" }
+      ]
+    },
+    {
+      "headline": "Amsterdam's Desert Ant Labs raises ~$22.5M to build AI models that run on your phone",
+      "who": "Plural and Relentless (co-leads), with Speedinvest, NP-Hard Ventures, TQ Ventures and Point Nine -> Desert Ant Labs, an on-device AI model startup (EUR 21 million, about $22.5 million seed)",
+      "why": "The bet is that small models running locally on phones and laptops, rather than in the cloud, can undercut the economics of renting compute from frontier labs -- turning consumer hardware people already own into a data center.",
+      "date": "2026-12-21",
+      "sources": [
+        { "name": "tech.eu", "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Israel kills Hezbollah's military chief of staff in strike near Beirut",
+      "summary": "Israel killed Mohammad Ali Sharaf, known as Abu Issa, Hezbollah's military chief of staff, in a strike on an apartment building in Dohet al-Hoss, Mount Lebanon, the closest attack to Beirut in months. He is the third Hezbollah military chief Israel has killed in the war, and the first senior figure targeted since Gadi Eisenkot became prime minister.",
+      "date": "2026-12-26",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut" }
+      ]
+    },
+    {
+      "title": "Sudan's army battles RSF fighters who crossed from Ethiopia",
+      "summary": "Sudan's army said RSF fighters crossed the border from Ethiopia's Metemma into Gedaref state through the Gallabat crossing, backed by a large number of vehicles. The army said it repelled the assault; Sudan closed the crossing. Ethiopia denies allowing attacks from its territory and says it remains neutral. Egypt condemned the incursion as an escalation.",
+      "date": "2026-12-25",
+      "sources": [
+        { "name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/25/sudans-army-says-rsf-fighters-crossed-from-ethiopia-to-attack-gedaref/" },
+        { "name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia" }
+      ]
+    },
+    {
+      "title": "Serbia holds snap presidential election after Vucic's ouster",
+      "summary": "Serbia voted today in a snap presidential election, the smallest candidate field in 25 years, after Aleksandar Vucic resigned and his party lost October's parliamentary vote to the student-led Student List. Frontrunner Radomir Saicic, a chemistry professor backed by the students, faces Vucic ally Ivica Dacic. Campaigning paused after a factory blast US intelligence blames on Russia.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts" }
+      ]
+    },
+    {
+      "title": "Houthi drone kills two in Saudi capital as Yemen's war escalates",
+      "summary": "A Houthi drone attack killed two people in the Saudi capital Riyadh, authorities said, days after Yemen's internationally recognized government forces launched new air raids on Houthi positions across several provinces. The exchange marks a fresh escalation in Yemen's long civil war, which has increasingly drawn in Saudi Arabia even as broader Gulf diplomacy continues elsewhere.",
+      "date": "2026-12-26",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces" }
+      ]
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera's Islamabad bureau",
+      "summary": "Pakistan ordered the closure of Al Jazeera's Islamabad bureau, without publicly stating a reason, amid its deepening border war with Afghanistan's Taliban government over cross-border militant attacks. The closure comes as Pakistan faces a suicide bombing that killed at least 27 people at a funeral this week and continued cross-border strikes with Kabul.",
+      "date": "2026-12-26",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Hezbollah, Israel and Lebanon's Unending War",
+    "paragraphs": [
+      "Hezbollah was founded in 1982, during Israel's invasion and occupation of southern Lebanon, with backing and training from Iran's Revolutionary Guard. Over the following decades it grew from a militia into Lebanon's most powerful political and military force, building a large rocket and missile arsenal it framed as a deterrent against Israel and, later, as leverage within Lebanese politics itself. A 2006 war with Israel ended in a rough stalemate that left Hezbollah's weapons intact and its domestic standing largely undiminished.",
+      "Hezbollah opened a new front against Israel in solidarity with Hamas two days after the October 7, 2023 Gaza attack, trading fire across the border for almost a year before Israel escalated sharply in 2024, killing longtime leader Hassan Nasrallah and launching a ground invasion of southern Lebanon. A ceasefire took hold that November, and successive 2026 frameworks, including an April deal and a June agreement signed in Washington, have tried to link a full Israeli withdrawal to Hezbollah's disarmament. Hezbollah has rejected that linkage outright, with leader Naim Qassem calling the June deal 'null and void,' while Israel says Hezbollah is rebuilding its military capability faster than Lebanon's army is dismantling it.",
+      "That standoff is why this week's strike matters: Abu Issa was the third Hezbollah military chief of staff Israel has killed since the war began, and the first senior Hezbollah figure targeted since Gadi Eisenkot became Israel's prime minister on December 10. Israel keeps troops in southern Lebanon and continues periodic strikes it says are needed because Hezbollah never disarmed; Hezbollah counters that Israel never fully withdrew or stopped attacking. Each strike resets the clock on an already-stalled disarmament process, and with Netanyahu now campaigning from outside parliament to topple Eisenkot's government, Lebanon's fate is becoming entangled with Israel's own domestic political fight."
+    ],
+    "learn_more": [
+      { "name": "Al Jazeera: Israel-Lebanon deal ties ceasefire to Hezbollah disarmament -- will it work?", "url": "https://www.aljazeera.com/features/2026/6/27/israel-lebanon-deal-ties-ceasefire-to-hezbollah-disarmament-will-it-work" },
+      { "name": "Al Jazeera: Israel says Hezbollah's chief of staff targeted in strike near Beirut", "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Peru and Ecuador landslide deaths climb amid record El Nino",
+      "summary": "Peru's mudslide death toll passed 70 and Ecuador's landslides killed at least 17, as an unusually powerful El Nino drives extreme rainfall across Latin America. The disasters follow a string of regional emergencies this month, including trapped Bolivian miners and a Paraguayan climate-disaster declaration, as forecasters warn the El Nino will keep strengthening into January.",
+      "date": "2026-12-26",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru" }
+      ]
+    },
+    {
+      "title": "Australia's cyberattack wave widens as Bunnings, Electrolux hit again",
+      "summary": "Wesfarmers' Bunnings disclosed a fresh wave of unauthorized access to customer data beyond its initial breach, while Electrolux confirmed a card-skimming attack affecting its Australian, Westinghouse, AEG and Beefeater BBQ sites. The incidents add to a monthslong run of breaches at major Australian firms, including Australia Post and government agencies, straining the country's cyber-incident response capacity.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack" }
+      ]
+    },
+    {
+      "title": "EU agrees to phase out pig farrowing crates after welfare outcry",
+      "summary": "European Union lawmakers agreed to phase out farrowing crates, the metal cages used to confine sows around birth, following years of campaigning by animal-welfare groups. The move follows the bloc's earlier decisions to restrict other forms of caged farming, and marks one of the most significant EU animal-welfare reforms in over a decade.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages" }
+      ]
+    },
+    {
+      "title": "US calls for humanitarian parole for hospitalized Hong Kong publisher Jimmy Lai",
+      "summary": "Washington called for humanitarian parole for jailed media tycoon Jimmy Lai, 79, after he was admitted to a Hong Kong hospital in mid-December; officials have disclosed no diagnosis, though unconfirmed reports cite liver failure. His lawyer says he has lost over 10 kilograms in a year. The UK is separately pressing for access to assess his condition.",
+      "date": "2026-12-23",
+      "sources": [
+        { "name": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/asia/hong-kong-jimmy-lai-hospitalised" },
+        { "name": "The Star", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai" }
+      ]
+    },
+    {
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment as US squeezes Havana",
+      "summary": "The Dominican Republic seized a fuel shipment bound for Cuba, the latest sign of tightening pressure on Havana as a US warship appeared off Cuba's coast this week and Washington's ambassador called the island the 'most isolated' it has ever been. China has backed Cuba against the campaign, deepening a geopolitical split over the Caribbean nation.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment" }
+      ]
+    },
+    {
+      "title": "Fire engulfs Brazilian retirement home, killing more than a dozen",
+      "summary": "A fire tore through a retirement home in southern Brazil, killing at least 14 residents, authorities said, with the cause still under investigation. It is the second deadly disaster to hit Brazil's elder-care facilities in recent memory, prompting renewed scrutiny of fire-safety standards at care homes serving the country's aging population.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents" },
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Sheikh Hasina to arrive in Kolkata ahead of planned Bangladesh return",
+      "summary": "Ousted Bangladeshi PM Sheikh Hasina was set to arrive in Kolkata on December 27, a day before her planned return to Bangladesh via the Benapole-Petrapole land border on December 28. West Bengal's government says it will provide her security to the border. Dhaka's High Commission calls the plan a 'bluff' and continues seeking her extradition on a death sentence.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/benapole-petrapole-border-point-braces-for-sheikh-hasina-return-11022218/" }
+      ]
+    },
+    {
+      "title": "Chhattisgarh government moves to address tribal discontent after Assembly storming",
+      "summary": "After protesters stormed the Chhattisgarh Assembly, the state government pledged action on 15 tribal demands, including issues tied to forest rights and displacement, in an effort to defuse unrest ahead of a parliamentary debate on tribal welfare next week. Opposition parties say the response is reactive and want firmer commitments before they accept it.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/" }
+      ]
+    },
+    {
+      "title": "Kashmir snowfall crisis: railways run special trains as rescue efforts continue",
+      "summary": "Jammu and Kashmir's chief minister said authorities are making every effort to reach people stranded by heavy snowfall, which has disrupted road and air traffic across the region. Indian Railways deployed special trains and helped more than 11,000 stranded passengers, days after avalanches and rockfall killed at least nine people in Kashmir and Ladakh.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/making-every-effort-to-pull-people-out-of-snowfall-crisis-jk-cm/article71861563.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/" }
+      ]
+    },
+    {
+      "title": "Odisha hooch tragedy: main accused arrested 25 days after 42 deaths",
+      "summary": "Police arrested the main accused in Odisha's hooch tragedy, which killed 42 people, in Ranchi, 25 days after the poisonings. The arrest follows a monthlong manhunt and renewed scrutiny of illegal liquor networks operating in the state, where bootleg alcohol poisonings have repeatedly caused mass casualties in recent years.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/odisha-hooch-tragedy-main-accused-arrested-ranchi-11022836/" }
+      ]
+    },
+    {
+      "title": "Meghalaya coal mine blast: CM orders SIT as search for trapped miners continues",
+      "summary": "Meghalaya's chief minister directed officials to identify those responsible for an illegal rat-hole coal mine blast and ordered a special investigation team formed, as rescue teams searched for trapped workers a day after the explosion. Families of missing miners, including several from Assam, say they have had no contact with loved ones since the blast.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/assam-family-mourns-miner-killed-in-meghalaya-blast-11022165/" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Rare all-white giant panda survives into adulthood in China",
+      "body": "A giant panda born without typical black-and-white markings, entirely white except for its eyes, has survived into adulthood in a Chinese nature reserve, scientists confirmed, calling it an extraordinarily rare case of leucism in the species. Researchers say its survival despite the camouflage disadvantage offers a rare natural experiment in how coloration affects a predator-avoidance species.",
+      "date": "2026-12-25",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood" }
+      ]
+    },
+    {
+      "headline": "3.7-billion-year-old continental core found in Botswana rewrites plate tectonics",
+      "body": "Geologists identified a continental core beneath Botswana dating back 3.7 billion years, among the oldest and most stable pieces of Earth's crust ever found, challenging assumptions about how and when plate tectonics began. The find suggests some continental foundations formed and stabilized far earlier than most models of early Earth assume.",
+      "date": "2026-12-23",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "This week Anthropic rewrote Claude's 'constitution,' asking the model itself to police its own and other AIs' behavior, while MIT Technology Review reports that the human institutions built for AI-era accountability, America's public-records offices, are buckling under floods of AI-drafted requests, with some states now moving to let agencies deny suspected AI-written requests outright. Both are bets that one kind of system -- a written AI constitution, open-records law -- can keep pace with AI's growth without being overwhelmed or gamed. Which do you trust more to actually hold AI and its users accountable five years from now, and why? And where do you think the public-records squeeze ends: better-funded offices, narrower public access, or some third path?",
+    "connection_basis": [
+      { "title": "AI is straining America's open records systems", "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/" },
+      { "title": "Claude's Constitution", "url": "https://www.anthropic.com/research/claude-new-constitution" }
+    ],
+    "tags": ["ai-governance", "ai-accountability", "transparency", "constitutional-ai"]
+  }
+}
