@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Mon 28 Dec 2026",
+  "top_line": "The US carried out direct military strikes on Cuba for the first time, Sheikh Hasina's bid to return to Bangladesh collapsed into deadly unrest, Serbia elected a student-backed chemistry professor president, and Singapore moved to charge the firm at the center of Nvidia's chip-smuggling scandal.",
+  "ai_roundup": [
+    {
+      "title": "Singapore charges Megaspeed over Nvidia chip-smuggling scandal",
+      "summary": "Singapore charged cloud computing firm Megaspeed with two offenses under its proceeds-of-crime law, tied to a scheme that allegedly funneled Nvidia chips worth billions to China. Reuters has reported internal records showing $13.3 billion in transactions involving advanced Nvidia hardware, including deals with an Alibaba subsidiary. Nvidia had already placed Megaspeed on its 'no-sell' list.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss" },
+        { "name": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/singapore-megaspeed-charged-nvidia-chips-diversion-allegations" }
+      ]
+    },
+    {
+      "title": "AI-driven cyberattacks hit Indian banks",
+      "summary": "Axis Bank and Saraswat Co-operative Bank reported fresh AI-driven cyberattacks, part of a wave of breaches this month at Indian lenders including Kotak Mahindra, Bank of Maharashtra and Bank of India. India's central bank has flagged AI-enabled attacks as the top near-term cybersecurity threat to banks and finance firms, as regulators press lenders to report incidents within six hours.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/ai-driven-cyberattacks-hit-indian-banks-axis-bank-saraswat-co-operative-report-fresh-threats-11023513/" }
+      ]
+    },
+    {
+      "title": "Altman renews push for a federal AI agency, calls this 'an urgent moment'",
+      "summary": "Sam Altman renewed his call for a new federal agency to regulate the most advanced AI systems, warning that models can now outperform humans in some domains and calling this 'an urgent moment.' His proposal would cap how capable AI gets relative to people, covering only firms whose systems could cause catastrophic harm. OpenAI says it has slowed its capability gains.",
+      "date": "2026-12-24",
+      "sources": [
+        { "name": "AP via ABC News", "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410" }
+      ]
+    },
+    {
+      "title": "Chip crunch set to worsen in 2027 as Trump warns of 'large-scale trade war'",
+      "summary": "Chip industry analysts warn the global chip crunch will worsen in 2027 as Trump threatens a 'large-scale trade war' over semiconductor policy, even as Congress's new Export Controls Modernization Act tightens AI chip export rules to China. The bill adds chip-tracking technology to stop smuggling and raises penalties, as Beijing threatens 'resolute countermeasures,' including a possible rare-earth export ban.",
+      "date": "2026-12-23",
+      "sources": [
+        { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "outlet": "The New York Times",
+      "author": "",
+      "date": "2026-12-28",
+      "minutes": 9,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "why": "Published today: the argument is that AI-generated pictures, however shallow or dubious many of them are, are driving what the piece calls the greatest rupture in visual culture in 200 years -- not because they're convincing, but because they corrode the basic social contract a photograph used to carry: that a camera was pointed at something real."
+    },
+    "mind": {
+      "title": "The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?",
+      "outlet": "The Guardian (Long Read)",
+      "author": "Betsy Joles",
+      "date": "2026-12-22",
+      "minutes": 16,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+      "why": "Blasphemy arrests have skyrocketed in Pakistan, where a conviction can carry a death sentence and an accusation alone can trigger mob violence. This long read follows families who believe their relatives were framed by a coordinated WhatsApp-group plot -- a sharp, human-scale look at digital manipulation and mob justice, timely given this week's Pakistan-Afghanistan border war and Islamabad's closure of Al Jazeera's bureau."
+    },
+    "paper": {
+      "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+      "outlet": "arXiv (econ.GN)",
+      "author": "Martin Hilbert",
+      "date": "2026-12-17",
+      "minutes": 14,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.29680",
+      "why": "A clear framework for a question that underlies half of today's digest: countries that only import AI services from the handful of firms in the US and China pay with their data and attention, not just money, and lose control over how the technology is used. Hilbert lays out the realistic options -- manage the dependence, negotiate better terms, or build domestic capacity -- without pretending any is easy."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Inside the Chips at the Center of the Nvidia Scandal",
+      "outlet": "Hard Fork (NYT)",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2026-12-11",
+      "minutes": 55,
+      "paywalled": false,
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "why": "Roose and Newton walk through Jensen Huang's congressional testimony over chip smuggling to China and the global chipmaking supply chain -- useful backdrop for today's Megaspeed charges in Singapore and the broader chip-export fight playing out between Washington and Beijing this week."
+    }
+  },
+  "concept_ai": {
+    "term": "What is model distillation?",
+    "paragraphs": [
+      "Training a frontier AI model from scratch is enormously expensive. Distillation is a shortcut: a smaller, cheaper 'student' model is trained to imitate a larger, more capable 'teacher' model, learning not just from correct answers but from the teacher's full probability outputs -- what researchers call soft targets, which carry more information than a single labeled example. First described by Geoffrey Hinton's team in 2015, the technique lets a student retain much of the teacher's performance while running far faster and cheaper. DeepSeek-R1 is a well-known example: it distilled reasoning ability from larger open models to match much more expensive systems at a fraction of the cost.",
+      "Distillation is also at the center of this week's chip fight. US export controls target the hardware China can buy, but they can't fully stop a Chinese lab from learning the hard-won capabilities of an American model simply by querying it heavily and training a student on the outputs -- US officials have accused Chinese firms of doing exactly this 'on an industrial scale.' OpenAI and Anthropic have since restricted access in ways aimed at slowing it down, which Chinese developers say is already widening the gap to frontier US models. Beijing, meanwhile, doesn't discourage distillation domestically -- it actively encourages it, as part of a push to spread AI capability throughout the economy."
+    ],
+    "why": "Why it matters: distillation is a release valve that undercuts hardware export controls -- a reminder that restricting chips alone doesn't fully restrict capability when a model's outputs can themselves be learned from.",
+    "learn_more": [
+      { "name": "Stanford HAI: What is knowledge distillation?", "url": "https://hai.stanford.edu/ai-definitions/what-is-knowldege-distillation" },
+      { "name": "IBM: What is knowledge distillation?", "url": "https://www.ibm.com/think/topics/knowledge-distillation" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Seoul's DALPHA raises $35M Series A to build AI that predicts human behavior",
+      "who": "KRAFTON, K2 Investment Partners and Legend Capital -> DALPHA, a Seoul-based 'Social World Models' startup ($35 million Series A)",
+      "why": "DALPHA is building models meant to forecast how people and markets will react to a company's business decisions, a bet that predictive social modeling becomes its own AI product category rather than a feature bolted onto existing analytics tools.",
+      "date": "2026-12-21",
+      "sources": [
+        { "name": "PR Newswire", "url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html" }
+      ]
+    },
+    {
+      "headline": "Pickle raises $73M Series A for a personal AI agent that completes tasks online",
+      "who": "Altos Ventures and HongShan, with existing backers Y Combinator and NFX -> Pickle, a San Francisco-based AI agent startup founded by Korean founders ($73 million Series A)",
+      "why": "Pickle's agent makes calls, bookings and purchases on a user's behalf; the company says its South Korean monthly active users grew roughly 25-fold, to about one million, in the two months after an October beta -- the kind of consumer traction investors are chasing in the crowded AI-agent race.",
+      "date": "2026-12-22",
+      "sources": [
+        { "name": "Dealroom", "url": "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/" }
+      ]
+    },
+    {
+      "headline": "Goodfire raises $200M at a $2.1B valuation to understand how AI models actually work",
+      "who": "NEA (lead), with Juniper Ventures, Lightspeed, Salesforce and Menlo Ventures -> Goodfire, an AI interpretability startup ($200 million)",
+      "why": "Goodfire is one of the best-funded bets that mechanistic interpretability -- reverse-engineering what's happening inside a model rather than just testing its outputs -- can become a standalone, commercially viable business rather than a niche safety-research sideline.",
+      "date": "2026-12-15",
+      "sources": [
+        { "name": "Semafor", "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "US carries out first direct military strikes on Cuba",
+      "summary": "The US struck Cuba directly for the first time, with Trump saying the attack targeted a 'large accumulation' of weapons. Washington had spent months building a case for action, citing more than 300 Russian- and Iranian-supplied drones US intelligence says Cuba has amassed since 2023. Cuba's government had already redistributed weapons and readied reservists in anticipation; it has not detailed casualties.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html" }
+      ]
+    },
+    {
+      "title": "Taiwan rejects Trump's claim it is 'part of China'",
+      "summary": "Taiwan's foreign ministry rejected what it called Trump's 'erroneous remarks' after he described the self-ruled island as part of China, days after calling Taiwan-made chips 'made in China.' The State Department said US policy toward Taiwan is unchanged. Analysts are split on whether the remarks reflect a deliberate shift or confusion, but they land as Washington and Beijing spar over chip export controls and rare-earth retaliation.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html" }
+      ]
+    },
+    {
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "summary": "Sudan recalled its ambassador to Ethiopia, a day after Khartoum accused Ethiopia-backed RSF paramilitaries of a cross-border attack from Metemma into Gedaref state that it called a 'declaration of war.' Ethiopia denies allowing attacks from its territory and says it remains neutral. Egypt has condemned the incursion as an escalation of Sudan's two-and-a-half-year civil war.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html" }
+      ]
+    },
+    {
+      "title": "Serbia elects student-backed chemistry professor as president",
+      "summary": "Serbia elected Radomir Saicic, a chemistry professor backed by the student-led movement that defeated Aleksandar Vucic's party in October's snap parliamentary vote, as president in its smallest candidate field in 25 years. His win caps a tumultuous month that included a deadly factory blast US intelligence blamed on Russia, and follows Vucic's resignation, which left the presidency vacant since September.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html" }
+      ]
+    },
+    {
+      "title": "Hasina's attempt to return to Bangladesh collapses into deadly unrest",
+      "summary": "Sheikh Hasina's attempt to return to Bangladesh from Indian exile collapsed into deadly unrest, with at least 10 people reported killed as her Awami League party said she decided to turn back. India's foreign secretary said she had come to India legally and left of her own will; Dhaka had barricaded the Benapole-Petrapole border and India warned its students in Bangladesh to stay alert.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/sheikh-hasina-return-request-vikram-misri-india-sources-extradition-bangladesh-11023917/" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Taiwan, the One-China Policy, and Strategic Ambiguity",
+    "paragraphs": [
+      "When the Chinese civil war ended in 1949, the defeated Nationalist government fled to Taiwan while the Communist Party took the mainland, and each claimed to be China's sole legitimate government. The US recognized Taipei until 1979, when Jimmy Carter switched recognition to Beijing. To manage that shift without abandoning Taiwan, Washington adopted what it calls the 'one China policy' -- a deliberately ambiguous stance, distinct from Beijing's own 'one China principle.' The US acknowledges China's position that Taiwan is part of China without endorsing it, maintains no formal diplomatic ties with Taipei, but keeps robust unofficial relations and, under the Taiwan Relations Act, continues selling it arms -- a arrangement Beijing has long objected to as inconsistent with the policy.",
+      "That careful ambiguity has frayed under Trump. As president-elect in 2016, he took a call from Taiwan's president -- the first such contact since 1979 -- and publicly questioned why the US should be 'bound' by the one China policy, before eventually reaffirming it to Xi Jinping. In 2026 he has unsettled Taipei again, this time over chips: describing Taiwan-made semiconductors as 'made in China' and, this week, remarks Taiwan's foreign ministry flatly rejected as implying the island is part of China, with Taipei insisting 'made in Taiwan is made in Taiwan.' The State Department says official policy hasn't changed; analysts are divided on whether Trump is using Taiwan's status as leverage in trade talks or simply conflating it with China.",
+      "Either way, the stakes are higher than in 2016: Taiwan is now the world's most important producer of advanced chips, and the remarks landed in the same week Washington and Beijing are already sparring over a new US law tightening AI chip exports to China and Beijing's threatened retaliation on rare earths. In that context, loose talk about Taiwan's status reads less like a slip and more like a signal -- a reminder that in US-China relations, words about Taiwan are rarely just words."
+    ],
+    "learn_more": [
+      { "name": "Brookings: A One-China Policy Primer", "url": "https://www.brookings.edu/articles/a-one-china-policy-primer/" },
+      { "name": "Al Jazeera: Taiwan rejects 'erroneous remarks' after Trump calls it part of China", "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss" }
+    ]
+  },
+  "world": [
+    {
+      "title": "At least 21 killed in stadium crush before Cameroon concert",
+      "summary": "At least 21 people died in a crush before a concert by French rapper Tiakola at a stadium in Cameroon, authorities said. What triggered the crush was not immediately clear. It is among the deadliest crowd disasters at an African music event in recent years, prompting renewed scrutiny of venue safety and crowd-control planning across the region.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html" }
+      ]
+    },
+    {
+      "title": "Japan executes two death-row inmates",
+      "summary": "Japan executed two death-row inmates, local media reported, continuing the country's rare use of capital punishment among G7 nations alongside the United States. Japan has roughly 100 prisoners on death row and has faced criticism from rights groups over the secrecy of its execution process, under which inmates and their families are typically notified only hours in advance.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "China's economy enters 2027 weighed down by consumers who won't spend",
+      "summary": "China's economy is entering 2027 burdened by consumers unwilling to spend, deepening a years-long slump in domestic demand even as Beijing pushes childcare incentives and other measures to address a looming demographic crisis. The weak spending adds to pressure on policymakers already managing trade tensions with Washington over AI chip and rare-earth export controls.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Nigeria's Tinubu seeks re-election as cost-of-living anger deepens",
+      "summary": "Nigerian President Bola Tinubu heads into a January 2027 re-election bid as nearly 80% of Nigerians say the country is moving in the wrong direction, a Reuters tracker found. His removal of fuel subsidies and currency devaluation helped cut inflation from a 34.8% peak to about 14.6%, but living costs remain the dominant public grievance as national debt has risen roughly twelvefold since 2015.",
+      "date": "2026-12-18",
+      "sources": [
+        { "name": "ISPI", "url": "https://www.ispionline.it/en/publication/nigerias-reforms-face-the-voters-verdict-255739" },
+        { "name": "Chatham House", "url": "https://www.chathamhouse.org/publications/the-world-today/2026-12/election-looms-nigerians-are-losing-faith-democracy" }
+      ]
+    },
+    {
+      "title": "Paraguay's river hits record level as El Nino disasters spread across Latin America",
+      "summary": "Residents fled flooded homes in Paraguay as a river rose to a record level, the latest country hit by an unusually powerful El Nino driving extreme rainfall across Latin America. The disaster follows Peru's mudslide toll passing 70, deadly landslides in Ecuador, and trapped miners in Bolivia this month, as forecasters warn the El Nino will keep strengthening into January.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "How Ukraine is fighting Russia far beyond its own borders",
+      "summary": "A New York Times investigation details how Ukraine is fighting Russia well beyond its own territory, deploying specialists to help local forces battling Russian-linked fighters in Africa's Sahel and targeting Russian interests and revenue networks wherever Moscow projects influence. Unable to match Russia's conventional resources at home, Kyiv has increasingly sought to disrupt its adversary's global reach instead.",
+      "date": "2026-12-27",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "India says Hasina came 'legally' and left 'of her own will' as return bid fails",
+      "summary": "India's foreign secretary Vikram Misri said Sheikh Hasina came to India legally and decided on her own to return to Bangladesh, after her planned crossing collapsed amid deadly unrest. New Delhi issued an advisory urging Indian students in Bangladesh to stay alert and avoid leaving their hostels, as West Bengal tightened security at the Petrapole border crossing.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/sheikh-hasina-return-request-vikram-misri-india-sources-extradition-bangladesh-11023917/" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-issues-advisory-for-students-in-bangladesh-dhaka-sheikh-hasina-return-11023727/" }
+      ]
+    },
+    {
+      "title": "Extreme snowfall kills at least nine in Kashmir as army clears snowbound helipads",
+      "summary": "Extreme snowfall has killed at least nine people in Jammu and Kashmir, with avalanches and rockfall disrupting roads and suspending flights at Srinagar airport for a third straight day. Indian Railways deployed special trains and helped more than 11,000 stranded passengers, while the army clears snowbound helipads in Minamargh to reach cut-off villages as rescue efforts continue.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan" },
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-clearing-snowbound-helipads-in-jammu-and-kashmirs-minamargh-to-facilitate-relief-operations-after-avalanches/article71864710.ece" }
+      ]
+    },
+    {
+      "title": "Meghalaya mine blast toll rises to 18 as three are arrested",
+      "summary": "Police arrested three people over the illegal rat-hole coal mine blast in Meghalaya as the death toll rose to 18, with rescue workers continuing a third day of search operations for still-missing miners, several from Assam. Pressure groups and activists are demanding an independent probe into the blast, which has renewed scrutiny of India's illegal coal-mining networks.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/meghalaya/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece" }
+      ]
+    },
+    {
+      "title": "BJP and Congress clash over tribal welfare as winter session enters day five",
+      "summary": "India's winter parliamentary session saw the BJP and Congress trade accusations over tribal welfare, with the BJP accusing the opposition of 'ignoring tribals' and Congress saying conditions for tribal communities have worsened under Modi. The clash follows last week's storming of the Chhattisgarh Assembly by protesters demanding action on forest rights and displacement.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Russia frees Brazilian beach soccer player in swap for Russian operative",
+      "body": "Russia freed Brazilian beach soccer international Leticia Villar, who had been serving a sentence in a Russian penal colony after hashish was found in her luggage at the Estonia-Russia border, in a swap connected to a detained Russian intelligence operative held in Brazil. A UN special rapporteur had urged Brazil's government to accept the exchange to bring Villar home.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html" }
+      ]
+    },
+    {
+      "headline": "Japan's word of the year captures anxiety about losing out to AI",
+      "body": "Japanese publisher Sanseido named 'gyurareru' -- slang for being bested, replaced or left behind by advanced AI, blending the Japanese pronunciation of 'singularity' with a suffix marking an unwelcome action -- its word of 2026. Editors' example sentence translates roughly as 'no matter how much programming you learn, AI is still going to make you obsolete.'",
+      "date": "2026-12-01",
+      "sources": [
+        { "name": "Nippon.com", "url": "https://www.nippon.com/en/articles/-/58275" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's reading pairs a warning that AI-generated images have ruptured photography's 200-year role as a trusted social institution with a paper arguing that poorer countries risk losing real control over how AI is used in their own economies -- paying with data and attention rather than money. Both describe a kind of control slipping to whoever holds the technology: visual truth concentrated in whoever can generate the most convincing fake, and economic leverage concentrated in the US and Chinese firms that build frontier models. Which loss of control worries you more, and do you think either is still reversible -- or is it already structural? What would a workable response look like in each case?",
+    "connection_basis": [
+      { "title": "A.I. Images Have Destroyed the Social Institution of Photography", "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html" },
+      { "title": "Between AI colonialism and intelligence import substitution", "url": "https://arxiv.org/abs/2612.29680" }
+    ],
+    "tags": ["ai-trust", "ai-governance", "global-south", "institutions"]
+  }
+}
