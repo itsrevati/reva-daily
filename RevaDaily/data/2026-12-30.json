@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-30",
+  "date_label": "Wed 30 Dec 2026",
+  "top_line": "World leaders condemned the US strikes on Cuba as Congress planned a January vote to rein in Trump, Meta's AI chief apologized after leaked audio calling humans \"retards\" AI will replace, North Korea stole a record $7 billion in crypto this year, and heavy rain worsened Gaza's displacement crisis.",
+  "ai_roundup": [
+    {
+      "title": "Google says attacker stole source code for two Gemini AI models",
+      "summary": "Google disclosed that an attacker exploited a compromised employee credential to steal source code for two newly released models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it found no evidence of tampering or unauthorized data access and contacted the FBI. Experts including former OpenAI board member Helen Toner pressed Google to clarify whether model weights, not just code, were also taken.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html" }
+      ]
+    },
+    {
+      "title": "Meta's AI chief apologizes after leaked audio calls humans \"retards\"",
+      "summary": "At a private retreat, Meta's 29-year-old AI chief Alexandr Wang told startup founders that AI would eventually outrun human capabilities, saying in a recording obtained by The New York Times, \"We're such retards. Humans are so stupid.\" Wang apologized on X, calling the language \"dumb and wrong\" and saying he'd been pushed toward provocative hypotheticals; the event's host said the chat was recorded illegally.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" },
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" }
+      ]
+    },
+    {
+      "title": "NYT: Trump knew of a spy warning about Jensen Huang's Megaspeed ally a year ago",
+      "summary": "The New York Times reported that US intelligence briefed Trump roughly a year ago that a Megaspeed executive close to Nvidia's Jensen Huang was likely passing information to Beijing, yet he never acted, and Huang himself was never given a defensive briefing. Trump publicly defended Huang after the report, saying he doesn't believe Huang knew; Nvidia called the contacts ordinary business.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html" }
+      ]
+    },
+    {
+      "title": "Australian writer accused of \"wholesale\" generative AI use after sweeping literary prizes",
+      "summary": "Kailum Graves, who won at least eight Australian literary awards in his debut year, is facing accusations that he used generative AI to write his prize-winning work, The Guardian reported. Graves has denied the claims, but several of the prize-giving bodies that honored him say they now have serious concerns and are reviewing his submissions amid a wider reckoning over AI and literary fraud.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai" }
+      ]
+    },
+    {
+      "title": "PlayStation has been training AI on personal data for months, Sony admits",
+      "summary": "Sony has used personal data automatically collected from PlayStation accounts to train its AI systems for months, The Verge reported, despite notifying users of the privacy policy change only last week. The update, sent to account holders on December 26th, lets Sony use console and account data for AI training, adding console makers to the list of companies quietly repurposing user data for AI.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "BIS Finally Takes a Stand",
+      "outlet": "ChinaTalk",
+      "author": "Jordan Schneider and Lily Ottinger",
+      "date": "2026-11-17",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": true,
+      "url": "https://www.chinatalk.media/p/bis-finally-takes-a-stand",
+      "why": "Published as the Megaspeed chip-smuggling scandal around Jensen Huang was breaking into full public view -- the subject of two of today's AI roundup items -- this piece unpacks the Commerce Department's 132-page rule meant to close the \"cloud loophole\" letting Chinese firms rent AI compute abroad, and explains why its own guests think the rule mostly stops at the US border."
+    },
+    "mind": {
+      "title": "As a Crypto Millionaire Eyes Its Coast, Nevis Debates Its Future",
+      "outlet": "Al Jazeera",
+      "author": "",
+      "date": "2026-12-30",
+      "minutes": 14,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future",
+      "why": "A Belgian crypto investor wants to turn 12% of a 13,000-person Caribbean island into a tax-free special zone with its own civil code and private security, pitched as a rival to Dubai and Monaco. The reporting threads together citizenship-for-sale programs, libertarian dreams of exit from the state, and a small democracy's genuine fear of losing its land."
+    },
+    "paper": {
+      "title": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+      "outlet": "Rhodium Group",
+      "author": "Reva Goujon and Ben Reynolds",
+      "date": "2026-12-02",
+      "minutes": 20,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/",
+      "why": "Modeling three paths for US chip-export policy -- a transactional deal that keeps China dependent on US tech, a full crackdown that could widen the US compute lead to 17x by 2030, or the likelier muddle in between -- this report is the clearest framework for why today's Megaspeed and Gemini-code-theft stories matter beyond the headlines, timed right before January's trade-truce deadline."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Black Box: The Chatbots | Spirals, Episode 1",
+      "outlet": "The Guardian",
+      "author": "Michael Safi",
+      "date": "2026-12-28",
+      "minutes": 35,
+      "paywalled": false,
+      "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
+      "why": "Guardian journalist Michael Safi travels to meet people who believe their chatbot has \"awakened\" or led them to scientific breakthroughs -- a phenomenon some call \"AI psychosis.\" It's a sobering companion to Meta AI chief Alexandr Wang's leaked dismissal of humans as, in his words, \"so stupid\": one story about how the people building AI talk, the other about what's happening to the people using it."
+    }
+  },
+  "concept_ai": {
+    "term": "What is mechanistic interpretability?",
+    "paragraphs": [
+      "Modern AI models are trained, not programmed -- which means even their creators can't simply read out why a model refused a request, flattered a user, or invented a fact. Mechanistic interpretability is the effort to reverse-engineer what's actually happening inside a neural network: to go from a black box of billions of numbers to something resembling a wiring diagram of concepts and reasoning steps. One of its most promising tools is the sparse autoencoder, which untangles a model's internal activity into thousands of distinct, human-interpretable \"features\" -- one might fire for sycophancy, another for a specific city, another for code that looks buggy.",
+      "The core problem these tools fight is called superposition: because a model has far more concepts to represent than it has neurons, each neuron ends up encoding a tangled mix of unrelated ideas, the way one wire might carry several overlapping signals at once. A sparse autoencoder learns to decompose that mixture back into clean, separate signals. Anthropic's interpretability team used this method to find features inside Claude for concepts as abstract as \"sycophantic praise\" and \"secrecy\" -- and showed that nudging those features changes the model's behavior accordingly."
+    ],
+    "why": "Why it matters: if regulators, auditors or AI companies themselves can't see what a model is actually doing internally, safety claims are just trust exercises -- interpretability is the main technical bet on turning AI oversight into something verifiable rather than take-our-word-for-it.",
+    "learn_more": [
+      { "name": "Anthropic: Decomposing Language Models Into Understandable Components", "url": "https://www.anthropic.com/news/decomposing-language-models-into-understandable-components" },
+      { "name": "Transformer Circuits: Towards Monosemanticity", "url": "https://transformer-circuits.pub/2023/monosemantic-features/" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Databricks raises $4B in strategic funding at a $236B valuation",
+      "who": "TPG (lead), with Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-leading -> Databricks",
+      "why": "The deal, up 24% from Databricks' $190B valuation in August, shows enterprise AI-data spending still climbing even as funding gets choosier elsewhere; the company says its revenue run-rate has topped $8B, up more than 70% year over year, with the new money funding its Genie AI agent and Unity Ontology products.",
+      "date": "2026-12-16",
+      "sources": [
+        { "name": "TechStartups", "url": "https://techstartups.com/2026/12/17/databricks-raises-4-billion-at-236-billion-valuation-as-revenue-run-rate-tops-8-billion/" }
+      ]
+    },
+    {
+      "headline": "Cyera raises $1B Series H at a $20B valuation to secure AI agents",
+      "who": "Cyberstarts (lead), with Accel, Blackstone, Coatue, Sequoia and Temasek participating -> Cyera",
+      "why": "The round, up from a $12B valuation in June, shows investors betting heavily on securing the \"agentic enterprise\" as companies hand AI agents access to sensitive data; Cyera has now raised roughly $2.4B in 2026 alone, a sign of how fast AI-data-security startups are scaling alongside the agents they're built to police.",
+      "date": "2026-12-16",
+      "sources": [
+        { "name": "TechStartups", "url": "https://techstartups.com/2026/12/17/ai-cybersecurity-startup-cyera-raises-1-billion-at-20-billion-valuation-to-secure-enterprise-ai-agents/" }
+      ]
+    },
+    {
+      "headline": "Karman Industries raises $320M to cool AI data centers with rocket-style heat pumps",
+      "who": "Interlagos and Riot Ventures (co-lead), with Google, Microsoft and Jane Street investing -> Karman Industries",
+      "why": "The Series B, valuing the water-free cooling startup at $1.6B, shows Big Tech buyers investing directly in the unglamorous infrastructure -- cooling, power, land -- that AI data center growth now bottlenecks on, not just in chips or models themselves.",
+      "date": "2026-12-11",
+      "sources": [
+        { "name": "DatacenterDynamics", "url": "https://www.datacenterdynamics.com/en/news/karman-industries-raises-320m-to-fund-co2-based-heat-proccessing-units-for-data-centers" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Russia strikes Ukraine hours before New Year truce, trapping 223 miners",
+      "summary": "Russia launched a fresh wave of strikes across Ukraine hours before a US-brokered 48-hour New Year ceasefire, killing at least one person in Boryspil and trapping 223 miners underground after a blackout in Kryvyi Rih. Kyiv and nine regions lost power. Zelenskyy had warned Russia was massing for a major attack before the truce, the third US-brokered pause of the holiday season.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html" }
+      ]
+    },
+    {
+      "title": "World leaders condemn Cuba strike; Congress plans January vote to curb Trump",
+      "summary": "World leaders condemned the US strike on Cuba at an emergency UN Security Council session but offered Havana little beyond words, The Guardian and The New York Times reported. Incoming House Democrats scheduled a January 5 war-powers vote to halt further military action; Forbes reports the measure is expected to pass both chambers but face a Trump veto that Congress is unlikely to override.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html" },
+        { "name": "Forbes", "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/" }
+      ]
+    },
+    {
+      "title": "Hezbollah rebuilt its arsenal partly with leftover Assad-era arms, NYT finds",
+      "summary": "A New York Times investigation found that Hezbollah has rebuilt its weapons stockpile partly using leftover arms and smuggling routes tied to Bashar al-Assad's ousted Syrian regime, even though a November ceasefire bars the group from rearming. Israeli and American officials have separately warned Hezbollah is reconstituting its arsenal through Syria despite the new Syrian government's own efforts to block the smuggling.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html" }
+      ]
+    },
+    {
+      "title": "China nears completion of new military runway in disputed South China Sea",
+      "summary": "China is nearing completion of a new military runway on a disputed reef in the South China Sea, satellite imagery analyzed by The Guardian shows, part of a broader build-out of contested outposts. The project adds to regional tension after Trump recently said Taiwan was \"part of China,\" a claim Taipei rejected, as Beijing's territorial assertiveness in the region continues unabated.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea" }
+      ]
+    },
+    {
+      "title": "North Korea stole record $7 billion in crypto in 2026, Seoul says",
+      "summary": "North Korea stole a record $7 billion in cryptocurrency in 2026, South Korea's intelligence agency said, driven largely by October's $6.3 billion Binance theft that blockchain analysts attribute to the Lazarus-linked TraderTraitor hacking unit. The agency said Pyongyang uses hacking to evade sanctions and fund its weapons programs; Kim Jong Un's sister dismissed the findings as \"absurd rhetoric.\"",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: North Korea's Nuclear Program and the Hacking That Funds It",
+    "paragraphs": [
+      "North Korea's bomb program began under founder Kim Il Sung in the 1950s and nearly ended in 1994, when Pyongyang agreed to freeze it at Yongbyon under the US-brokered Agreed Framework. That deal collapsed by 2003 after Washington accused the North of a secret uranium-enrichment program; North Korea withdrew from the Nuclear Non-Proliferation Treaty, expelled inspectors, and tested its first nuclear device in 2006. Five more tests followed, including one in 2017 Pyongyang says was a hydrogen bomb -- its most powerful to date. Under Kim Jong Un, who took power in 2011, the program accelerated sharply, and analysts now estimate the North holds fissile material for somewhere between 70 and over 100 weapons.",
+      "Decades of sanctions were meant to starve the program of money, but North Korea found a workaround: state-directed hacking. Groups linked to the Lazarus Group, including one US officials call TraderTraitor, have stolen billions of dollars in cryptocurrency from exchanges worldwide since 2018 -- UN investigators and US officials say the proceeds help fund the missile and nuclear development that conventional sanctions were designed to block. The tactic has only grown more lucrative: a single October 2026 theft from Binance, attributed to North Korea, accounted for most of the country's record $7 billion crypto haul this year.",
+      "That's the backdrop for Kim Jong Un's response to this week's US strikes on Cuba: he used the moment to vow more long-range missile deployments, framing Washington's willingness to strike smaller adversaries as proof that only North Korea's nuclear arsenal keeps it safe. Talks toward denuclearization have been dormant for years, and with sanctions-busting cyber theft now funding the program at record scale, Pyongyang has less financial reason than ever to negotiate it away."
+    ],
+    "learn_more": [
+      { "name": "CFR: North Korea's Nuclear Weapons, Missile Tests and Military Capabilities", "url": "https://www.cfr.org/backgrounder/north-korea-nuclear-weapons-missile-tests-military-capabilities" },
+      { "name": "Foreign Policy: How North Korea's Hackers Bankroll Its Quest for the Bomb", "url": "https://foreignpolicy.com/2023/04/17/north-korea-nuclear-cyber-crime-hackers-weapons/" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Heavy rain floods Gaza displacement camps for second day, UN warns",
+      "summary": "Heavy rain and wind flooded tents at 16 Gaza displacement sites for a second day, affecting more than 3,100 people, UN humanitarian partners said. More than 230,000 families remain at risk of flooding, and Gaza's Civil Defence warned over 4,000 bombardment-damaged buildings could collapse. The UN appealed for tarpaulins, pumps and fuel, saying current aid access falls far short of need.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day" }
+      ]
+    },
+    {
+      "title": "Israel set to advance 427 new West Bank settlement homes",
+      "summary": "Israel's Higher Planning Council is set to advance 427 new West Bank settlement housing units, including 30 that would retroactively legalize an outpost on land once planned for a Palestinian children's hospital, watchdog Peace Now said. The group says Israel's month-old government has advanced over 3,000 settlement units since taking office; more than 16,800 have been advanced in 2026 overall.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank" }
+      ]
+    },
+    {
+      "title": "Mongolia enthrones 11-year-old boy as its highest Buddhist leader",
+      "summary": "Mongolia enthroned an 11-year-old boy as its most senior Buddhist leader, three years after the Dalai Lama recognized him as the reincarnation of a revered religious figure, Al Jazeera reported. China criticized the ceremony, reasserting that it alone has authority to approve Buddhist leaders -- a dispute that foreshadows the far more contentious succession fight over the Dalai Lama himself.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader" }
+      ]
+    },
+    {
+      "title": "Turkiye begins giving up Russian S-400 missile systems",
+      "summary": "Turkiye's defense ministry said it has begun relinquishing its Russian-made S-400 missile systems, a move that could lift US sanctions and clear the way for Turkiye to buy F-35 fighter jets. Moscow must approve any transfer to a third country, and no recipient or timeline has been named; Trump said at last week's G20 summit that Turkiye had agreed to \"get rid of\" the system.",
+      "date": "2026-12-24",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems" }
+      ]
+    },
+    {
+      "title": "Colombia's top court investigates Petro over \"sex for contracts\" scandal",
+      "summary": "Colombia's Supreme Court is investigating former President Gustavo Petro after a woman accused him of trading government contracts for sex, a scandal dubbed \"sexocontratos\" that has widened since October. The government's own administrative chief told Congress at least 48 women were hired and allegedly exploited during Petro's presidency; Petro denies the allegations and calls the claims a politically motivated attack.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html" }
+      ]
+    },
+    {
+      "title": "Astronauts complete third spacewalk to fully restore ISS cooling",
+      "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-and-a-half-hour spacewalk to finish repairs on the International Space Station's cooling system, restoring full functionality on their third attempt. The fix caps weeks of work to resolve a cooling malfunction that had limited station operations, underscoring the aging outpost's growing maintenance needs as its lifespan stretches on.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Myanmar militants likely killed seven Nagas in Manipur ambush, deputy CM says",
+      "summary": "Manipur Deputy Chief Minister Losii Dikho said militants who crossed from Myanmar likely carried out the ambush that killed seven Naga men, including civil society leaders, near Kamjong on December 28, The Indian Express reported. Naga organizations are demanding a time-bound investigation, and the killings have heightened tensions ahead of Manipur's 2027 Assembly elections in a region already scarred by ethnic conflict.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/manipur-naga-killings-kamjong-ambush-losii-dikho-myanmar-border-assembly-elections-11025887/" }
+      ]
+    },
+    {
+      "title": "Parliament's shortest-ever winter session ends with record 154 bills in a day",
+      "summary": "India's Parliament adjourned its Winter Session sine die on its seventh sitting day, the shortest winter session on record, after admitting a record 154 private members' bills in a single day, Lok Sabha Speaker Om Birla said. The Indian Express reported the session logged 141% productivity and passed seven bills, even as BJP and Congress clashed repeatedly over tribal welfare and other issues.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/" }
+      ]
+    },
+    {
+      "title": "Helicopters reach Drass as two found alive after four days buried in snow",
+      "summary": "Helicopters reached snowbound areas near Drass for the first time since avalanches and rockfall struck the Zoji La region, boosting rescue efforts for villages cut off by extreme Kashmir and Ladakh snowfall, The Indian Express reported. Two people were found alive after four days buried on the Srinagar-Leh highway; the snowfall's death toll has held near nine as army teams keep clearing routes.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/ladakh-avalanche-rescue-drass-srinagar-leh-highway-11025973/" }
+      ]
+    },
+    {
+      "title": "Lakshadweep protests spread as cargo curbs empty shop shelves",
+      "summary": "Protests and shutdowns have spread across Lakshadweep since mid-December after new cargo-authorization rules left shops without staples like onions and flour, Al Jazeera reported. Islanders say the curbs, imposed by a BJP-appointed administrator, are tied to broader land-rights disputes; fewer than 10 of the 30 boats that once served the islands remain running, and police have arrested several protesters.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves" }
+      ]
+    },
+    {
+      "title": "Delhi Police bust cyber fraud network with ₹8,000-crore crypto trail",
+      "summary": "Delhi Police said they busted a major cyber fraud network spanning 10 states, arresting 23 people and uncovering a trail of roughly ₹8,000 crore (about $960 million) in tether cryptocurrency, The Hindu reported. The operation, dubbed \"Crypto Crackdown,\" points to the growing scale of crypto-linked fraud rings operating across India even as authorities step up enforcement against online financial scams.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/cyber-fraud-network-busted-in-delhi-23-arrested-8000-crore-cryptocurrency-trail-exposed/article71872233.ece" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Philomena Lee, whose search for her son inspired an Oscar-nominated film, dies at 93",
+      "body": "Philomena Lee, forced as a teenager to give up her three-year-old son after Irish nuns sold him for adoption, has died aged 93, The Guardian reported. Her decades-long search for him inspired the Oscar-nominated film Philomena, and she successfully campaigned for Philomena's Law, which opened records for people adopted from Irish mother-and-baby homes to trace their origins.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93" }
+      ]
+    },
+    {
+      "headline": "Dune: Part Three to screen in China after a Dalai Lama costume row canceled its premiere",
+      "body": "China abruptly canceled Dune: Part Three's December 21 premiere after its costume designer said Timothee Chalamet's robe was inspired by a garment worn by the Dalai Lama, whom Beijing calls a separatist, Al Jazeera reported. No reason was given at the time, but Chinese authorities have now cleared the film for general release starting December 31.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's reading pairs a Guardian investigation into \"AI psychosis\" -- people convinced their chatbot has awakened or led them to hidden scientific truths -- with leaked audio of Meta's AI chief telling founders that AI will make humans obsolete, since, in his words, \"we're such retards.\" One story is about how AI is already reshaping vulnerable people's grip on reality; the other is about how the people building AI talk about humans when they think no one's listening. Does Wang's contempt help explain why chatbots are allowed to run so far with vulnerable users' delusions, or are these separate failures? Where do you think the responsibility actually sits?",
+    "connection_basis": [
+      { "title": "Black Box: The Chatbots | Spirals, Episode 1", "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast" },
+      { "title": "At Private Retreat, Meta A.I. Chief Called Humans 'Retards' Whom A.I. Will Supplant", "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" }
+    ],
+    "tags": ["ai-psychosis", "ai-industry", "ai-safety", "ai-culture"]
+  }
+}
