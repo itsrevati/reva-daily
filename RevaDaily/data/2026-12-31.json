@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-31",
+  "date_label": "Thu 31 Dec 2026",
+  "top_line": "Trump weighed new strikes on Iran as oil spiked and tanker mines hit the Strait of Hormuz, an avalanche buried a Kashmir village killing at least 43 with the death toll feared to reach 60, Niger's deadline to expel its Arab minority arrived, and five of AI's biggest CEOs were summoned to testify before Congress in February.",
+  "ai_roundup": [
+    {
+      "title": "Musk, Altman, Amodei, Zuckerberg and Pichai summoned to testify before Congress on AI safety",
+      "summary": "House Energy and Commerce Committee chair Frank Pallone summoned the CEOs of SpaceX, OpenAI, Anthropic, Meta and Alphabet to testify on AI safety on February 9, 2027 -- a first for all five appearing together. Pallone wants 'strong, enforceable guardrails'; Congress has passed no federal AI safety law despite a year of industry warnings and incidents.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "Washington Times (AP)", "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/" },
+        { "name": "Fast Company", "url": "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat?partner=rss" }
+      ]
+    },
+    {
+      "title": "Snap to pay roughly $350 million and cap teen screen time in child-safety settlement",
+      "summary": "Snap agreed to settle with 38 state attorneys general over claims Snapchat harmed teenagers' mental health, paying an estimated $350 million -- rising toward $500 million if more jurisdictions join -- and adding default daily time limits, nighttime restrictions and break reminders for teen accounts. The deal takes effect February 1; Snap still faces other related lawsuits.",
+      "date": "2026-12-29",
+      "sources": [
+        { "name": "SEC filing (Snap Inc.)", "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm" },
+        { "name": "The Verge", "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" }
+      ]
+    },
+    {
+      "title": "California's crackdown on addictive feeds for minors survives one more legal challenge",
+      "summary": "A federal judge again declined to block California's law restricting algorithmic 'addictive' feeds for users under 18, rejecting Google, Meta and TikTok's last-minute bid as the law's core provisions take effect January 1. Courts have repeatedly found personalized feeds aren't protected speech, though the platforms' appeal to the Ninth Circuit continues through next year.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "Courthouse News", "url": "https://www.courthousenews.com/articles/californias-crackdown-on-addictive-social-media-feeds-for-kids-will-proceed-as-platforms-appeal" },
+        { "name": "California Attorney General", "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-early-win-defending-law-protecting-children" }
+      ]
+    },
+    {
+      "title": "Online AI-detection sleuths widen their hunt through literary prizes, splitting the writing world",
+      "summary": "Volunteer 'AI sleuths' using the detector Pangram have accused dozens of authors across the US, UK, Australia and Nigeria of using generative AI, triggering retractions at literary magazines. Writer Roxane Gay and others warn the campaign risks false accusations and bias against writers of colour, while Pangram's maker points to a June study finding it almost error-free.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Nvidia's startup-funding pullback threatens the AI companies it bankrolled",
+      "summary": "Nvidia is pulling back from the direct investments that helped inflate dozens of AI startups' valuations, with CEO Jensen Huang signalling the chipmaker may have written its last big checks to labs like OpenAI and Anthropic. Analysts say 'neocloud' infrastructure firms, which lean hardest on Nvidia's backing to rent out GPU capacity, are most exposed to tighter terms ahead.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "The Case for Chip Controls",
+      "outlet": "Foreign Policy",
+      "author": "Ravi Agrawal, interviewing Ben Buchanan",
+      "date": "2026-12-09",
+      "minutes": 7,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+      "why": "The Biden White House's first AI advisor makes the case against Jensen Huang's own argument that chip export controls don't work -- just as five AI CEOs, Huang included in spirit, get summoned to Congress and the chip fight with China keeps escalating. A clean framework for judging whether restricting a strategic technology actually works."
+    },
+    "mind": {
+      "title": "The End of American Innocence",
+      "outlet": "Foreign Policy",
+      "author": "Johannes Lichtman",
+      "date": "2026-08-14",
+      "minutes": 6,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://foreignpolicy.com/2026/08/14/graham-greene-quiet-american-us-exceptionalism-war-vietnam-trump/",
+      "why": "Seventy years on, Lichtman argues Graham Greene's novel predicted Vietnam through a naive American idealist who excuses his own side's harm -- and asks what the book even means now that US foreign policy has traded that innocence for open self-interest. A sharp lens for reading today's Iran and Cuba escalations."
+    },
+    "paper": {
+      "title": "Global Economic Implications of the 2026 Middle East War",
+      "outlet": "Peterson Institute for International Economics (Working Paper 26-10)",
+      "author": "Warwick McKibbin, Marcus Noland and Geoffrey Shuetrim",
+      "date": "2026-06",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.piie.com/publications/working-papers/2026/global-economic-implications-2026-middle-east-war",
+      "why": "Modeled months before today's reports of fresh US strikes on Iran and a new round of Strait of Hormuz tanker mines, this paper's two oil-shock scenarios -- one a one-year spike, one three years elevated -- are exactly the stakes behind this morning's jump in Brent crude. MENA economies lose the most; even China's GDP takes a hit via weaker export demand."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "Will We Unlock General-Purpose Robotics in 2027?",
+      "outlet": "Dwarkesh Podcast",
+      "author": "Dwarkesh Patel and Sergey Levine",
+      "date": "2026-12-20",
+      "minutes": 90,
+      "paywalled": false,
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "why": "Physical Intelligence co-founder Sergey Levine argues robotics is about to get the same data-flywheel takeoff language models already had, and pushes back on whether the big AI labs will simply absorb robotics. Good context for today's Mujin robotics funding round and the broader 'physical AI' investment wave."
+    }
+  },
+  "concept_ai": {
+    "term": "What is a transformer?",
+    "paragraphs": [
+      "Before 2017, the best language models processed text one word at a time, in order -- a bottleneck that made them slow to train and bad at connecting words far apart in a sentence. A Google paper that year, titled 'Attention Is All You Need,' introduced the transformer: an architecture built entirely around a mechanism called self-attention, which lets every word in a passage look at every other word at once and learn which ones matter most to it. Dropping the step-by-step processing meant transformers could be trained in parallel across huge numbers of chips, which is the main reason language models could suddenly be scaled up so fast.",
+      "Self-attention works by giving each word three learned representations -- a query, a key and a value -- and comparing them to figure out how much attention each word should pay to every other word. Stack enough of these attention layers together, add positional information so the model knows word order, and you get the architecture behind GPT, Claude, Gemini and nearly every other frontier model today. That architecture's appetite for parallel computation is also why Nvidia's chips became the world's most valuable hardware, and why a Congressional hearing on AI safety and a chip-export fight with China are really arguments about the same underlying technology."
+    ],
+    "why": "Why it matters: almost every AI story in this digest -- chip controls, data center buildouts, the Congress hearing, even AI-detection tools -- traces back to this one architecture and the compute it demands.",
+    "learn_more": [
+      { "name": "Google Research: Attention Is All You Need (original paper)", "url": "https://arxiv.org/abs/1706.03762" },
+      { "name": "Jay Alammar: The Illustrated Transformer", "url": "https://jalammar.github.io/illustrated-transformer/" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "BlueDot Impact deploys $21M in career-switch grants to grow the AI safety field",
+      "who": "Coefficient Giving -> BlueDot Impact, an AI safety training nonprofit ($21 million over 12 months)",
+      "why": "The money funds Career Transition Grants paying people from other fields to retrain full-time for AI safety work, reflecting effective-altruism-aligned funders' view that the field's bottleneck is the roughly 2,000-3,000 people worldwide working on it full-time, not available money.",
+      "date": "2026-12-18",
+      "sources": [
+        { "name": "Business Wire", "url": "https://www.morningstar.com/news/business-wire/20261218923037/ai-safety-organization-bluedot-impact-is-deploying-21-million-in-grants-to-bring-exceptional-people-from-every-field-into-ai-safety" }
+      ]
+    },
+    {
+      "headline": "Mujin raises $168M Series D extension to expand 'physical AI' for factories",
+      "who": "Denso, Hulic, Mizuho Capital, Tokyo Century and others -> Mujin, a Tokyo industrial-automation startup ($168 million, split between equity and debt)",
+      "why": "The round takes Mujin's total financing to about $579 million, a sign investors are still backing robotics and warehouse-automation 'physical AI' even as pure chatbot-style AI funding gets more selective and Nvidia pulls back from direct startup bets.",
+      "date": "2026-12-22",
+      "sources": [
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai" },
+        { "name": "Citybiz", "url": "https://www.citybiz.co/article/950373/mujin-secures-168-million-in-series-d-extension-bringing-total-financing-to-579-million/" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Trump weighs new Iran strikes as oil spikes and tanker mines return to Hormuz",
+      "summary": "Trump met senior officials to weigh renewed strikes on Iran, unnamed US and Israeli sources told the New York Times and Axios, as Iran's military reported seven more tankers hit by naval mines in the Strait of Hormuz overnight -- 13 vessels in two days. Brent crude jumped over 4.5% to above $88 a barrel in thin holiday trading on the news.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html" }
+      ]
+    },
+    {
+      "title": "Cuba digs in as US urges Americans to consider leaving the island",
+      "summary": "Cuban officials vowed to keep resisting days after the first direct US strikes on the island, while Washington signalled 'extremely good' talks between Marco Rubio and Cuban officials even as it urged Americans to consider leaving. Cuba's foreign minister accused the US of 'buying complicity' at a summit of Latin American leaders Trump hosted in Florida this week.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike" },
+        { "name": "The Guardian (live)", "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates" }
+      ]
+    },
+    {
+      "title": "Chinese-made engines keep turning up in Russia's deadliest new drones",
+      "summary": "A new generation of jet-powered Russian drones hitting Ukraine, capable of 370mph and hard to intercept, mostly run on Chinese-made engines, experts told The Guardian. China insists it supplies no lethal weapons to either side; Ukrainian intelligence says the engines include dual-use technology and that new restrictions, prompted by Kyiv's own evidence-sharing, have begun disrupting supply.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine" }
+      ]
+    },
+    {
+      "title": "Niger's deadline to expel its Arab minority arrives as thousands flee",
+      "summary": "Niger's deadline for its Mahamid Arab community to leave the country fell today, after tens of thousands fled to Chad and Nigeria rather than risk statelessness. The military government cites smuggling and security concerns; Human Rights Watch calls the expulsion unlawful and discriminatory, noting the community already faces denial of identity documents and essential services.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Human Rights Watch", "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion" },
+        { "name": "Africanews", "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/" }
+      ]
+    },
+    {
+      "title": "Trump signs law banning Chinese-connected cars from the US until at least 2042",
+      "summary": "Trump signed the Connected Vehicle Security Act, barring the import, manufacture and sale of vehicles and software linked to China, Russia, Iran or North Korea until 2042 at the earliest. The House passed it 405-7 in December; Beijing has objected sharply, and the law adds heavy trucks and buses to the ban by 2032, tightening ownership thresholds further in 2029.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: The Strait of Hormuz, the World's Most Dangerous Oil Chokepoint",
+    "paragraphs": [
+      "The Strait of Hormuz is barely 21 miles wide at its narrowest, with shipping lanes just two miles across in each direction, yet roughly a fifth of the world's oil has historically passed through it -- nearly all of it from Gulf producers with no other way to reach open water. That geography has made the strait a permanent pressure point: whoever can threaten to close it, even briefly, gains outsized leverage over the global economy, which is why the US Navy's Fifth Fleet is based in nearby Bahrain specifically to keep it open.",
+      "Iran has used that leverage before. During the 1980s Iran-Iraq war's 'Tanker War,' both sides attacked merchant shipping and laid naval mines to disrupt each other's oil exports, eventually drawing in the US Navy to escort reflagged Kuwaiti tankers. A mine struck the USS Samuel B. Roberts in April 1988, prompting the US to launch Operation Praying Mantis, its largest surface naval battle since the Second World War, destroying much of Iran's navy in a single day.",
+      "That same playbook has returned since the US and Israel launched their war on Iran in February 2026. Rather than attempting a full blockade, Iran has reportedly used small boats to drop mines sporadically -- enough to spread distrust and risk without fully shutting the strait, which would also cut off Iran's own exports. Oil spiked from about $73 a barrel before the war to over $138 at its peak in April; Iran's military says seven more tankers were struck by mines overnight, bringing the total to 13 vessels in two days, just as Trump is reported to be weighing new strikes that could escalate the standoff further."
+    ],
+    "learn_more": [
+      { "name": "CFR: The Strait of Hormuz, a US-Iran Maritime Flash Point", "url": "https://www.cfr.org/in-brief/strait-hormuz-us-iran-maritime-flash-point" },
+      { "name": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran", "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Tour bus plunges down a slope in Turkiye, killing at least 23",
+      "summary": "A tour bus veered off a mountain road and plunged down a slope in eastern Turkiye, killing at least 23 people and injuring 25, officials said. The cause is still under investigation. It is one of the deadliest road accidents in Turkiye in years, again raising questions about bus safety on the country's winding highland routes.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html" }
+      ]
+    },
+    {
+      "title": "South Africa's ANC marks 30 years in power at its weakest ebb yet",
+      "summary": "Thirty years after Nelson Mandela's ANC took power, the party's vote share has collapsed from 57.5% in 2019 to 32.5% in November's local elections, its worst-ever showing, as the Democratic Alliance held Cape Town and coalition politics spreads nationwide. Analysts are split on whether the ANC can still anchor South African politics or is becoming just one party among many.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading" }
+      ]
+    },
+    {
+      "title": "Hezbollah supporters block Beirut roads near central bank in widening standoff",
+      "summary": "Hezbollah supporters blocked streets near Lebanon's central bank for the second time this month, protesting the government's tightened restrictions on financial institutions linked to the group and a case referring a Hezbollah-owned explosives truck to the judiciary. The dispute is entangled with the government's broader push to disarm Hezbollah under last year's ceasefire terms.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "B'Tselem: Israel killed a Palestinian every six hours in 2026",
+      "summary": "Israeli rights group B'Tselem recorded 1,535 Palestinians killed in Gaza, the West Bank and East Jerusalem in 2026 -- roughly one every six hours, including 259 children -- despite the US-brokered Gaza ceasefire that took effect in October 2025. It also tallied 1,713 demolished structures, the most it has recorded since 2006, and 88 new settlement outposts.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Guatemala closes out a year of nearly 73,000 deportees returned from the US",
+      "summary": "Guatemala received its final US deportation flights of 2026, with 215 migrants reunited with family at a Guatemala City reception centre. The country took in nearly 73,000 returnees over the year, among the largest totals in the region, as the Trump administration's deportation drive continued at a historically high pace heading into the new year.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Woolworths says cyberattacks have cost it about $1 billion in lost sales",
+      "summary": "Woolworths told the Australian stock exchange its two recent cyberattacks cost the company roughly $1 billion in sales between December 8 and 30, as rival retailer David Jones separately paused gift cards and credit-checking firm Equifax warned customers of potentially fraudulent activity. It is part of a widening wave of cyberattacks on Australian retailers this month.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Avalanche buries Kashmir's Gurez village, at least 43 dead, toll feared to reach 60",
+      "summary": "An avalanche struck GD Sheikh village in Gurez, Bandipora district, killing at least 43 people, with Jammu and Kashmir Chief Minister Omar Abdullah warning the toll could reach around 60. It is the latest and deadliest in a series of avalanches that have hit Gurez since December 25; rescue teams are struggling to reach the area under 12 feet of snow.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/kashmir-ladakh-snowfall-death-toll-minamarg-avalanche-imd-forecast-11027905/" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Government forms Delimitation Commission, retired Supreme Court judge to head it",
+      "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and state Assembly boundaries, naming retired Supreme Court judge Satish Chandra Sharma as chairperson and Chief Election Commissioner Gyanesh Kumar as an ex-officio member. The move follows Parliament's passage of a three-bill delimitation package and President Murmu's assent on December 12; opposition leaders have questioned the panel's independence.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/opposition-questions-delimitation-commission-gyanesh-kumar-satish-chandra-sharma-rahul-gandhi-akhilesh-yadav-11028213/" }
+      ]
+    },
+    {
+      "title": "No penalty if India skips $500 billion US goods purchase target, commerce ministry says",
+      "summary": "India's commerce ministry clarified that its trade deal with the US carries no penalty if India does not end up purchasing $500 billion worth of American goods, pushing back on reports suggesting the figure was a binding commitment. The clarification comes as the US separately widened Section 232 tariffs to cover refined copper, which experts say will not hit Indian exports.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece" }
+      ]
+    },
+    {
+      "title": "Tamil Nadu CM seeks release of 26 fishermen held by Sri Lankan navy",
+      "summary": "Tamil Nadu Chief Minister M.K. Stalin wrote to External Affairs Minister S. Jaishankar seeking the early release of 26 Tamil Nadu fishermen arrested by the Sri Lankan navy, a recurring dispute over fishing rights in the Palk Strait. Tamil Nadu fishing communities have long pressed New Delhi for a permanent resolution to periodic detentions and boat seizures.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-writes-to-jaishankar-seeking-early-release-of-26-tamil-nadu-fishermen-arrested-by-sri-lankan-navy/article71876199.ece" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Trump signs order banning money transfers to Somalia from or through the US",
+      "body": "Trump signed an executive order banning transfers of funds to Somalia from or through the US, or by any US person anywhere, claiming remittances help fund al-Shabab. Somalia's central bank warned the move could push money into harder-to-monitor informal networks; remittances made up about 24% of Somalia's GDP in 2025, and a Treasury license allows some transactions to continue until March 2027.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss" }
+      ]
+    },
+    {
+      "headline": "At least 4,400 people died or went missing at sea trying to migrate in 2026",
+      "body": "The UN refugee agency recorded at least 4,400 people dead or missing across six major maritime migration routes in 2026, nearly 90 a week, calling it a minimum estimate. Mediterranean crossings accounted for 2,233 deaths, up 15% on 2025, while 820 died or vanished in South and Southeast Asia, most of them Rohingya refugees fleeing Myanmar.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's reading pairs a defense of AI chip export controls -- restricting who gets access to a strategic technology -- with the history of the Strait of Hormuz, where controlling a 21-mile chokepoint has given Iran outsized leverage over the global economy for decades, even today as new tanker mines force oil prices up again. Both chips and oil are being treated as resources whose flow can be weaponized. Does restricting a chokepoint like this actually work in an interconnected world, or does it just raise the cost and risk for everyone, including the country doing the restricting? Where do you think chip controls will land compared to oil chokepoints -- more effective, or just as prone to workarounds and blowback?",
+    "connection_basis": [
+      { "title": "The Case for Chip Controls", "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/" },
+      { "title": "Concept in Review: The Strait of Hormuz, the World's Most Dangerous Oil Chokepoint", "url": "https://www.cfr.org/in-brief/strait-hormuz-us-iran-maritime-flash-point" }
+    ],
+    "tags": ["chokepoints", "ai-governance", "chip-export-controls", "iran"]
+  }
+}
