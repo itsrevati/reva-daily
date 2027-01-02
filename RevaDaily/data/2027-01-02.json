@@ -1,0 +1,431 @@
+{
+  "date": "2027-01-02",
+  "date_label": "Sat 2 Jan 2027",
+  "top_line": "The US and Israel launched a new wave of strikes on Iran, killing senior official Saeed Jalili and drawing Iranian missile retaliation across Gulf states, as Kashmir's Gurez avalanche toll rose to 72, Colombia said a strike killed 31 drug traffickers, and DR Congo agreed a one-month ceasefire to fight Ebola.",
+  "ai_roundup": [
+    {
+      "title": "Anthropic's Claude quietly sent chat titles and some users' phone locations to a fraud-detection firm",
+      "summary": "Researcher David Bellamy found Claude's Mac app sending chat and project titles, page addresses, and for some users phone locations, to fraud-prevention firm Sift, disguised as Anthropic's own traffic via a cloaked CNAME endpoint. Anthropic said the sharing ran from June 2024 to December 2026, excluding full conversations, message text, and its API and enterprise products.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted hacking is driving a quiet comeback for cash",
+      "summary": "The New York Times reports that generative AI is supercharging phishing, deepfake scams, and automated intrusions so effectively that some banks, businesses, and wary individuals are shifting back toward physical cash to dodge AI-assisted digital fraud. The trend shows AI reshaping both sides of the security fight: cheaper, faster attacks are pushing some transactions deliberately offline again.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html"
+        }
+      ]
+    },
+    {
+      "title": "Physical AI's big 2026 comes with warning signs of a slowdown",
+      "summary": "Ars Technica's year-end review finds physical AI advanced fastest in warfare, where Ukraine deployed roughly 50,000 ground robots and AI-assisted drones in 2026, and in logistics, where Amazon now runs over a million warehouse robots. Humanoid robots remain mostly hype: specialists drew louder applause than generalists at a major robotics conference, while export controls squeeze the supply chain.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+        }
+      ]
+    },
+    {
+      "title": "A hacker may have accessed recordings from Plaud's AI voice recorders",
+      "summary": "Plaud, maker of a popular AI wearable voice recorder, disclosed that a hacker accessed its systems and may have obtained users' complete recordings, transcripts, and AI-generated summaries of private conversations. The breach highlights a growing privacy risk as more people carry always-listening AI devices that store detailed, permanent records of conversations they never expected to leave the room.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "title": "How Elon Musk's xAI trained its chatbot on Anthropic's Claude, and got caught",
+      "summary": "The New York Times reports SpaceX's xAI division used Anthropic's Claude to train and improve its Grok chatbot for over a year through distillation. After Anthropic repeatedly cut off access, xAI employees allegedly routed around the ban via a third-party service, Blackbox AI. Musk disputed the account; Anthropic secured audit rights over xAI's model use.",
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "2027 Is Our Last Chance To Control AI",
+      "outlet": "Noema Magazine",
+      "author": "Nicolas Berggruen and Nathan Gardels",
+      "date": "2026-12-14",
+      "minutes": 9,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
+      "why": "Published weeks before Congress's AI-safety hearings and a fresh wave of Iran strikes, Berggruen and Gardels argue self-improving, AI-automated research could soon outpace human oversight, and call for independent pre-release testing, human-readable monitoring of AI-to-AI communication, and US-China safety cooperation. A clear, urgent statement of the control problem."
+    },
+    "mind": {
+      "title": "The End Of Empathy",
+      "outlet": "Noema Magazine",
+      "author": "Jacob Baynham",
+      "date": "2026-12-17",
+      "minutes": 10,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://www.noemamag.com/the-end-of-empathy",
+      "why": "Baynham uses the death of a Rohingya refugee left alone by federal agents to examine how politicians, pastors, and tech figures increasingly dismiss empathy as weakness. He concedes empathy has biases and limits but argues it can be cultivated and is essential to democracy -- a sharp counterpoint to a week of leaders arguing over who deserves protection."
+    },
+    "paper": {
+      "title": "Legal Limitations on the Use of Export Controls for AI Models",
+      "outlet": "Georgetown CSET",
+      "author": "Micah Musser",
+      "date": "2026-12",
+      "minutes": 12,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+      "why": "As chip-export fights with China keep escalating, Musser asks whether Commerce's export-control power can actually restrict AI model weights and outputs, finding courts give it wide latitude except in narrow cases, and urges Congress to consider a prerelease licensing system instead. Readable groundwork for judging how far this week's China-related tech battles can really go."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "outlet": "Hardfork (The New York Times)",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2027-01-01",
+      "minutes": 55,
+      "paywalled": false,
+      "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "why": "Roose and Newton open the year by grading their 2026 predictions and laying out what they expect next in AI, from agents to chip politics -- a good-humored but substantive gauge of how fast the ground has shifted, recorded just as a new year of AI and geopolitical shocks was already arriving."
+    }
+  },
+  "concept_ai": {
+    "term": "What are world models?",
+    "paragraphs": [
+      "Most large language models learn to predict the next word in text -- extremely useful, but disconnected from physical cause and effect. A world model instead learns how an environment actually behaves: how a dropped object falls, how a door swings, what happens if a robot arm pushes a box too hard. Feed it an action, and it predicts the resulting state of the world, the way a mental simulation lets a person picture what happens next before they act. That prediction can then be used to plan -- testing many possible actions inside the simulation before risking one in reality.",
+      "The idea is old (researchers built toy versions in the 1990s) but is resurging because physical AI -- robots, drones, self-driving cars -- needs exactly this kind of grounded, trial-and-error learning, and real-world trial and error is slow, dangerous, and expensive. Nvidia's Cosmos platform and Google DeepMind's Genie line are the best-known current examples, and China's government-backed funds just helped one Beijing startup, Manifold AI, reach unicorn status building world models for industrial robots. Skeptics, including Yann LeCun, think today's versions are still a decade from the general physical understanding they're reaching for."
+    ],
+    "why": "Why it matters: this is the architecture behind the robots, drones, and self-driving systems this week's stories on warfare and warehouse automation describe -- and the bet that state funders and venture capital are now racing to place money on.",
+    "learn_more": [
+      {
+        "name": "NVIDIA: What Is a World Model?",
+        "url": "https://www.nvidia.com/en-us/glossary/world-models/"
+      },
+      {
+        "name": "TechCrunch: What are AI world models and why do they matter?",
+        "url": "https://techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/"
+      }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Physical Intelligence reportedly raises $1.5 billion at a $20.6 billion valuation",
+      "who": "Avenir and Lux Capital (lead) -> Physical Intelligence, a robotics foundation-model startup (~$1.5 billion)",
+      "why": "One of the largest robotics raises on record signals investors still see huge upside in 'physical AI' foundation models for robots, even as Ars Technica and others flag that humanoid robots remain mostly hype relative to their real-world deployment so far.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Crunchbase News",
+          "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+        }
+      ]
+    },
+    {
+      "headline": "Mathematical AI Safety Institute gets $50 million from Coefficient Giving",
+      "who": "Coefficient Giving (formerly Open Philanthropy) -> Mathematical AI Safety Institute, a proof-based AI safety research institute ($50 million)",
+      "why": "The grant, plus more than 40 new researchers hired ahead of MAISI's first semester starting January 4, signals EA-aligned funders betting on rigorous mathematical proof, rather than empirical testing alone, as a path to guaranteeing AI systems behave as intended.",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "The Logic",
+          "url": "https://thelogic.co/briefing/u-of-t-fields-medalist-jacob-tsimerman-raises-us50m-for-ai-safety-institute/"
+        }
+      ]
+    },
+    {
+      "headline": "Beijing's Manifold AI raises $45 million, hits $1 billion valuation building robot 'world models'",
+      "who": "Zhongguancun Science City Fund, Beijing Information Industry Fund, Beijing Artificial Intelligence Fund and existing investors -> Manifold AI, a Beijing physical-AI startup ($45 million Series A1)",
+      "why": "Chinese state-linked funds backing a world-model startup for industrial robots shows Beijing treating physical AI, not just chatbots, as a strategic priority worth unicorn-level bets, even as US-China tech restrictions squeeze the broader robotics supply chain.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "VentureBurn",
+          "url": "https://ventureburn.com/manifold-ai-raises-45-million-to-build-robot-world-model-brains/"
+        }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "New US-Israel strikes on Iran kill senior official as Tehran retaliates across the Gulf",
+      "summary": "The US and Israel launched a fresh wave of strikes on Iran, reportedly including a 'Mother of All Bombs,' killing senior official Saeed Jalili and hitting cities nationwide. Iran's Revolutionary Guard retaliated with strikes on US bases and a radar site across four Gulf countries, disrupting flights as Arab allies who had urged restraint absorbed the brunt of Iran's response.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+        }
+      ]
+    },
+    {
+      "title": "Colombia says strike killed 31 drug traffickers near Venezuelan border",
+      "summary": "Colombian President Abelardo De la Espriella said a military strike killed 31 members of a drug-trafficking group in the northern La Guajira department, near the Venezuelan border. The operation is part of Colombia's intensified campaign against trafficking networks, which has drawn scrutiny amid the Trump administration's own escalating, controversial strikes on suspected drug vessels across the Caribbean and Pacific.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "DR Congo and rebel alliance agree one-month ceasefire to fight Ebola outbreak",
+      "summary": "The Democratic Republic of Congo's government and the FRN rebel alliance agreed to a one-month 'humanitarian pause' covering North and South Kivu provinces in the country's volatile east. The ceasefire, which took effect Thursday, is meant to let health workers reach areas where fighting has hindered the response to a deadly ongoing Ebola outbreak in the region.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+        }
+      ]
+    },
+    {
+      "title": "Lebanon squeezed between Hezbollah protests at home and fear of being pulled into Iran's war",
+      "summary": "Lebanon's army said 24 security personnel were hurt as Hezbollah supporters protested new financial restrictions on the group for a second time this month, while President Joseph Aoun urged that Lebanon 'not be embroiled' in other countries' wars as the US and Israel renewed their assault on Iran nearby.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Cubans doubt their government will bow to Trump despite US strikes",
+      "summary": "Cuban officials and ordinary residents alike expressed doubt that Havana's government will bow to Washington despite last week's unprecedented US strikes on the island, the New York Times found in interviews there. The standoff continues even as the Trump administration pushes new legal and economic pressure tactics, signaling no near-term off-ramp for the confrontation.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+        }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Do 'Decapitation' Strikes Ever Deliver Regime Change?",
+    "paragraphs": [
+      "A 'decapitation strike' aims to end a conflict quickly by removing the enemy's leadership, on the theory that a command structure collapses once its head is gone. The tactic predates drones and precision missiles by decades. In 1953, the US and UK helped engineer a coup against Iran's elected prime minister, Mohammad Mossadegh -- not killing him, but imprisoning him and installing the Shah, a 'soft' decapitation that reshaped Iran's politics for a generation and fed the grievances behind the 1979 revolution.",
+      "Lethal decapitation has a patchier record. The US opened its 2003 Iraq invasion with strikes aimed squarely at Saddam Hussein and his inner circle; they missed him, and the insurgency that followed killed far more people than the strikes prevented. Political scientists who have studied decapitation systematically, including Patrick Johnston and Jenna Jordan, find it fails to collapse the targeted group more often than it succeeds, partly because leaders are usually targeted at moments already resistant to quick wins. Some nuclear doctrines explicitly avoid decapitating an adversary's command-and-control for the opposite reason: a leaderless nuclear state can be more dangerous, not less.",
+      "Iran is now testing that record twice over. Supreme Leader Ali Khamenei was killed in US-Israeli strikes earlier in 2026, and his son Mojtaba succeeded him -- yet the war continued, and today's new strikes killed another senior official, Saeed Jalili, without producing the capitulation Washington wants. As the New York Times and regional analysts are asking this week, removing Iran's leaders one by one has reshuffled who runs the regime without visibly weakening its resolve, the same pattern the academic literature on decapitation would predict."
+    ],
+    "learn_more": [
+      {
+        "name": "Stanford University Press: Leadership Decapitation (excerpt)",
+        "url": "https://sup.org/books/politics/leadership-decapitation/excerpt/excerpt-introduction"
+      },
+      {
+        "name": "The New York Times: Why Targeting Iran's Leadership Hasn't Brought Regime Change",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
+      }
+    ]
+  },
+  "world": [
+    {
+      "title": "Turkish investment fund collapse exposes $18 billion stock-manipulation scheme",
+      "summary": "Investors lost roughly $18 billion when a group of Turkish investment funds collapsed in what officials are calling a vast stock-manipulation scheme, complicating President Erdogan's efforts to project economic stability. Suspected conspirators reportedly include financial regulators and members of Erdogan's own governing party, raising awkward questions about oversight failures at the heart of the Turkish state.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html"
+        }
+      ]
+    },
+    {
+      "title": "Chemist Warehouse shuts down website after hackers steal customer data",
+      "summary": "Hackers stole the personal data of roughly 4,300 Australian and New Zealand customers of pharmacy chain Chemist Warehouse, forcing it to shut down its website, while sleepwear brand Peter Alexander separately disclosed its own breach. The incidents add to a wave of cyberattacks on Australian retailers that has hit Woolworths, Bunnings, and others in recent weeks.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+        }
+      ]
+    },
+    {
+      "title": "Extreme heatwave pushes Perth past 44C as El Nino pattern intensifies",
+      "summary": "An extreme heatwave pushed Perth's temperature above 44C, with Western Australia and northern Australia bracing for the hottest day of summer so far and forecasters warning of possible flash flooding as tropical lows develop off Queensland. The record-breaking El Nino pattern behind it has driven a string of extreme weather events worldwide through the end of 2026.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia"
+        }
+      ]
+    },
+    {
+      "title": "China accused of steadily intensifying crackdown on unregistered Christian groups through 2026",
+      "summary": "Rights groups and churches say China steadily intensified a crackdown on unregistered Christian congregations through 2026, with services raided and dozens of worshippers detained nationwide. The pattern, tracked across church and human-rights data, points to tightening religious controls even as Beijing publicly emphasizes stability, complicating its international image amid heightened US-China tension.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+        }
+      ]
+    },
+    {
+      "title": "Canada's Carney weighs retaliation as Trump escalates trade war over auto tariffs",
+      "summary": "Canadian Prime Minister Mark Carney is weighing retaliation after the White House raised tariffs on Canadian autos, escalating Trump's trade war with its northern neighbor. Polling suggests many Canadians would rather absorb economic pain than concede to US pressure, a stance that complicates Carney's separate push to expand a Pacific oil pipeline opposed by Indigenous and coastal communities.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        }
+      ]
+    },
+    {
+      "title": "Israeli strikes kill 18 in Gaza, one of the deadliest days since ceasefire began",
+      "summary": "Israeli strikes killed 18 people in Gaza, health officials said, among the highest single tolls since Prime Minister Gadi Eisenkot took office last month. The military said it killed several Palestinian militants. The deaths come as Gaza's ceasefire technically remains in effect, underscoring how fragile that truce has grown more than a year after it began.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+        }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Kashmir avalanche death toll rises to 72 as inquiry probes delayed barriers",
+      "summary": "The death toll from avalanches across Jammu and Kashmir's Gurez Valley and Ladakh rose to 72, with 10 people still missing, as rescue teams battled heavy snow to reach isolated villages. Chief Minister Omar Abdullah said communication failures delayed word of one avalanche by nearly three days; an inquiry is probing whether protective barriers, warned about two years ago, were delayed.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/were-avalanche-barriers-delayed-in-gurez-village-dozens-of-deaths-later-a-probe-11030000/"
+        }
+      ]
+    },
+    {
+      "title": "Vikram Misri named Additional National Security Advisor; Pavan Kapoor takes over as Foreign Secretary",
+      "summary": "The government appointed former Foreign Secretary Vikram Misri as Additional National Security Advisor for two years on a re-employment contract, with Pavan Kapoor succeeding him as Foreign Secretary. The reshuffle keeps Misri, a key figure in recent India-US and India-China diplomacy, inside the national security apparatus at a moment of renewed turmoil in West Asia.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883151.ece"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/former-foreign-secretary-vikram-misri-appointed-additional-national-security-advisor-for-two-years-11030770/"
+        }
+      ]
+    },
+    {
+      "title": "Indian airlines cancel Gulf flights as Modi vows to prioritize safety of Indians amid Iran war",
+      "summary": "Air India and IndiGo warned of flight delays and cancellations as the resumption of US-Israel strikes on Iran disrupted West Asian airspace, with Indian carriers cancelling flights to the Gulf. Prime Minister Modi told a cabinet security meeting that the safety of Indian nationals and seafarers in the region is the government's top priority as the conflict escalates.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/pm-modi-on-indians-sailors-safety-cabinet-security-meeting-west-asia-war-11030469/"
+        }
+      ]
+    },
+    {
+      "title": "Gas leak suspected at Telangana coal mine, workers evacuated",
+      "summary": "A suspected gas leak at an underground coal mine in Mancherial, Telangana forced the evacuation of workers, officials said, with mining operations set to resume only once the affected area is declared safe. The incident follows a deadly mine blast in Meghalaya last month, again raising questions about safety oversight at India's mining operations.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/gas-leak-suspected-at-underground-coal-mine-in-telanganas-mancherial-workers-evacuated/article71883093.ece"
+        }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Five cheetah cubs born at Kuno National Park, India's cheetah population rises to 68",
+      "body": "Five cheetah cubs were born at Madhya Pradesh's Kuno National Park, pushing India's reintroduced cheetah population to 68 since the animals were brought from Namibia and South Africa starting in 2022. The births mark a rare conservation bright spot for a high-profile, often-criticized rewilding project that has faced repeated setbacks and cub deaths since it began.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/five-cubs-born-at-mps-kuno-national-park-countrys-cheetah-population-rises-to-68-11030057/"
+        }
+      ]
+    },
+    {
+      "headline": "BJP's declared assets are now 16 times larger than Congress's",
+      "body": "The BJP's declared assets rose to Rs 13,587 crore in 2025-26, roughly 16 times the Indian National Congress's Rs 272 crore, according to party filings. The gap, among the starkest in Indian political history, underscores the ruling party's overwhelming financial dominance heading into a year of state elections and a contentious delimitation exercise.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/bjps-assets-rise-to-13587-crore-in-2025-26-16-times-higher-than-congresss-272-crore/article71883098.ece"
+        }
+      ]
+    },
+    {
+      "headline": "Mamelodi Sundowns footballer Arthur Sales dies at 24 after training-ground injury",
+      "body": "Mamelodi Sundowns footballer Arthur Sales, a 24-year-old Brazilian defender, died after a training-ground injury, the South African club said. His death adds to a string of on-field tragedies across global football in recent years and prompted tributes from teammates and rivals across South Africa's top league.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI reading (Noema's '2027 Is Our Last Chance To Control AI') argues that the only way to keep frontier AI safe is to impose control before it's too late -- independent testing, monitoring, speed limits. This week's geopolitics concept asks whether 'decapitation' strikes, the ultimate attempt to control a conflict by removing its most powerful node, actually work; the record on Iran suggests killing leaders reshuffles power without delivering the control anyone wanted. If top-down control struggles to work on something as 'legible' as a government hierarchy, what does that suggest about trying to impose it on something as diffuse and fast-moving as frontier AI development? Where would speed limits or monitoring regimes most likely get worked around the same way Iran's leadership kept reconstituting itself?",
+    "connection_basis": [
+      {
+        "title": "2027 Is Our Last Chance To Control AI",
+        "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai"
+      },
+      {
+        "title": "Concept in Review: Do 'Decapitation' Strikes Ever Deliver Regime Change?",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
+      }
+    ],
+    "tags": [
+      "ai-governance",
+      "decapitation-strikes",
+      "iran",
+      "control"
+    ]
+  }
+}
