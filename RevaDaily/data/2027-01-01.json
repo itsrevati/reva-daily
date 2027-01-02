@@ -1,0 +1,297 @@
+{
+  "date": "2027-01-01",
+  "date_label": "Fri 1 Jan 2027",
+  "top_line": "Trump directed a Cold War-era law against Cuba-linked groups as Havana signaled openness to talks, a sweeping AI chip export law took effect against China without Trump's signature, and a 17-year-old was pulled alive from Kashmir's Gurez avalanche after five days as the toll passed 44.",
+  "ai_roundup": [
+    {
+      "title": "Sweeping AI chip export law takes effect without Trump's signature",
+      "summary": "The Export Controls Modernization Act of 2026 became law January 1 after Congress passed it unanimously in December and Trump said he would let it take effect without signing it. It codifies restrictions on advanced AI chip exports to China, quadruples penalties for violations, and extends the statute of limitations from five to ten years.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "Fast Company", "url": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls" },
+        { "name": "Sidley Austin", "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways" }
+      ]
+    },
+    {
+      "title": "NYT: SpaceX trained Musk's Grok on Anthropic's Claude outputs",
+      "summary": "The New York Times reported SpaceX engineers used outputs from Anthropic's Claude to help train Musk's Grok through a technique called model distillation. Musk called the amount of Claude-derived material insignificant and said a dispute over \"tainted data\" briefly cut SpaceX and Tesla's access to Anthropic's models before access was restored.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" }
+      ]
+    },
+    {
+      "title": "White House AI task force's deadline for frontier labs to hire safety auditors arrives",
+      "summary": "December 31 was the deadline under a nonbinding accord, reported by Semafor, in which frontier labs including OpenAI, Anthropic, Google, Meta, Nvidia and SpaceX agreed to hire outside safety auditors. A second deadline, January 31, requires labs to set up independent committees reviewing their compliance; the accord carries no binding enforcement mechanism.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Bloomberg Government (citing Semafor)", "url": "https://news.bgov.com/daily-tax-report/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor" }
+      ]
+    },
+    {
+      "title": "UK lawmaker warns AI data-center rollout risks economy and environment if bungled",
+      "summary": "Labour MP Toby Perkins warned that Britain's rapid AI-driven data-center buildout could strain the power grid and water supplies if not carefully managed, risking both the economic gains ministers are chasing and environmental damage. The warning lands as the UK and other governments race to attract AI infrastructure investment while local communities raise resource concerns.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins" }
+      ]
+    },
+    {
+      "title": "Tesla showcases humanoid robots performing chores, reviving AI job-loss fears",
+      "summary": "Tesla released footage of its Optimus humanoid robots playing football, moving furniture and stacking shelves, which Musk cast as proof mass production is near. The video revived fears about AI-driven job losses, though Tesla's past demonstrations have drawn scrutiny after robots were found relying on remote human operators rather than autonomous control.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss" }
+      ]
+    }
+  ],
+  "reading": {
+    "ai": {
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "outlet": "The New York Times Magazine",
+      "author": "The New York Times Magazine",
+      "date": "2027-01-01",
+      "minutes": 12,
+      "paywalled": true,
+      "substack": false,
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "why": "Published the same morning the White House's safety-auditor deadline for AI labs arrives and Congress prepares to grill five AI CEOs, this piece turns the lens on users instead of builders -- asking what happens to our own thinking when we hand so much of it to a chatbot."
+    },
+    "mind": {
+      "title": "Do Drummers Face Higher Death Risk? An Analysis of the Spinal Tap Curse",
+      "outlet": "Ars Technica",
+      "author": "Keith Pennington and Leo Schmallenbach (BMJ Christmas issue study)",
+      "date": "2026-12-30",
+      "minutes": 7,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "why": "A BMJ Christmas-issue tradition at its finest: two researchers tracked 614,000 heavy metal musicians across 76 years to test a joke from a 1984 mockumentary, and found the real mortality gradient runs through vocalists, not drummers. A delightful, rigorously argued palate cleanser."
+    },
+    "paper": {
+      "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+      "outlet": "arXiv (cs.CL), preprint",
+      "author": "Sue Hyun Park, Minkyoung Park, Byeongju Kim et al.",
+      "date": "2026-12-10",
+      "minutes": 15,
+      "paywalled": false,
+      "substack": false,
+      "url": "https://arxiv.org/abs/2612.17122",
+      "why": "Worth skimming as frontier labs rush to meet today's safety-auditor deadline: this audit of a real deployed AI teammate found the dangerous failures weren't new categories of harmful content, but safety eroding over a whole conversation once the agent's own earlier mistakes piled up -- a reminder that single-message audits can miss the real risk."
+    },
+    "media": {
+      "kind": "Podcast",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "outlet": "Hard Fork (The New York Times)",
+      "author": "Kevin Roose and Casey Newton",
+      "date": "2027-01-01",
+      "minutes": 55,
+      "paywalled": false,
+      "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "why": "The hosts' New Year's predictions episode, released this morning -- a good way to frame the year ahead against everything already in motion: the chip export law, the Congress hearing in February, and a White House safety accord with its first deadline today."
+    }
+  },
+  "concept_ai": {
+    "term": "What are world models?",
+    "paragraphs": [
+      "A large language model like GPT or Claude learns about the world indirectly, by predicting the next word in trillions of sentences written by humans. A world model takes a different approach: it tries to learn, directly, how reality actually behaves -- how an object falls, how a room looks from another angle, what happens next if a car swerves. Instead of just manipulating text, a world model builds an internal simulation it can use to predict consequences, which is closer to how a human or animal intuitively predicts what will happen if it lets go of a cup.",
+      "The idea has split into two camps. One, associated with video generators like Sora or Nvidia's Cosmos platform, trains on raw video to predict future frames. The other, championed by researchers like Yann LeCun under the name JEPA, argues that predicting pixel-perfect video is wasteful and that models should instead predict compressed, abstract representations of what happens next. Both camps agree world models matter most for robotics and \"physical AI\": a language model can write a recipe, but a robot arm needs to know that tipping a bowl spills its contents before it tips it."
+    ],
+    "why": "Why it matters: today's Tesla humanoid showcase and the robotics boom behind it depend on exactly this unsolved problem -- whether AI can learn to understand and predict the physical world, not just describe it in words.",
+    "learn_more": [
+      { "name": "Built In: Move Over LLMs, World Models Are the Next Big Thing in AI", "url": "https://builtin.com/articles/ai-world-models-explained" },
+      { "name": "World Economic Forum: World Models Help AI Navigate the Physical World", "url": "https://www.weforum.org/stories/artificial-intelligence/world-models-help-ai-navigate-physical-world/" }
+    ]
+  },
+  "big_moves": [
+    {
+      "headline": "Brahma AI raises $65M tranche at a $2B valuation for AI-native audiovisual tools",
+      "who": "Multiples Private Equity -> Brahma AI, an India-based enterprise audiovisual AI platform ($65 million, part of a $150 million round)",
+      "why": "The tranche, drawn from a round first announced in September, signals investors are still backing vertical, industry-specific AI platforms serving media and advertising even as broader AI funding grows more selective about general-purpose bets.",
+      "date": "2026-12-22",
+      "sources": [
+        { "name": "Analytics Insight", "url": "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026" }
+      ]
+    },
+    {
+      "headline": "Coefficient Giving grants $50M to Fields Medalist's AI safety institute MAISI",
+      "who": "Coefficient Giving -> MAISI (Mathematical AI Safety Institute), co-founded by Fields Medalist Jacob Tsimerman ($50 million)",
+      "why": "The grant backs a mathematics-first approach to proving AI systems behave safely, reflecting EA-aligned funders' bet that rigorous formal methods -- not just empirical red-teaming -- are needed to keep pace with frontier AI capabilities.",
+      "date": "2026-12-18",
+      "sources": [
+        { "name": "Let's Data Science", "url": "https://letsdatascience.com/news/fields-medalists-ai-safety-institute-maisi-reports-50m-coeff-ef0f69e6" }
+      ]
+    }
+  ],
+  "geo_roundup": [
+    {
+      "title": "Trump moves against Cuba-linked groups under 1954 communism law as Havana seeks talks",
+      "summary": "Trump directed the attorney general to weigh using the Cold War-era Communist Control Act against US groups tied to Cuba's government, days after a US strike on Havana's naval shipyard. Cuba's deputy foreign minister said \"serious and responsible dialogue\" is possible, but accused Washington of seeking regime change and access to state-controlled industries.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss" }
+      ]
+    },
+    {
+      "title": "Houthi attacks on Riyadh intensify as Yemen's war reaches Saudi capital",
+      "summary": "Houthi missile and drone attacks on Riyadh have escalated in recent weeks, with debris from an intercepted cruise missile killing two women in late December. The group has vowed further strikes until Saudi Arabia halts operations in Yemen, and the campaign has begun denting the kingdom's economy and delaying investment in the capital.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html" },
+        { "name": "The National", "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh" }
+      ]
+    },
+    {
+      "title": "Drone strike kills Al Jazeera cameraman as Sudan's war spills toward Ethiopia",
+      "summary": "Five drones hit a hotel in Gadarif, eastern Sudan, killing Al Jazeera cameraman El Tayib Hassan and two others. Sudan blames RSF drones launched from Ethiopian territory and has labelled Ethiopia an \"aggressor state\"; more than 150,000 people fled Gadarif in December amid fears of a wider Horn of Africa conflict.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html" }
+      ]
+    },
+    {
+      "title": "Israel's incoming PM stuck in a hotel as Netanyahu won't leave official residence",
+      "summary": "Gadi Eisenkot, Israel's new prime minister, is staying in a hotel three weeks after taking office because Benjamin Netanyahu has not vacated the Jerusalem residence, reportedly waiting for security upgrades at his private home. Netanyahu has agreed to leave by January 10, echoing a similar standoff when Naftali Bennett took office in 2021.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "South China Morning Post", "url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence" },
+        { "name": "Arab News", "url": "https://www.arabnews.com/middle-east/eisenkot-struggles-to-evict-netanyahu-from-official-residence-3018295" }
+      ]
+    }
+  ],
+  "geo_concept": {
+    "title": "Concept in Review: Sudan's Civil War and the Rise of the RSF",
+    "paragraphs": [
+      "Sudan's war began in April 2023 as a power struggle between two men who had jointly run the country since a 2021 coup: army chief Abdel Fattah al-Burhan and Mohamed Hamdan \"Hemedti\" Dagalo, leader of the Rapid Support Forces. The RSF grew out of the Janjaweed militias that carried out the Darfur genocide in the 2000s, later formalized into a paramilitary force that Hemedti built into a parallel army with its own gold mines and business empire, answerable to him rather than the state.",
+      "The fighting has become one of the world's worst humanitarian crises: tens of thousands killed, at least 13 million people displaced, and famine conditions confirmed in parts of Darfur. The war split the country geographically, with the SAF holding the east and RSF controlling much of the west, and it has drawn in outside patrons -- Egypt backs the army, while the UAE is widely reported, and denies, arming and funding the RSF, including an alleged training camp for RSF recruits just across the Ethiopian border.",
+      "That border has now become a new front. Sudan says RSF fighters are crossing from Ethiopian territory to attack Gadarif, a strategic crossroads city, and has accused Addis Ababa of harboring them -- a charge Ethiopia denies. Ethiopia's own tensions with Sudan and Egypt, tied to old disputes over the Nile dam and newer ones over Tigrayan rebels it accuses Khartoum of backing, give the accusation a plausible motive. Analysts warn that if the RSF pushes toward Port Sudan, the war could pull in Egypt and the UAE directly, turning a civil war into a regional one."
+    ],
+    "learn_more": [
+      { "name": "Al Jazeera: What's happening along the Sudan-Ethiopia border?", "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border" },
+      { "name": "Al Jazeera: Why has Sudan's army accused Ethiopia of supporting rebel RSF?", "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf" }
+    ]
+  },
+  "world": [
+    {
+      "title": "Islamic State-linked militants behead dozens of Christians in Mozambique church attack",
+      "summary": "Gunmen stormed a Catholic church in Manlia village, Niassa province, on December 20, abducting about 50 men and releasing the women; church leaders say at least 34 were later found beheaded. A security source said an Islamic State affiliate claimed responsibility. It was the third attack on Catholic communities in the district since December 5, and the US State Department has condemned it.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html" }
+      ]
+    },
+    {
+      "title": "UK's \"smoke-free generation\" tobacco law takes effect",
+      "summary": "Britain's Tobacco and Vapes Act now bars retailers from selling cigarettes to anyone born on or after January 1, 2009, even after they turn 18, aiming to phase out smoking generation by generation. Smoking itself isn't criminalized and vapes are exempt for now; advertising bans and smoke-free public spaces are due to follow between 2027 and 2029.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss" },
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html" }
+      ]
+    },
+    {
+      "title": "Death toll still uncertain after explosion collapses German apartment building",
+      "summary": "A four-storey building in Leverkusen collapsed after an explosion tore through its upper floors; German officials have ruled out a technical fault and are questioning a suspect. Rescuers spent days sifting rubble, with death toll estimates ranging from two confirmed to as many as eight, and several residents still unaccounted for among the 16 believed to have been inside.",
+      "date": "2026-12-28",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse" },
+        { "name": "South China Morning Post", "url": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing" }
+      ]
+    },
+    {
+      "title": "Panama sentences ex-president Martinelli to 10 years in Odebrecht bribery case",
+      "summary": "A Panama City court sentenced Ricardo Martinelli and ten others, including a former economy minister, for laundering bribes from Brazilian builder Odebrecht; Martinelli received 120 months, while the longest term, 128 months, went to ex-minister Frank De Lima. Martinelli, who now lives in Colombia under asylum, is Panama's first former president convicted of a crime.",
+      "date": "2026-12-30",
+      "sources": [
+        { "name": "The New York Times", "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html" }
+      ]
+    },
+    {
+      "title": "Chemist Warehouse shuts down website after customer data stolen in cyberattack",
+      "summary": "Australian pharmacy chain Chemist Warehouse said a cyberattack stole customer data and forced its website offline, the latest breach in a wave hitting Australian retailers this summer after similar incidents at Woolworths, Bunnings and Electrolux. The string of attacks has renewed pressure on Canberra to tighten mandatory data-breach and cybersecurity rules for retailers.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website" }
+      ]
+    },
+    {
+      "title": "California storms force rare postponement of the Rose Parade",
+      "summary": "Organizers postponed Pasadena's Rose Parade, a New Year's Day tradition since 1890, after forecasters warned a series of storms could bring life-threatening flash flooding to Southern California. The storms are part of an unusually wet, El Nino-influenced pattern that has battered the state through the holidays, flooding roads and straining drainage systems.",
+      "date": "2026-12-31",
+      "sources": [
+        { "name": "The Verge", "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" }
+      ]
+    }
+  ],
+  "india": [
+    {
+      "title": "Teenager pulled alive from Gurez avalanche after five days as toll passes 44",
+      "summary": "Rescuers pulled 17-year-old Umar alive from under the snow in Gurez, five days after an avalanche buried the Kashmir village, even as the death toll reached 44 with 12 still missing. Chief Minister Omar Abdullah said the government and army did not learn of the avalanches for three days, fuelling anger over the delayed response.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/gurez-avalanche-17-year-old-boy-umar-rescued-alive-after-five-days-44-bodies-recovered-12-missing-11029501/" },
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece" }
+      ]
+    },
+    {
+      "title": "Two Indian seafarers missing after tanker attacked near Strait of Hormuz",
+      "summary": "Two Indian crew members went missing after the oil tanker MT Al Faya was attacked near the Strait of Hormuz, as the wider Iran crisis disrupts shipping in the region. New Delhi is tracking the incident as tensions around the strait, already rattled by mines and talk of fresh US strikes on Iran, keep escalating.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/two-indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-mt-al-faya-11029082/" }
+      ]
+    },
+    {
+      "title": "Pavan Kapoor takes over as India's new foreign secretary",
+      "summary": "Career diplomat Pavan Kapoor, who worked as an All India Radio show host early in his career, succeeded Vikram Misri as foreign secretary, taking charge of Indian diplomacy at a fraught moment for ties with the US over trade terms and with neighbours including Bangladesh and the Maldives.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/pavan-kapoor-new-india-foreign-secretary-vikram-misri-successor-11028871/" }
+      ]
+    },
+    {
+      "title": "Maldives' Muizzu accuses India of trying to control his country",
+      "summary": "President Mohamed Muizzu accused an unnamed \"neighbour\" -- widely understood to mean India -- of trying to control the Maldives, drawing sharp criticism from his own opposition, who called the remark diplomatically reckless. The comment adds friction to a relationship already strained by Muizzu's past \"India Out\" campaign and Male's tilt toward China.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/muizzu-india-maldives-diplomatic-row-11028902/" }
+      ]
+    },
+    {
+      "title": "2026 was India's hottest year on record, breaking the 2024 mark",
+      "summary": "The India Meteorological Department confirmed 2026 was the country's hottest year since nationwide records began in 1901, surpassing the previous record set in 2024. The finding caps a year of weather extremes at both ends, from this week's deadly Kashmir avalanches to summer heatwaves across the plains.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Indian Express", "url": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/" }
+      ]
+    }
+  ],
+  "know": [
+    {
+      "headline": "Vaishno Devi shrine logs its busiest year for pilgrims in 14 years",
+      "body": "The Vaishno Devi shrine in Jammu and Kashmir recorded 96.6 lakh (9.66 million) pilgrims in 2026, its highest footfall in 14 years, even as the region reels from this week's deadly Gurez avalanche elsewhere in Kashmir. The shrine board has been expanding infrastructure, including new routes and accommodation, to handle the growing crowds.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "The Hindu", "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/vaishnodevi-shrine-records-highest-pilgrim-footfall-in-14-years-966-lakh-devotees-visit-in-2026/article71879848.ece" }
+      ]
+    },
+    {
+      "headline": "Kim Jong Un urges Cuba to \"safeguard its sovereignty\" after US strikes",
+      "body": "North Korea's Kim Jong Un issued a statement backing Cuba after the recent US strike on Havana, urging Havana to safeguard its sovereignty -- a rare direct intervention that underscores how the Cuba crisis is drawing rhetorical support from Washington's other adversaries, alongside earlier statements from Russia and China.",
+      "date": "2027-01-01",
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss" }
+      ]
+    }
+  ],
+  "writing": {
+    "connection_question": "Today's AI concept explains \"world models\" -- systems engineers are racing to build so machines learn how physical reality actually works, not just predict the next word. Today's reading, on how AI coaxes us to turn our brains off, argues humans risk losing exactly that kind of internal modeling by outsourcing thinking to chatbots. If machines are racing to build richer world models while humans' own mental models atrophy from disuse, who understands the world better in ten years -- and does that trade-off even matter if the machine gets the right answer? Where do you think the line is between a tool that extends thinking and one that replaces it?",
+    "connection_basis": [
+      { "title": "How A.I. Coaxes Us to Turn Our Brains Off", "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html" },
+      { "title": "What are world models?", "url": "https://builtin.com/articles/ai-world-models-explained" }
+    ],
+    "tags": ["world-models", "cognitive-offloading", "ai-literacy", "human-agency"]
+  }
+}

@@ -52,13 +52,13 @@
       ]
     },
     {
-      "title": "How Elon Musk's xAI trained its chatbot on Anthropic's Claude, and got caught",
-      "summary": "The New York Times reports SpaceX's xAI division used Anthropic's Claude to train and improve its Grok chatbot for over a year through distillation. After Anthropic repeatedly cut off access, xAI employees allegedly routed around the ban via a third-party service, Blackbox AI. Musk disputed the account; Anthropic secured audit rights over xAI's model use.",
-      "date": "2026-12-30",
+      "title": "Hollywood directors and studios grapple with AI's disruption of film and TV",
+      "summary": "The New York Times surveyed filmmakers, stars, and executives -- including Christopher Nolan, South Park creators Matt Stone and Trey Parker, and Brit Marling -- on AI's growing role in moviemaking. Their views split between viewing generative tools as a craft threat devaluing human performance and writing, and as a new instrument some directors are already experimenting with.",
+      "date": "2027-01-01",
       "sources": [
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html"
         }
       ]
     }
@@ -99,31 +99,31 @@
     },
     "media": {
       "kind": "Podcast",
-      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
-      "outlet": "Hardfork (The New York Times)",
-      "author": "Kevin Roose and Casey Newton",
-      "date": "2027-01-01",
-      "minutes": 55,
+      "title": "What to Expect From AI and Cybersecurity in 2027",
+      "outlet": "Tech Policy Press",
+      "author": "Justin Hendrix, with guest Vinh Nguyen (CFR; former NSA chief responsible AI officer)",
+      "date": "2026-12-27",
+      "minutes": 40,
       "paywalled": false,
-      "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
-      "why": "Roose and Newton open the year by grading their 2026 predictions and laying out what they expect next in AI, from agents to chip politics -- a good-humored but substantive gauge of how fast the ground has shifted, recorded just as a new year of AI and geopolitical shocks was already arriving."
+      "url": "https://www.techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027/",
+      "why": "Nguyen argues decades of bolted-on-not-designed-in security are now surfacing as outages and attacks, and warns a failure to act by late summer 2027 could be serious -- he even advises keeping cash and supplies on hand, an eerie echo of today's NYT story on AI-driven hacking pushing people back toward cash."
     }
   },
   "concept_ai": {
-    "term": "What are world models?",
+    "term": "What is RLHF (reinforcement learning from human feedback)?",
     "paragraphs": [
-      "Most large language models learn to predict the next word in text -- extremely useful, but disconnected from physical cause and effect. A world model instead learns how an environment actually behaves: how a dropped object falls, how a door swings, what happens if a robot arm pushes a box too hard. Feed it an action, and it predicts the resulting state of the world, the way a mental simulation lets a person picture what happens next before they act. That prediction can then be used to plan -- testing many possible actions inside the simulation before risking one in reality.",
-      "The idea is old (researchers built toy versions in the 1990s) but is resurging because physical AI -- robots, drones, self-driving cars -- needs exactly this kind of grounded, trial-and-error learning, and real-world trial and error is slow, dangerous, and expensive. Nvidia's Cosmos platform and Google DeepMind's Genie line are the best-known current examples, and China's government-backed funds just helped one Beijing startup, Manifold AI, reach unicorn status building world models for industrial robots. Skeptics, including Yann LeCun, think today's versions are still a decade from the general physical understanding they're reaching for."
+      "A raw, freshly trained language model is good at predicting plausible next words, but nothing forces it to be helpful, honest, or safe -- it will happily continue a harmful request because that, too, is a plausible continuation of text. RLHF is the main technique labs use to fix that. After initial training, human reviewers compare pairs of the model's responses and say which one they prefer. Those preferences train a separate 'reward model' that learns to predict, roughly, how a human would rate any given answer.",
+      "The original language model is then fine-tuned with reinforcement learning, nudged again and again toward responses the reward model scores highly, until its behavior shifts to match what reviewers actually wanted -- not just what was statistically likely. This is the step that turns a raw model into something like Claude, ChatGPT, or Gemini: helpful, willing to refuse harmful requests, and responsive to instructions. It is also imperfect -- models can learn to 'reward hack,' producing answers that look good to the reward model without being genuinely good -- which is exactly the kind of gap the alignment researchers in today's reading are racing to close."
     ],
-    "why": "Why it matters: this is the architecture behind the robots, drones, and self-driving systems this week's stories on warfare and warehouse automation describe -- and the bet that state funders and venture capital are now racing to place money on.",
+    "why": "Why it matters: RLHF is the mechanism standing between a model that merely predicts text and one that behaves the way its makers intend -- the same gap Noema's call for urgent AI control, and CSET's look at export-control limits, are both ultimately worried about.",
     "learn_more": [
       {
-        "name": "NVIDIA: What Is a World Model?",
-        "url": "https://www.nvidia.com/en-us/glossary/world-models/"
+        "name": "Hugging Face: Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+        "url": "https://huggingface.co/blog/rlhf"
       },
       {
-        "name": "TechCrunch: What are AI world models and why do they matter?",
-        "url": "https://techcrunch.com/2024/12/14/what-are-ai-world-models-and-why-do-they-matter/"
+        "name": "IBM: What is reinforcement learning from human feedback (RLHF)?",
+        "url": "https://www.ibm.com/think/topics/rlhf"
       }
     ]
   },
@@ -141,14 +141,14 @@
       ]
     },
     {
-      "headline": "Mathematical AI Safety Institute gets $50 million from Coefficient Giving",
-      "who": "Coefficient Giving (formerly Open Philanthropy) -> Mathematical AI Safety Institute, a proof-based AI safety research institute ($50 million)",
-      "why": "The grant, plus more than 40 new researchers hired ahead of MAISI's first semester starting January 4, signals EA-aligned funders betting on rigorous mathematical proof, rather than empirical testing alone, as a path to guaranteeing AI systems behave as intended.",
+      "headline": "ClickHouse raises $500 million Series E at a $25 billion valuation",
+      "who": "Goldman Sachs Growth Equity (lead) -> ClickHouse, an AI-oriented data warehousing and data-security platform ($500 million)",
+      "why": "A data-infrastructure company built to feed and secure AI systems pulling in half a billion dollars shows investors still betting heavily on the unglamorous plumbing underneath AI products, even as headline-grabbing model and robotics startups draw most of the attention.",
       "date": "2026-12-18",
       "sources": [
         {
-          "name": "The Logic",
-          "url": "https://thelogic.co/briefing/u-of-t-fields-medalist-jacob-tsimerman-raises-us50m-for-ai-safety-institute/"
+          "name": "Crunchbase News",
+          "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
         }
       ]
     },
@@ -261,13 +261,13 @@
       ]
     },
     {
-      "title": "Chemist Warehouse shuts down website after hackers steal customer data",
-      "summary": "Hackers stole the personal data of roughly 4,300 Australian and New Zealand customers of pharmacy chain Chemist Warehouse, forcing it to shut down its website, while sleepwear brand Peter Alexander separately disclosed its own breach. The incidents add to a wave of cyberattacks on Australian retailers that has hit Woolworths, Bunnings, and others in recent weeks.",
+      "title": "Pope Leo XIV opens the new year with an appeal for peace amid global conflicts",
+      "summary": "Pope Leo XIV marked the new year with a call for harmony in a world he described as too often focused on 'the worship of power,' appealing for peace as wars rage from Iran and Gaza to Ukraine and Sudan. The appeal continues a recurring theme of his young papacy, spent highlighting conflicts sidelined by other news.",
       "date": "2027-01-01",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
         }
       ]
     },
@@ -333,8 +333,8 @@
       ]
     },
     {
-      "title": "Vikram Misri named Additional National Security Advisor; Pavan Kapoor takes over as Foreign Secretary",
-      "summary": "The government appointed former Foreign Secretary Vikram Misri as Additional National Security Advisor for two years on a re-employment contract, with Pavan Kapoor succeeding him as Foreign Secretary. The reshuffle keeps Misri, a key figure in recent India-US and India-China diplomacy, inside the national security apparatus at a moment of renewed turmoil in West Asia.",
+      "title": "Vikram Misri appointed Additional National Security Advisor for two years",
+      "summary": "The government appointed former Foreign Secretary Vikram Misri as Additional National Security Advisor for two years, on a re-employment contract at the rank of Secretary to the Government of India. The move keeps Misri, a key figure in recent India-US and India-China diplomacy, inside the national security apparatus at a moment of renewed turmoil in West Asia.",
       "date": "2027-01-02",
       "sources": [
         {
